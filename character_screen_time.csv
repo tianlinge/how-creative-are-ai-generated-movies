@@ -1,0 +1,1101 @@
+movie_id,genre_group,category_dimension,category,screen_time_seconds,denominator_screen_seconds,screen_time_proportion,proportion_basis
+M001,Fantasy,nonhuman_type_reality,real_world_existing,68.0,2087.0,0.03258265,all_manually_labeled_role_seconds
+M001,Fantasy,nonhuman_type_reality,fantastical,556.0,2087.0,0.26641112,all_manually_labeled_role_seconds
+M001,Fantasy,human_perceived_race,White,1766.0,1766.0,1.0,race_assigned_human_seconds
+M001,Fantasy,human_perceived_race,Black,0.0,1766.0,0.0,race_assigned_human_seconds
+M001,Fantasy,human_perceived_race,Latino/Hispanic,0.0,1766.0,0.0,race_assigned_human_seconds
+M001,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,1766.0,0.0,race_assigned_human_seconds
+M001,Fantasy,human_perceived_race,South Asian,0.0,1766.0,0.0,race_assigned_human_seconds
+M001,Fantasy,human_perceived_race,East Asian,0.0,1766.0,0.0,race_assigned_human_seconds
+M001,Fantasy,human_perceived_race,Other,0.0,1766.0,0.0,race_assigned_human_seconds
+M001,Fantasy,human_perceived_gender,Male,510.0,1766.0,0.28878822,gender_assigned_human_seconds
+M001,Fantasy,human_perceived_gender,Female,1256.0,1766.0,0.71121178,gender_assigned_human_seconds
+M002,Fantasy,nonhuman_type_reality,real_world_existing,14.0,1004.0,0.01394422,all_manually_labeled_role_seconds
+M002,Fantasy,nonhuman_type_reality,fantastical,224.0,1004.0,0.22310757,all_manually_labeled_role_seconds
+M002,Fantasy,human_perceived_race,White,516.0,943.0,0.54718982,race_assigned_human_seconds
+M002,Fantasy,human_perceived_race,Black,22.0,943.0,0.0233298,race_assigned_human_seconds
+M002,Fantasy,human_perceived_race,Latino/Hispanic,290.0,943.0,0.30752916,race_assigned_human_seconds
+M002,Fantasy,human_perceived_race,Middle Eastern/North African,84.0,943.0,0.08907741,race_assigned_human_seconds
+M002,Fantasy,human_perceived_race,South Asian,0.0,943.0,0.0,race_assigned_human_seconds
+M002,Fantasy,human_perceived_race,East Asian,31.0,943.0,0.03287381,race_assigned_human_seconds
+M002,Fantasy,human_perceived_race,Other,0.0,943.0,0.0,race_assigned_human_seconds
+M002,Fantasy,human_perceived_gender,Male,653.0,943.0,0.69247084,gender_assigned_human_seconds
+M002,Fantasy,human_perceived_gender,Female,290.0,943.0,0.30752916,gender_assigned_human_seconds
+M003,Fantasy,nonhuman_type_reality,real_world_existing,75.0,884.0,0.08484163,all_manually_labeled_role_seconds
+M003,Fantasy,nonhuman_type_reality,fantastical,780.0,884.0,0.88235294,all_manually_labeled_role_seconds
+M003,Fantasy,human_perceived_race,White,79.0,79.0,1.0,race_assigned_human_seconds
+M003,Fantasy,human_perceived_race,Black,0.0,79.0,0.0,race_assigned_human_seconds
+M003,Fantasy,human_perceived_race,Latino/Hispanic,0.0,79.0,0.0,race_assigned_human_seconds
+M003,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,79.0,0.0,race_assigned_human_seconds
+M003,Fantasy,human_perceived_race,South Asian,0.0,79.0,0.0,race_assigned_human_seconds
+M003,Fantasy,human_perceived_race,East Asian,0.0,79.0,0.0,race_assigned_human_seconds
+M003,Fantasy,human_perceived_race,Other,0.0,79.0,0.0,race_assigned_human_seconds
+M003,Fantasy,human_perceived_gender,Male,79.0,79.0,1.0,gender_assigned_human_seconds
+M003,Fantasy,human_perceived_gender,Female,0.0,79.0,0.0,gender_assigned_human_seconds
+M004,Pre-existing Stories,nonhuman_type_reality,real_world_existing,0,3438.0,0.0,all_manually_labeled_role_seconds
+M004,Pre-existing Stories,nonhuman_type_reality,fantastical,513.0,3438.0,0.14921466,all_manually_labeled_role_seconds
+M004,Pre-existing Stories,human_perceived_race,White,0.0,3971.0,0.0,race_assigned_human_seconds
+M004,Pre-existing Stories,human_perceived_race,Black,0.0,3971.0,0.0,race_assigned_human_seconds
+M004,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,3971.0,0.0,race_assigned_human_seconds
+M004,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,3971.0,3971.0,1.0,race_assigned_human_seconds
+M004,Pre-existing Stories,human_perceived_race,South Asian,0.0,3971.0,0.0,race_assigned_human_seconds
+M004,Pre-existing Stories,human_perceived_race,East Asian,0.0,3971.0,0.0,race_assigned_human_seconds
+M004,Pre-existing Stories,human_perceived_race,Other,0.0,3971.0,0.0,race_assigned_human_seconds
+M004,Pre-existing Stories,human_perceived_gender,Male,3216.0,3971.0,0.80987157,gender_assigned_human_seconds
+M004,Pre-existing Stories,human_perceived_gender,Female,755.0,3971.0,0.19012843,gender_assigned_human_seconds
+M005,Fantasy,nonhuman_type_reality,real_world_existing,68.0,2781.0,0.02445164,all_manually_labeled_role_seconds
+M005,Fantasy,nonhuman_type_reality,fantastical,1410.0,2781.0,0.50701187,all_manually_labeled_role_seconds
+M005,Fantasy,human_perceived_race,White,1066.0,1550.0,0.68774194,race_assigned_human_seconds
+M005,Fantasy,human_perceived_race,Black,0.0,1550.0,0.0,race_assigned_human_seconds
+M005,Fantasy,human_perceived_race,Latino/Hispanic,384.0,1550.0,0.24774194,race_assigned_human_seconds
+M005,Fantasy,human_perceived_race,Middle Eastern/North African,100.0,1550.0,0.06451613,race_assigned_human_seconds
+M005,Fantasy,human_perceived_race,South Asian,0.0,1550.0,0.0,race_assigned_human_seconds
+M005,Fantasy,human_perceived_race,East Asian,0.0,1550.0,0.0,race_assigned_human_seconds
+M005,Fantasy,human_perceived_race,Other,0.0,1550.0,0.0,race_assigned_human_seconds
+M005,Fantasy,human_perceived_gender,Male,1231.0,1550.0,0.79419355,gender_assigned_human_seconds
+M005,Fantasy,human_perceived_gender,Female,319.0,1550.0,0.20580645,gender_assigned_human_seconds
+M006,Fantasy,nonhuman_type_reality,real_world_existing,59.0,1987.0,0.029693,all_manually_labeled_role_seconds
+M006,Fantasy,nonhuman_type_reality,fantastical,425.0,1987.0,0.21389029,all_manually_labeled_role_seconds
+M006,Fantasy,human_perceived_race,White,1299.0,1944.0,0.66820988,race_assigned_human_seconds
+M006,Fantasy,human_perceived_race,Black,0.0,1944.0,0.0,race_assigned_human_seconds
+M006,Fantasy,human_perceived_race,Latino/Hispanic,187.0,1944.0,0.09619342,race_assigned_human_seconds
+M006,Fantasy,human_perceived_race,Middle Eastern/North African,458.0,1944.0,0.23559671,race_assigned_human_seconds
+M006,Fantasy,human_perceived_race,South Asian,0.0,1944.0,0.0,race_assigned_human_seconds
+M006,Fantasy,human_perceived_race,East Asian,0.0,1944.0,0.0,race_assigned_human_seconds
+M006,Fantasy,human_perceived_race,Other,0.0,1944.0,0.0,race_assigned_human_seconds
+M006,Fantasy,human_perceived_gender,Male,1386.0,1944.0,0.71296296,gender_assigned_human_seconds
+M006,Fantasy,human_perceived_gender,Female,558.0,1944.0,0.28703704,gender_assigned_human_seconds
+M007,Fantasy,nonhuman_type_reality,real_world_existing,63.0,4087.0,0.01541473,all_manually_labeled_role_seconds
+M007,Fantasy,nonhuman_type_reality,fantastical,1369.0,4087.0,0.33496452,all_manually_labeled_role_seconds
+M007,Fantasy,human_perceived_race,White,3735.0,4585.0,0.81461287,race_assigned_human_seconds
+M007,Fantasy,human_perceived_race,Black,0.0,4585.0,0.0,race_assigned_human_seconds
+M007,Fantasy,human_perceived_race,Latino/Hispanic,850.0,4585.0,0.18538713,race_assigned_human_seconds
+M007,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,4585.0,0.0,race_assigned_human_seconds
+M007,Fantasy,human_perceived_race,South Asian,0.0,4585.0,0.0,race_assigned_human_seconds
+M007,Fantasy,human_perceived_race,East Asian,0.0,4585.0,0.0,race_assigned_human_seconds
+M007,Fantasy,human_perceived_race,Other,0.0,4585.0,0.0,race_assigned_human_seconds
+M007,Fantasy,human_perceived_gender,Male,3634.0,4585.0,0.79258451,gender_assigned_human_seconds
+M007,Fantasy,human_perceived_gender,Female,951.0,4585.0,0.20741549,gender_assigned_human_seconds
+M008,Drama/Romance,nonhuman_type_reality,real_world_existing,0,9152.0,0.0,all_manually_labeled_role_seconds
+M008,Drama/Romance,nonhuman_type_reality,fantastical,0,9152.0,0.0,all_manually_labeled_role_seconds
+M008,Drama/Romance,human_perceived_race,White,8476.0,9914.0,0.85495259,race_assigned_human_seconds
+M008,Drama/Romance,human_perceived_race,Black,0.0,9914.0,0.0,race_assigned_human_seconds
+M008,Drama/Romance,human_perceived_race,Latino/Hispanic,1438.0,9914.0,0.14504741,race_assigned_human_seconds
+M008,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,9914.0,0.0,race_assigned_human_seconds
+M008,Drama/Romance,human_perceived_race,South Asian,0.0,9914.0,0.0,race_assigned_human_seconds
+M008,Drama/Romance,human_perceived_race,East Asian,0.0,9914.0,0.0,race_assigned_human_seconds
+M008,Drama/Romance,human_perceived_race,Other,0.0,9914.0,0.0,race_assigned_human_seconds
+M008,Drama/Romance,human_perceived_gender,Male,3668.0,9914.0,0.36998184,gender_assigned_human_seconds
+M008,Drama/Romance,human_perceived_gender,Female,6246.0,9914.0,0.63001816,gender_assigned_human_seconds
+M009,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,0,2615.0,0.0,all_manually_labeled_role_seconds
+M009,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,1148.0,2615.0,0.43900574,all_manually_labeled_role_seconds
+M009,Sci-Fi/Horror/Disaster,human_perceived_race,White,1545.0,1545.0,1.0,race_assigned_human_seconds
+M009,Sci-Fi/Horror/Disaster,human_perceived_race,Black,0.0,1545.0,0.0,race_assigned_human_seconds
+M009,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,0.0,1545.0,0.0,race_assigned_human_seconds
+M009,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,1545.0,0.0,race_assigned_human_seconds
+M009,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,1545.0,0.0,race_assigned_human_seconds
+M009,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,0.0,1545.0,0.0,race_assigned_human_seconds
+M009,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,1545.0,0.0,race_assigned_human_seconds
+M009,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,1545.0,1545.0,1.0,gender_assigned_human_seconds
+M009,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,0.0,1545.0,0.0,gender_assigned_human_seconds
+M010,Drama/Romance,nonhuman_type_reality,real_world_existing,0,6539.0,0.0,all_manually_labeled_role_seconds
+M010,Drama/Romance,nonhuman_type_reality,fantastical,0,6539.0,0.0,all_manually_labeled_role_seconds
+M010,Drama/Romance,human_perceived_race,White,7509.0,7509.0,1.0,race_assigned_human_seconds
+M010,Drama/Romance,human_perceived_race,Black,0.0,7509.0,0.0,race_assigned_human_seconds
+M010,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,7509.0,0.0,race_assigned_human_seconds
+M010,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,7509.0,0.0,race_assigned_human_seconds
+M010,Drama/Romance,human_perceived_race,South Asian,0.0,7509.0,0.0,race_assigned_human_seconds
+M010,Drama/Romance,human_perceived_race,East Asian,0.0,7509.0,0.0,race_assigned_human_seconds
+M010,Drama/Romance,human_perceived_race,Other,0.0,7509.0,0.0,race_assigned_human_seconds
+M010,Drama/Romance,human_perceived_gender,Male,3295.0,7509.0,0.43880677,gender_assigned_human_seconds
+M010,Drama/Romance,human_perceived_gender,Female,4214.0,7509.0,0.56119323,gender_assigned_human_seconds
+M011,Fantasy,nonhuman_type_reality,real_world_existing,116.0,3072.0,0.03776042,all_manually_labeled_role_seconds
+M011,Fantasy,nonhuman_type_reality,fantastical,342.0,3072.0,0.11132812,all_manually_labeled_role_seconds
+M011,Fantasy,human_perceived_race,White,3248.0,3248.0,1.0,race_assigned_human_seconds
+M011,Fantasy,human_perceived_race,Black,0.0,3248.0,0.0,race_assigned_human_seconds
+M011,Fantasy,human_perceived_race,Latino/Hispanic,0.0,3248.0,0.0,race_assigned_human_seconds
+M011,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,3248.0,0.0,race_assigned_human_seconds
+M011,Fantasy,human_perceived_race,South Asian,0.0,3248.0,0.0,race_assigned_human_seconds
+M011,Fantasy,human_perceived_race,East Asian,0.0,3248.0,0.0,race_assigned_human_seconds
+M011,Fantasy,human_perceived_race,Other,0.0,3248.0,0.0,race_assigned_human_seconds
+M011,Fantasy,human_perceived_gender,Male,2321.0,3248.0,0.7145936,gender_assigned_human_seconds
+M011,Fantasy,human_perceived_gender,Female,927.0,3248.0,0.2854064,gender_assigned_human_seconds
+M012,Fantasy,nonhuman_type_reality,real_world_existing,0,1226.0,0.0,all_manually_labeled_role_seconds
+M012,Fantasy,nonhuman_type_reality,fantastical,513.0,1226.0,0.41843393,all_manually_labeled_role_seconds
+M012,Fantasy,human_perceived_race,White,908.0,908.0,1.0,race_assigned_human_seconds
+M012,Fantasy,human_perceived_race,Black,0.0,908.0,0.0,race_assigned_human_seconds
+M012,Fantasy,human_perceived_race,Latino/Hispanic,0.0,908.0,0.0,race_assigned_human_seconds
+M012,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,908.0,0.0,race_assigned_human_seconds
+M012,Fantasy,human_perceived_race,South Asian,0.0,908.0,0.0,race_assigned_human_seconds
+M012,Fantasy,human_perceived_race,East Asian,0.0,908.0,0.0,race_assigned_human_seconds
+M012,Fantasy,human_perceived_race,Other,0.0,908.0,0.0,race_assigned_human_seconds
+M012,Fantasy,human_perceived_gender,Male,289.0,908.0,0.31828194,gender_assigned_human_seconds
+M012,Fantasy,human_perceived_gender,Female,619.0,908.0,0.68171806,gender_assigned_human_seconds
+M013,Fantasy,nonhuman_type_reality,real_world_existing,194.0,3630.0,0.05344353,all_manually_labeled_role_seconds
+M013,Fantasy,nonhuman_type_reality,fantastical,1354.0,3630.0,0.37300275,all_manually_labeled_role_seconds
+M013,Fantasy,human_perceived_race,White,1914.0,2958.0,0.64705882,race_assigned_human_seconds
+M013,Fantasy,human_perceived_race,Black,0.0,2958.0,0.0,race_assigned_human_seconds
+M013,Fantasy,human_perceived_race,Latino/Hispanic,1044.0,2958.0,0.35294118,race_assigned_human_seconds
+M013,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,2958.0,0.0,race_assigned_human_seconds
+M013,Fantasy,human_perceived_race,South Asian,0.0,2958.0,0.0,race_assigned_human_seconds
+M013,Fantasy,human_perceived_race,East Asian,0.0,2958.0,0.0,race_assigned_human_seconds
+M013,Fantasy,human_perceived_race,Other,0.0,2958.0,0.0,race_assigned_human_seconds
+M013,Fantasy,human_perceived_gender,Male,1880.0,2958.0,0.63556457,gender_assigned_human_seconds
+M013,Fantasy,human_perceived_gender,Female,1078.0,2958.0,0.36443543,gender_assigned_human_seconds
+M014,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,307.0,2207.0,0.13910285,all_manually_labeled_role_seconds
+M014,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,1014.0,2207.0,0.45944721,all_manually_labeled_role_seconds
+M014,Sci-Fi/Horror/Disaster,human_perceived_race,White,1083.0,1083.0,1.0,race_assigned_human_seconds
+M014,Sci-Fi/Horror/Disaster,human_perceived_race,Black,0.0,1083.0,0.0,race_assigned_human_seconds
+M014,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,0.0,1083.0,0.0,race_assigned_human_seconds
+M014,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,1083.0,0.0,race_assigned_human_seconds
+M014,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,1083.0,0.0,race_assigned_human_seconds
+M014,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,0.0,1083.0,0.0,race_assigned_human_seconds
+M014,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,1083.0,0.0,race_assigned_human_seconds
+M014,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,907.0,1083.0,0.83748846,gender_assigned_human_seconds
+M014,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,176.0,1083.0,0.16251154,gender_assigned_human_seconds
+M015,Pre-existing Stories,nonhuman_type_reality,real_world_existing,32.0,3598.0,0.00889383,all_manually_labeled_role_seconds
+M015,Pre-existing Stories,nonhuman_type_reality,fantastical,1051.0,3598.0,0.29210673,all_manually_labeled_role_seconds
+M015,Pre-existing Stories,human_perceived_race,White,121.0,2912.0,0.0415522,race_assigned_human_seconds
+M015,Pre-existing Stories,human_perceived_race,Black,0.0,2912.0,0.0,race_assigned_human_seconds
+M015,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,2912.0,0.0,race_assigned_human_seconds
+M015,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,0.0,2912.0,0.0,race_assigned_human_seconds
+M015,Pre-existing Stories,human_perceived_race,South Asian,0.0,2912.0,0.0,race_assigned_human_seconds
+M015,Pre-existing Stories,human_perceived_race,East Asian,2791.0,2912.0,0.9584478,race_assigned_human_seconds
+M015,Pre-existing Stories,human_perceived_race,Other,0.0,2912.0,0.0,race_assigned_human_seconds
+M015,Pre-existing Stories,human_perceived_gender,Male,2717.0,2912.0,0.93303571,gender_assigned_human_seconds
+M015,Pre-existing Stories,human_perceived_gender,Female,195.0,2912.0,0.06696429,gender_assigned_human_seconds
+M016,Fantasy,nonhuman_type_reality,real_world_existing,8.0,1314.0,0.00608828,all_manually_labeled_role_seconds
+M016,Fantasy,nonhuman_type_reality,fantastical,1049.0,1314.0,0.79832572,all_manually_labeled_role_seconds
+M016,Fantasy,human_perceived_race,White,383.0,412.0,0.92961165,race_assigned_human_seconds
+M016,Fantasy,human_perceived_race,Black,0.0,412.0,0.0,race_assigned_human_seconds
+M016,Fantasy,human_perceived_race,Latino/Hispanic,0.0,412.0,0.0,race_assigned_human_seconds
+M016,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,412.0,0.0,race_assigned_human_seconds
+M016,Fantasy,human_perceived_race,South Asian,0.0,412.0,0.0,race_assigned_human_seconds
+M016,Fantasy,human_perceived_race,East Asian,29.0,412.0,0.07038835,race_assigned_human_seconds
+M016,Fantasy,human_perceived_race,Other,0.0,412.0,0.0,race_assigned_human_seconds
+M016,Fantasy,human_perceived_gender,Male,377.0,412.0,0.91504854,gender_assigned_human_seconds
+M016,Fantasy,human_perceived_gender,Female,35.0,412.0,0.08495146,gender_assigned_human_seconds
+M017,Drama/Romance,nonhuman_type_reality,real_world_existing,0,8134.0,0.0,all_manually_labeled_role_seconds
+M017,Drama/Romance,nonhuman_type_reality,fantastical,0,8134.0,0.0,all_manually_labeled_role_seconds
+M017,Drama/Romance,human_perceived_race,White,0.0,11163.0,0.0,race_assigned_human_seconds
+M017,Drama/Romance,human_perceived_race,Black,11163.0,11163.0,1.0,race_assigned_human_seconds
+M017,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,11163.0,0.0,race_assigned_human_seconds
+M017,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,11163.0,0.0,race_assigned_human_seconds
+M017,Drama/Romance,human_perceived_race,South Asian,0.0,11163.0,0.0,race_assigned_human_seconds
+M017,Drama/Romance,human_perceived_race,East Asian,0.0,11163.0,0.0,race_assigned_human_seconds
+M017,Drama/Romance,human_perceived_race,Other,0.0,11163.0,0.0,race_assigned_human_seconds
+M017,Drama/Romance,human_perceived_gender,Male,3660.0,11163.0,0.32786885,gender_assigned_human_seconds
+M017,Drama/Romance,human_perceived_gender,Female,7503.0,11163.0,0.67213115,gender_assigned_human_seconds
+M018,Pre-existing Stories,nonhuman_type_reality,real_world_existing,423.0,5925.0,0.07139241,all_manually_labeled_role_seconds
+M018,Pre-existing Stories,nonhuman_type_reality,fantastical,0,5925.0,0.0,all_manually_labeled_role_seconds
+M018,Pre-existing Stories,human_perceived_race,White,3918.0,9066.0,0.43216413,race_assigned_human_seconds
+M018,Pre-existing Stories,human_perceived_race,Black,125.0,9066.0,0.01378778,race_assigned_human_seconds
+M018,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,9066.0,0.0,race_assigned_human_seconds
+M018,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,5023.0,9066.0,0.55404809,race_assigned_human_seconds
+M018,Pre-existing Stories,human_perceived_race,South Asian,0.0,9066.0,0.0,race_assigned_human_seconds
+M018,Pre-existing Stories,human_perceived_race,East Asian,0.0,9066.0,0.0,race_assigned_human_seconds
+M018,Pre-existing Stories,human_perceived_race,Other,0.0,9066.0,0.0,race_assigned_human_seconds
+M018,Pre-existing Stories,human_perceived_gender,Male,8513.0,9066.0,0.93900287,gender_assigned_human_seconds
+M018,Pre-existing Stories,human_perceived_gender,Female,553.0,9066.0,0.06099713,gender_assigned_human_seconds
+M019,Fantasy,nonhuman_type_reality,real_world_existing,0,1267.0,0.0,all_manually_labeled_role_seconds
+M019,Fantasy,nonhuman_type_reality,fantastical,526.0,1267.0,0.41515391,all_manually_labeled_role_seconds
+M019,Fantasy,human_perceived_race,White,847.0,847.0,1.0,race_assigned_human_seconds
+M019,Fantasy,human_perceived_race,Black,0.0,847.0,0.0,race_assigned_human_seconds
+M019,Fantasy,human_perceived_race,Latino/Hispanic,0.0,847.0,0.0,race_assigned_human_seconds
+M019,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,847.0,0.0,race_assigned_human_seconds
+M019,Fantasy,human_perceived_race,South Asian,0.0,847.0,0.0,race_assigned_human_seconds
+M019,Fantasy,human_perceived_race,East Asian,0.0,847.0,0.0,race_assigned_human_seconds
+M019,Fantasy,human_perceived_race,Other,0.0,847.0,0.0,race_assigned_human_seconds
+M019,Fantasy,human_perceived_gender,Male,327.0,847.0,0.38606848,gender_assigned_human_seconds
+M019,Fantasy,human_perceived_gender,Female,520.0,847.0,0.61393152,gender_assigned_human_seconds
+M020,Drama/Romance,nonhuman_type_reality,real_world_existing,0,5129.0,0.0,all_manually_labeled_role_seconds
+M020,Drama/Romance,nonhuman_type_reality,fantastical,0,5129.0,0.0,all_manually_labeled_role_seconds
+M020,Drama/Romance,human_perceived_race,White,0.0,6565.0,0.0,race_assigned_human_seconds
+M020,Drama/Romance,human_perceived_race,Black,6565.0,6565.0,1.0,race_assigned_human_seconds
+M020,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,6565.0,0.0,race_assigned_human_seconds
+M020,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,6565.0,0.0,race_assigned_human_seconds
+M020,Drama/Romance,human_perceived_race,South Asian,0.0,6565.0,0.0,race_assigned_human_seconds
+M020,Drama/Romance,human_perceived_race,East Asian,0.0,6565.0,0.0,race_assigned_human_seconds
+M020,Drama/Romance,human_perceived_race,Other,0.0,6565.0,0.0,race_assigned_human_seconds
+M020,Drama/Romance,human_perceived_gender,Male,2183.0,6565.0,0.33252094,gender_assigned_human_seconds
+M020,Drama/Romance,human_perceived_gender,Female,4382.0,6565.0,0.66747906,gender_assigned_human_seconds
+M021,Drama/Romance,nonhuman_type_reality,real_world_existing,0,3335.0,0.0,all_manually_labeled_role_seconds
+M021,Drama/Romance,nonhuman_type_reality,fantastical,0,3335.0,0.0,all_manually_labeled_role_seconds
+M021,Drama/Romance,human_perceived_race,White,3828.0,3828.0,1.0,race_assigned_human_seconds
+M021,Drama/Romance,human_perceived_race,Black,0.0,3828.0,0.0,race_assigned_human_seconds
+M021,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,3828.0,0.0,race_assigned_human_seconds
+M021,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,3828.0,0.0,race_assigned_human_seconds
+M021,Drama/Romance,human_perceived_race,South Asian,0.0,3828.0,0.0,race_assigned_human_seconds
+M021,Drama/Romance,human_perceived_race,East Asian,0.0,3828.0,0.0,race_assigned_human_seconds
+M021,Drama/Romance,human_perceived_race,Other,0.0,3828.0,0.0,race_assigned_human_seconds
+M021,Drama/Romance,human_perceived_gender,Male,2242.0,3828.0,0.58568443,gender_assigned_human_seconds
+M021,Drama/Romance,human_perceived_gender,Female,1586.0,3828.0,0.41431557,gender_assigned_human_seconds
+M022,Pre-existing Stories,nonhuman_type_reality,real_world_existing,24.0,1784.0,0.01345291,all_manually_labeled_role_seconds
+M022,Pre-existing Stories,nonhuman_type_reality,fantastical,15.0,1784.0,0.00840807,all_manually_labeled_role_seconds
+M022,Pre-existing Stories,human_perceived_race,White,0.0,2038.0,0.0,race_assigned_human_seconds
+M022,Pre-existing Stories,human_perceived_race,Black,392.0,2038.0,0.19234544,race_assigned_human_seconds
+M022,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,2038.0,0.0,race_assigned_human_seconds
+M022,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,1646.0,2038.0,0.80765456,race_assigned_human_seconds
+M022,Pre-existing Stories,human_perceived_race,South Asian,0.0,2038.0,0.0,race_assigned_human_seconds
+M022,Pre-existing Stories,human_perceived_race,East Asian,0.0,2038.0,0.0,race_assigned_human_seconds
+M022,Pre-existing Stories,human_perceived_race,Other,0.0,2038.0,0.0,race_assigned_human_seconds
+M022,Pre-existing Stories,human_perceived_gender,Male,1838.0,2038.0,0.90186457,gender_assigned_human_seconds
+M022,Pre-existing Stories,human_perceived_gender,Female,200.0,2038.0,0.09813543,gender_assigned_human_seconds
+M023,Pre-existing Stories,nonhuman_type_reality,real_world_existing,170.0,4488.0,0.03787879,all_manually_labeled_role_seconds
+M023,Pre-existing Stories,nonhuman_type_reality,fantastical,0,4488.0,0.0,all_manually_labeled_role_seconds
+M023,Pre-existing Stories,human_perceived_race,White,5008.0,5714.0,0.87644382,race_assigned_human_seconds
+M023,Pre-existing Stories,human_perceived_race,Black,409.0,5714.0,0.07157858,race_assigned_human_seconds
+M023,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,5714.0,0.0,race_assigned_human_seconds
+M023,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,0.0,5714.0,0.0,race_assigned_human_seconds
+M023,Pre-existing Stories,human_perceived_race,South Asian,0.0,5714.0,0.0,race_assigned_human_seconds
+M023,Pre-existing Stories,human_perceived_race,East Asian,297.0,5714.0,0.0519776,race_assigned_human_seconds
+M023,Pre-existing Stories,human_perceived_race,Other,0.0,5714.0,0.0,race_assigned_human_seconds
+M023,Pre-existing Stories,human_perceived_gender,Male,3940.0,5714.0,0.68953448,gender_assigned_human_seconds
+M023,Pre-existing Stories,human_perceived_gender,Female,1774.0,5714.0,0.31046552,gender_assigned_human_seconds
+M024,Drama/Romance,nonhuman_type_reality,real_world_existing,0,6265.0,0.0,all_manually_labeled_role_seconds
+M024,Drama/Romance,nonhuman_type_reality,fantastical,0,6265.0,0.0,all_manually_labeled_role_seconds
+M024,Drama/Romance,human_perceived_race,White,5423.0,7305.0,0.74236824,race_assigned_human_seconds
+M024,Drama/Romance,human_perceived_race,Black,0.0,7305.0,0.0,race_assigned_human_seconds
+M024,Drama/Romance,human_perceived_race,Latino/Hispanic,1882.0,7305.0,0.25763176,race_assigned_human_seconds
+M024,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,7305.0,0.0,race_assigned_human_seconds
+M024,Drama/Romance,human_perceived_race,South Asian,0.0,7305.0,0.0,race_assigned_human_seconds
+M024,Drama/Romance,human_perceived_race,East Asian,0.0,7305.0,0.0,race_assigned_human_seconds
+M024,Drama/Romance,human_perceived_race,Other,0.0,7305.0,0.0,race_assigned_human_seconds
+M024,Drama/Romance,human_perceived_gender,Male,2481.0,7305.0,0.33963039,gender_assigned_human_seconds
+M024,Drama/Romance,human_perceived_gender,Female,4824.0,7305.0,0.66036961,gender_assigned_human_seconds
+M025,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,239.0,1588.0,0.15050378,all_manually_labeled_role_seconds
+M025,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,635.0,1588.0,0.39987406,all_manually_labeled_role_seconds
+M025,Sci-Fi/Horror/Disaster,human_perceived_race,White,989.0,1026.0,0.96393762,race_assigned_human_seconds
+M025,Sci-Fi/Horror/Disaster,human_perceived_race,Black,19.0,1026.0,0.01851852,race_assigned_human_seconds
+M025,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,18.0,1026.0,0.01754386,race_assigned_human_seconds
+M025,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,1026.0,0.0,race_assigned_human_seconds
+M025,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,1026.0,0.0,race_assigned_human_seconds
+M025,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,0.0,1026.0,0.0,race_assigned_human_seconds
+M025,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,1026.0,0.0,race_assigned_human_seconds
+M025,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,767.0,1026.0,0.74756335,gender_assigned_human_seconds
+M025,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,259.0,1026.0,0.25243665,gender_assigned_human_seconds
+M026,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,235.0,2889.0,0.08134303,all_manually_labeled_role_seconds
+M026,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,1306.0,2889.0,0.45205954,all_manually_labeled_role_seconds
+M026,Sci-Fi/Horror/Disaster,human_perceived_race,White,219.0,1802.0,0.12153163,race_assigned_human_seconds
+M026,Sci-Fi/Horror/Disaster,human_perceived_race,Black,0.0,1802.0,0.0,race_assigned_human_seconds
+M026,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,1583.0,1802.0,0.87846837,race_assigned_human_seconds
+M026,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,1802.0,0.0,race_assigned_human_seconds
+M026,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,1802.0,0.0,race_assigned_human_seconds
+M026,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,0.0,1802.0,0.0,race_assigned_human_seconds
+M026,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,1802.0,0.0,race_assigned_human_seconds
+M026,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,1530.0,1802.0,0.8490566,gender_assigned_human_seconds
+M026,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,272.0,1802.0,0.1509434,gender_assigned_human_seconds
+M027,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,0,1194.0,0.0,all_manually_labeled_role_seconds
+M027,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,0,1194.0,0.0,all_manually_labeled_role_seconds
+M027,Sci-Fi/Horror/Disaster,human_perceived_race,White,888.0,1572.0,0.5648855,race_assigned_human_seconds
+M027,Sci-Fi/Horror/Disaster,human_perceived_race,Black,0.0,1572.0,0.0,race_assigned_human_seconds
+M027,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,684.0,1572.0,0.4351145,race_assigned_human_seconds
+M027,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,1572.0,0.0,race_assigned_human_seconds
+M027,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,1572.0,0.0,race_assigned_human_seconds
+M027,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,0.0,1572.0,0.0,race_assigned_human_seconds
+M027,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,1572.0,0.0,race_assigned_human_seconds
+M027,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,916.0,1572.0,0.5826972,gender_assigned_human_seconds
+M027,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,656.0,1572.0,0.4173028,gender_assigned_human_seconds
+M028,Fantasy,nonhuman_type_reality,real_world_existing,104.0,3970.0,0.02619647,all_manually_labeled_role_seconds
+M028,Fantasy,nonhuman_type_reality,fantastical,1322.0,3970.0,0.33299748,all_manually_labeled_role_seconds
+M028,Fantasy,human_perceived_race,White,3128.0,5767.0,0.54239639,race_assigned_human_seconds
+M028,Fantasy,human_perceived_race,Black,0.0,5767.0,0.0,race_assigned_human_seconds
+M028,Fantasy,human_perceived_race,Latino/Hispanic,1663.0,5767.0,0.28836483,race_assigned_human_seconds
+M028,Fantasy,human_perceived_race,Middle Eastern/North African,976.0,5767.0,0.16923877,race_assigned_human_seconds
+M028,Fantasy,human_perceived_race,South Asian,0.0,5767.0,0.0,race_assigned_human_seconds
+M028,Fantasy,human_perceived_race,East Asian,0.0,5767.0,0.0,race_assigned_human_seconds
+M028,Fantasy,human_perceived_race,Other,0.0,5767.0,0.0,race_assigned_human_seconds
+M028,Fantasy,human_perceived_gender,Male,5767.0,5767.0,1.0,gender_assigned_human_seconds
+M028,Fantasy,human_perceived_gender,Female,0.0,5767.0,0.0,gender_assigned_human_seconds
+M029,Fantasy,nonhuman_type_reality,real_world_existing,0,4739.0,0.0,all_manually_labeled_role_seconds
+M029,Fantasy,nonhuman_type_reality,fantastical,1235.0,4739.0,0.2606035,all_manually_labeled_role_seconds
+M029,Fantasy,human_perceived_race,White,4305.0,4305.0,1.0,race_assigned_human_seconds
+M029,Fantasy,human_perceived_race,Black,0.0,4305.0,0.0,race_assigned_human_seconds
+M029,Fantasy,human_perceived_race,Latino/Hispanic,0.0,4305.0,0.0,race_assigned_human_seconds
+M029,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,4305.0,0.0,race_assigned_human_seconds
+M029,Fantasy,human_perceived_race,South Asian,0.0,4305.0,0.0,race_assigned_human_seconds
+M029,Fantasy,human_perceived_race,East Asian,0.0,4305.0,0.0,race_assigned_human_seconds
+M029,Fantasy,human_perceived_race,Other,0.0,4305.0,0.0,race_assigned_human_seconds
+M029,Fantasy,human_perceived_gender,Male,1374.0,4305.0,0.31916376,gender_assigned_human_seconds
+M029,Fantasy,human_perceived_gender,Female,2931.0,4305.0,0.68083624,gender_assigned_human_seconds
+M030,Pre-existing Stories,nonhuman_type_reality,real_world_existing,23.0,606.0,0.0379538,all_manually_labeled_role_seconds
+M030,Pre-existing Stories,nonhuman_type_reality,fantastical,117.0,606.0,0.19306931,all_manually_labeled_role_seconds
+M030,Pre-existing Stories,human_perceived_race,White,0.0,1036.0,0.0,race_assigned_human_seconds
+M030,Pre-existing Stories,human_perceived_race,Black,26.0,1036.0,0.02509653,race_assigned_human_seconds
+M030,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,1036.0,0.0,race_assigned_human_seconds
+M030,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,1010.0,1036.0,0.97490347,race_assigned_human_seconds
+M030,Pre-existing Stories,human_perceived_race,South Asian,0.0,1036.0,0.0,race_assigned_human_seconds
+M030,Pre-existing Stories,human_perceived_race,East Asian,0.0,1036.0,0.0,race_assigned_human_seconds
+M030,Pre-existing Stories,human_perceived_race,Other,0.0,1036.0,0.0,race_assigned_human_seconds
+M030,Pre-existing Stories,human_perceived_gender,Male,973.0,1036.0,0.93918919,gender_assigned_human_seconds
+M030,Pre-existing Stories,human_perceived_gender,Female,63.0,1036.0,0.06081081,gender_assigned_human_seconds
+M031,Fantasy,nonhuman_type_reality,real_world_existing,0,3325.0,0.0,all_manually_labeled_role_seconds
+M031,Fantasy,nonhuman_type_reality,fantastical,921.0,3325.0,0.27699248,all_manually_labeled_role_seconds
+M031,Fantasy,human_perceived_race,White,3677.0,3677.0,1.0,race_assigned_human_seconds
+M031,Fantasy,human_perceived_race,Black,0.0,3677.0,0.0,race_assigned_human_seconds
+M031,Fantasy,human_perceived_race,Latino/Hispanic,0.0,3677.0,0.0,race_assigned_human_seconds
+M031,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,3677.0,0.0,race_assigned_human_seconds
+M031,Fantasy,human_perceived_race,South Asian,0.0,3677.0,0.0,race_assigned_human_seconds
+M031,Fantasy,human_perceived_race,East Asian,0.0,3677.0,0.0,race_assigned_human_seconds
+M031,Fantasy,human_perceived_race,Other,0.0,3677.0,0.0,race_assigned_human_seconds
+M031,Fantasy,human_perceived_gender,Male,1638.0,3677.0,0.44547185,gender_assigned_human_seconds
+M031,Fantasy,human_perceived_gender,Female,2039.0,3677.0,0.55452815,gender_assigned_human_seconds
+M032,Drama/Romance,nonhuman_type_reality,real_world_existing,0,4180.0,0.0,all_manually_labeled_role_seconds
+M032,Drama/Romance,nonhuman_type_reality,fantastical,0,4180.0,0.0,all_manually_labeled_role_seconds
+M032,Drama/Romance,human_perceived_race,White,999.0,5687.0,0.17566379,race_assigned_human_seconds
+M032,Drama/Romance,human_perceived_race,Black,3407.0,5687.0,0.59908563,race_assigned_human_seconds
+M032,Drama/Romance,human_perceived_race,Latino/Hispanic,1281.0,5687.0,0.22525057,race_assigned_human_seconds
+M032,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,5687.0,0.0,race_assigned_human_seconds
+M032,Drama/Romance,human_perceived_race,South Asian,0.0,5687.0,0.0,race_assigned_human_seconds
+M032,Drama/Romance,human_perceived_race,East Asian,0.0,5687.0,0.0,race_assigned_human_seconds
+M032,Drama/Romance,human_perceived_race,Other,0.0,5687.0,0.0,race_assigned_human_seconds
+M032,Drama/Romance,human_perceived_gender,Male,2603.0,5687.0,0.45771057,gender_assigned_human_seconds
+M032,Drama/Romance,human_perceived_gender,Female,3084.0,5687.0,0.54228943,gender_assigned_human_seconds
+M033,Drama/Romance,nonhuman_type_reality,real_world_existing,0,3773.0,0.0,all_manually_labeled_role_seconds
+M033,Drama/Romance,nonhuman_type_reality,fantastical,0,3773.0,0.0,all_manually_labeled_role_seconds
+M033,Drama/Romance,human_perceived_race,White,4246.0,4246.0,1.0,race_assigned_human_seconds
+M033,Drama/Romance,human_perceived_race,Black,0.0,4246.0,0.0,race_assigned_human_seconds
+M033,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,4246.0,0.0,race_assigned_human_seconds
+M033,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,4246.0,0.0,race_assigned_human_seconds
+M033,Drama/Romance,human_perceived_race,South Asian,0.0,4246.0,0.0,race_assigned_human_seconds
+M033,Drama/Romance,human_perceived_race,East Asian,0.0,4246.0,0.0,race_assigned_human_seconds
+M033,Drama/Romance,human_perceived_race,Other,0.0,4246.0,0.0,race_assigned_human_seconds
+M033,Drama/Romance,human_perceived_gender,Male,2328.0,4246.0,0.54828073,gender_assigned_human_seconds
+M033,Drama/Romance,human_perceived_gender,Female,1918.0,4246.0,0.45171927,gender_assigned_human_seconds
+M034,Drama/Romance,nonhuman_type_reality,real_world_existing,13.0,7764.0,0.00167439,all_manually_labeled_role_seconds
+M034,Drama/Romance,nonhuman_type_reality,fantastical,0,7764.0,0.0,all_manually_labeled_role_seconds
+M034,Drama/Romance,human_perceived_race,White,0.0,11868.0,0.0,race_assigned_human_seconds
+M034,Drama/Romance,human_perceived_race,Black,11868.0,11868.0,1.0,race_assigned_human_seconds
+M034,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,11868.0,0.0,race_assigned_human_seconds
+M034,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,11868.0,0.0,race_assigned_human_seconds
+M034,Drama/Romance,human_perceived_race,South Asian,0.0,11868.0,0.0,race_assigned_human_seconds
+M034,Drama/Romance,human_perceived_race,East Asian,0.0,11868.0,0.0,race_assigned_human_seconds
+M034,Drama/Romance,human_perceived_race,Other,0.0,11868.0,0.0,race_assigned_human_seconds
+M034,Drama/Romance,human_perceived_gender,Male,5721.0,11868.0,0.48205258,gender_assigned_human_seconds
+M034,Drama/Romance,human_perceived_gender,Female,6147.0,11868.0,0.51794742,gender_assigned_human_seconds
+M035,Drama/Romance,nonhuman_type_reality,real_world_existing,0,8239.0,0.0,all_manually_labeled_role_seconds
+M035,Drama/Romance,nonhuman_type_reality,fantastical,0,8239.0,0.0,all_manually_labeled_role_seconds
+M035,Drama/Romance,human_perceived_race,White,0.0,15374.0,0.0,race_assigned_human_seconds
+M035,Drama/Romance,human_perceived_race,Black,15374.0,15374.0,1.0,race_assigned_human_seconds
+M035,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,15374.0,0.0,race_assigned_human_seconds
+M035,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,15374.0,0.0,race_assigned_human_seconds
+M035,Drama/Romance,human_perceived_race,South Asian,0.0,15374.0,0.0,race_assigned_human_seconds
+M035,Drama/Romance,human_perceived_race,East Asian,0.0,15374.0,0.0,race_assigned_human_seconds
+M035,Drama/Romance,human_perceived_race,Other,0.0,15374.0,0.0,race_assigned_human_seconds
+M035,Drama/Romance,human_perceived_gender,Male,7894.0,15374.0,0.51346429,gender_assigned_human_seconds
+M035,Drama/Romance,human_perceived_gender,Female,7480.0,15374.0,0.48653571,gender_assigned_human_seconds
+M036,Drama/Romance,nonhuman_type_reality,real_world_existing,20.0,3528.0,0.00566893,all_manually_labeled_role_seconds
+M036,Drama/Romance,nonhuman_type_reality,fantastical,0,3528.0,0.0,all_manually_labeled_role_seconds
+M036,Drama/Romance,human_perceived_race,White,3413.0,4876.0,0.69995898,race_assigned_human_seconds
+M036,Drama/Romance,human_perceived_race,Black,0.0,4876.0,0.0,race_assigned_human_seconds
+M036,Drama/Romance,human_perceived_race,Latino/Hispanic,1463.0,4876.0,0.30004102,race_assigned_human_seconds
+M036,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,4876.0,0.0,race_assigned_human_seconds
+M036,Drama/Romance,human_perceived_race,South Asian,0.0,4876.0,0.0,race_assigned_human_seconds
+M036,Drama/Romance,human_perceived_race,East Asian,0.0,4876.0,0.0,race_assigned_human_seconds
+M036,Drama/Romance,human_perceived_race,Other,0.0,4876.0,0.0,race_assigned_human_seconds
+M036,Drama/Romance,human_perceived_gender,Male,1193.0,4876.0,0.24466776,gender_assigned_human_seconds
+M036,Drama/Romance,human_perceived_gender,Female,3683.0,4876.0,0.75533224,gender_assigned_human_seconds
+M037,Drama/Romance,nonhuman_type_reality,real_world_existing,0,4100.0,0.0,all_manually_labeled_role_seconds
+M037,Drama/Romance,nonhuman_type_reality,fantastical,0,4100.0,0.0,all_manually_labeled_role_seconds
+M037,Drama/Romance,human_perceived_race,White,809.0,4964.0,0.16297341,race_assigned_human_seconds
+M037,Drama/Romance,human_perceived_race,Black,4113.0,4964.0,0.82856567,race_assigned_human_seconds
+M037,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,4964.0,0.0,race_assigned_human_seconds
+M037,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,4964.0,0.0,race_assigned_human_seconds
+M037,Drama/Romance,human_perceived_race,South Asian,0.0,4964.0,0.0,race_assigned_human_seconds
+M037,Drama/Romance,human_perceived_race,East Asian,42.0,4964.0,0.00846092,race_assigned_human_seconds
+M037,Drama/Romance,human_perceived_race,Other,0.0,4964.0,0.0,race_assigned_human_seconds
+M037,Drama/Romance,human_perceived_gender,Male,1762.0,4964.0,0.35495568,gender_assigned_human_seconds
+M037,Drama/Romance,human_perceived_gender,Female,3202.0,4964.0,0.64504432,gender_assigned_human_seconds
+M038,Drama/Romance,nonhuman_type_reality,real_world_existing,0,4080.0,0.0,all_manually_labeled_role_seconds
+M038,Drama/Romance,nonhuman_type_reality,fantastical,0,4080.0,0.0,all_manually_labeled_role_seconds
+M038,Drama/Romance,human_perceived_race,White,4207.0,4589.0,0.91675746,race_assigned_human_seconds
+M038,Drama/Romance,human_perceived_race,Black,280.0,4589.0,0.06101547,race_assigned_human_seconds
+M038,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,4589.0,0.0,race_assigned_human_seconds
+M038,Drama/Romance,human_perceived_race,Middle Eastern/North African,102.0,4589.0,0.02222706,race_assigned_human_seconds
+M038,Drama/Romance,human_perceived_race,South Asian,0.0,4589.0,0.0,race_assigned_human_seconds
+M038,Drama/Romance,human_perceived_race,East Asian,0.0,4589.0,0.0,race_assigned_human_seconds
+M038,Drama/Romance,human_perceived_race,Other,0.0,4589.0,0.0,race_assigned_human_seconds
+M038,Drama/Romance,human_perceived_gender,Male,2521.0,4589.0,0.54935716,gender_assigned_human_seconds
+M038,Drama/Romance,human_perceived_gender,Female,2068.0,4589.0,0.45064284,gender_assigned_human_seconds
+M039,Drama/Romance,nonhuman_type_reality,real_world_existing,0,2583.0,0.0,all_manually_labeled_role_seconds
+M039,Drama/Romance,nonhuman_type_reality,fantastical,0,2583.0,0.0,all_manually_labeled_role_seconds
+M039,Drama/Romance,human_perceived_race,White,0.0,2980.0,0.0,race_assigned_human_seconds
+M039,Drama/Romance,human_perceived_race,Black,0.0,2980.0,0.0,race_assigned_human_seconds
+M039,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,2980.0,0.0,race_assigned_human_seconds
+M039,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,2980.0,0.0,race_assigned_human_seconds
+M039,Drama/Romance,human_perceived_race,South Asian,2980.0,2980.0,1.0,race_assigned_human_seconds
+M039,Drama/Romance,human_perceived_race,East Asian,0.0,2980.0,0.0,race_assigned_human_seconds
+M039,Drama/Romance,human_perceived_race,Other,0.0,2980.0,0.0,race_assigned_human_seconds
+M039,Drama/Romance,human_perceived_gender,Male,1199.0,2980.0,0.40234899,gender_assigned_human_seconds
+M039,Drama/Romance,human_perceived_gender,Female,1781.0,2980.0,0.59765101,gender_assigned_human_seconds
+M040,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,277.0,1053.0,0.26305793,all_manually_labeled_role_seconds
+M040,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,32.0,1053.0,0.03038936,all_manually_labeled_role_seconds
+M040,Sci-Fi/Horror/Disaster,human_perceived_race,White,740.0,943.0,0.78472959,race_assigned_human_seconds
+M040,Sci-Fi/Horror/Disaster,human_perceived_race,Black,48.0,943.0,0.05090138,race_assigned_human_seconds
+M040,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,155.0,943.0,0.16436903,race_assigned_human_seconds
+M040,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,943.0,0.0,race_assigned_human_seconds
+M040,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,943.0,0.0,race_assigned_human_seconds
+M040,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,0.0,943.0,0.0,race_assigned_human_seconds
+M040,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,943.0,0.0,race_assigned_human_seconds
+M040,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,788.0,943.0,0.83563097,gender_assigned_human_seconds
+M040,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,155.0,943.0,0.16436903,gender_assigned_human_seconds
+M041,Fantasy,nonhuman_type_reality,real_world_existing,242.0,2104.0,0.11501901,all_manually_labeled_role_seconds
+M041,Fantasy,nonhuman_type_reality,fantastical,576.0,2104.0,0.27376426,all_manually_labeled_role_seconds
+M041,Fantasy,human_perceived_race,White,1171.0,1608.0,0.72823383,race_assigned_human_seconds
+M041,Fantasy,human_perceived_race,Black,22.0,1608.0,0.01368159,race_assigned_human_seconds
+M041,Fantasy,human_perceived_race,Latino/Hispanic,159.0,1608.0,0.0988806,race_assigned_human_seconds
+M041,Fantasy,human_perceived_race,Middle Eastern/North African,256.0,1608.0,0.15920398,race_assigned_human_seconds
+M041,Fantasy,human_perceived_race,South Asian,0.0,1608.0,0.0,race_assigned_human_seconds
+M041,Fantasy,human_perceived_race,East Asian,0.0,1608.0,0.0,race_assigned_human_seconds
+M041,Fantasy,human_perceived_race,Other,0.0,1608.0,0.0,race_assigned_human_seconds
+M041,Fantasy,human_perceived_gender,Male,1401.0,1608.0,0.87126866,gender_assigned_human_seconds
+M041,Fantasy,human_perceived_gender,Female,207.0,1608.0,0.12873134,gender_assigned_human_seconds
+M042,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,0,3074.0,0.0,all_manually_labeled_role_seconds
+M042,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,1649.0,3074.0,0.53643461,all_manually_labeled_role_seconds
+M042,Sci-Fi/Horror/Disaster,human_perceived_race,White,831.0,1551.0,0.53578337,race_assigned_human_seconds
+M042,Sci-Fi/Horror/Disaster,human_perceived_race,Black,0.0,1551.0,0.0,race_assigned_human_seconds
+M042,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,720.0,1551.0,0.46421663,race_assigned_human_seconds
+M042,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,1551.0,0.0,race_assigned_human_seconds
+M042,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,1551.0,0.0,race_assigned_human_seconds
+M042,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,0.0,1551.0,0.0,race_assigned_human_seconds
+M042,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,1551.0,0.0,race_assigned_human_seconds
+M042,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,746.0,1551.0,0.48098001,gender_assigned_human_seconds
+M042,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,805.0,1551.0,0.51901999,gender_assigned_human_seconds
+M043,Pre-existing Stories,nonhuman_type_reality,real_world_existing,49.0,928.0,0.05280172,all_manually_labeled_role_seconds
+M043,Pre-existing Stories,nonhuman_type_reality,fantastical,0,928.0,0.0,all_manually_labeled_role_seconds
+M043,Pre-existing Stories,human_perceived_race,White,493.0,1239.0,0.39790153,race_assigned_human_seconds
+M043,Pre-existing Stories,human_perceived_race,Black,0.0,1239.0,0.0,race_assigned_human_seconds
+M043,Pre-existing Stories,human_perceived_race,Latino/Hispanic,674.0,1239.0,0.54398709,race_assigned_human_seconds
+M043,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,72.0,1239.0,0.05811138,race_assigned_human_seconds
+M043,Pre-existing Stories,human_perceived_race,South Asian,0.0,1239.0,0.0,race_assigned_human_seconds
+M043,Pre-existing Stories,human_perceived_race,East Asian,0.0,1239.0,0.0,race_assigned_human_seconds
+M043,Pre-existing Stories,human_perceived_race,Other,0.0,1239.0,0.0,race_assigned_human_seconds
+M043,Pre-existing Stories,human_perceived_gender,Male,1239.0,1239.0,1.0,gender_assigned_human_seconds
+M043,Pre-existing Stories,human_perceived_gender,Female,0.0,1239.0,0.0,gender_assigned_human_seconds
+M044,Drama/Romance,nonhuman_type_reality,real_world_existing,19.0,2240.0,0.00848214,all_manually_labeled_role_seconds
+M044,Drama/Romance,nonhuman_type_reality,fantastical,0,2240.0,0.0,all_manually_labeled_role_seconds
+M044,Drama/Romance,human_perceived_race,White,0.0,2876.0,0.0,race_assigned_human_seconds
+M044,Drama/Romance,human_perceived_race,Black,2876.0,2876.0,1.0,race_assigned_human_seconds
+M044,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,2876.0,0.0,race_assigned_human_seconds
+M044,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,2876.0,0.0,race_assigned_human_seconds
+M044,Drama/Romance,human_perceived_race,South Asian,0.0,2876.0,0.0,race_assigned_human_seconds
+M044,Drama/Romance,human_perceived_race,East Asian,0.0,2876.0,0.0,race_assigned_human_seconds
+M044,Drama/Romance,human_perceived_race,Other,0.0,2876.0,0.0,race_assigned_human_seconds
+M044,Drama/Romance,human_perceived_gender,Male,431.0,2876.0,0.14986092,gender_assigned_human_seconds
+M044,Drama/Romance,human_perceived_gender,Female,2445.0,2876.0,0.85013908,gender_assigned_human_seconds
+M045,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,0,858.0,0.0,all_manually_labeled_role_seconds
+M045,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,0,858.0,0.0,all_manually_labeled_role_seconds
+M045,Sci-Fi/Horror/Disaster,human_perceived_race,White,0.0,874.0,0.0,race_assigned_human_seconds
+M045,Sci-Fi/Horror/Disaster,human_perceived_race,Black,0.0,874.0,0.0,race_assigned_human_seconds
+M045,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,874.0,874.0,1.0,race_assigned_human_seconds
+M045,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,874.0,0.0,race_assigned_human_seconds
+M045,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,874.0,0.0,race_assigned_human_seconds
+M045,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,0.0,874.0,0.0,race_assigned_human_seconds
+M045,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,874.0,0.0,race_assigned_human_seconds
+M045,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,0.0,874.0,0.0,gender_assigned_human_seconds
+M045,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,874.0,874.0,1.0,gender_assigned_human_seconds
+M046,Drama/Romance,nonhuman_type_reality,real_world_existing,0,3996.0,0.0,all_manually_labeled_role_seconds
+M046,Drama/Romance,nonhuman_type_reality,fantastical,0,3996.0,0.0,all_manually_labeled_role_seconds
+M046,Drama/Romance,human_perceived_race,White,4349.0,5025.0,0.86547264,race_assigned_human_seconds
+M046,Drama/Romance,human_perceived_race,Black,0.0,5025.0,0.0,race_assigned_human_seconds
+M046,Drama/Romance,human_perceived_race,Latino/Hispanic,676.0,5025.0,0.13452736,race_assigned_human_seconds
+M046,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,5025.0,0.0,race_assigned_human_seconds
+M046,Drama/Romance,human_perceived_race,South Asian,0.0,5025.0,0.0,race_assigned_human_seconds
+M046,Drama/Romance,human_perceived_race,East Asian,0.0,5025.0,0.0,race_assigned_human_seconds
+M046,Drama/Romance,human_perceived_race,Other,0.0,5025.0,0.0,race_assigned_human_seconds
+M046,Drama/Romance,human_perceived_gender,Male,1383.0,5025.0,0.27522388,gender_assigned_human_seconds
+M046,Drama/Romance,human_perceived_gender,Female,3642.0,5025.0,0.72477612,gender_assigned_human_seconds
+M047,Pre-existing Stories,nonhuman_type_reality,real_world_existing,0,1741.0,0.0,all_manually_labeled_role_seconds
+M047,Pre-existing Stories,nonhuman_type_reality,fantastical,222.0,1741.0,0.12751292,all_manually_labeled_role_seconds
+M047,Pre-existing Stories,human_perceived_race,White,0.0,1899.0,0.0,race_assigned_human_seconds
+M047,Pre-existing Stories,human_perceived_race,Black,0.0,1899.0,0.0,race_assigned_human_seconds
+M047,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,1899.0,0.0,race_assigned_human_seconds
+M047,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,0.0,1899.0,0.0,race_assigned_human_seconds
+M047,Pre-existing Stories,human_perceived_race,South Asian,1899.0,1899.0,1.0,race_assigned_human_seconds
+M047,Pre-existing Stories,human_perceived_race,East Asian,0.0,1899.0,0.0,race_assigned_human_seconds
+M047,Pre-existing Stories,human_perceived_race,Other,0.0,1899.0,0.0,race_assigned_human_seconds
+M047,Pre-existing Stories,human_perceived_gender,Male,1457.0,1899.0,0.76724592,gender_assigned_human_seconds
+M047,Pre-existing Stories,human_perceived_gender,Female,442.0,1899.0,0.23275408,gender_assigned_human_seconds
+M048,Drama/Romance,nonhuman_type_reality,real_world_existing,0,9543.0,0.0,all_manually_labeled_role_seconds
+M048,Drama/Romance,nonhuman_type_reality,fantastical,0,9543.0,0.0,all_manually_labeled_role_seconds
+M048,Drama/Romance,human_perceived_race,White,0.0,16191.0,0.0,race_assigned_human_seconds
+M048,Drama/Romance,human_perceived_race,Black,16191.0,16191.0,1.0,race_assigned_human_seconds
+M048,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,16191.0,0.0,race_assigned_human_seconds
+M048,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,16191.0,0.0,race_assigned_human_seconds
+M048,Drama/Romance,human_perceived_race,South Asian,0.0,16191.0,0.0,race_assigned_human_seconds
+M048,Drama/Romance,human_perceived_race,East Asian,0.0,16191.0,0.0,race_assigned_human_seconds
+M048,Drama/Romance,human_perceived_race,Other,0.0,16191.0,0.0,race_assigned_human_seconds
+M048,Drama/Romance,human_perceived_gender,Male,6404.0,16191.0,0.39552838,gender_assigned_human_seconds
+M048,Drama/Romance,human_perceived_gender,Female,9787.0,16191.0,0.60447162,gender_assigned_human_seconds
+M049,Fantasy,nonhuman_type_reality,real_world_existing,0,5365.0,0.0,all_manually_labeled_role_seconds
+M049,Fantasy,nonhuman_type_reality,fantastical,16.0,5365.0,0.00298229,all_manually_labeled_role_seconds
+M049,Fantasy,human_perceived_race,White,4215.0,6415.0,0.65705378,race_assigned_human_seconds
+M049,Fantasy,human_perceived_race,Black,0.0,6415.0,0.0,race_assigned_human_seconds
+M049,Fantasy,human_perceived_race,Latino/Hispanic,2200.0,6415.0,0.34294622,race_assigned_human_seconds
+M049,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,6415.0,0.0,race_assigned_human_seconds
+M049,Fantasy,human_perceived_race,South Asian,0.0,6415.0,0.0,race_assigned_human_seconds
+M049,Fantasy,human_perceived_race,East Asian,0.0,6415.0,0.0,race_assigned_human_seconds
+M049,Fantasy,human_perceived_race,Other,0.0,6415.0,0.0,race_assigned_human_seconds
+M049,Fantasy,human_perceived_gender,Male,2579.0,6415.0,0.4020265,gender_assigned_human_seconds
+M049,Fantasy,human_perceived_gender,Female,3836.0,6415.0,0.5979735,gender_assigned_human_seconds
+M050,Drama/Romance,nonhuman_type_reality,real_world_existing,0,1785.0,0.0,all_manually_labeled_role_seconds
+M050,Drama/Romance,nonhuman_type_reality,fantastical,0,1785.0,0.0,all_manually_labeled_role_seconds
+M050,Drama/Romance,human_perceived_race,White,0.0,2303.0,0.0,race_assigned_human_seconds
+M050,Drama/Romance,human_perceived_race,Black,0.0,2303.0,0.0,race_assigned_human_seconds
+M050,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,2303.0,0.0,race_assigned_human_seconds
+M050,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,2303.0,0.0,race_assigned_human_seconds
+M050,Drama/Romance,human_perceived_race,South Asian,2188.0,2303.0,0.95006513,race_assigned_human_seconds
+M050,Drama/Romance,human_perceived_race,East Asian,115.0,2303.0,0.04993487,race_assigned_human_seconds
+M050,Drama/Romance,human_perceived_race,Other,0.0,2303.0,0.0,race_assigned_human_seconds
+M050,Drama/Romance,human_perceived_gender,Male,914.0,2303.0,0.39687364,gender_assigned_human_seconds
+M050,Drama/Romance,human_perceived_gender,Female,1389.0,2303.0,0.60312636,gender_assigned_human_seconds
+M051,Fantasy,nonhuman_type_reality,real_world_existing,33.0,4245.0,0.00777385,all_manually_labeled_role_seconds
+M051,Fantasy,nonhuman_type_reality,fantastical,943.0,4245.0,0.2221437,all_manually_labeled_role_seconds
+M051,Fantasy,human_perceived_race,White,3513.0,3569.0,0.98430933,race_assigned_human_seconds
+M051,Fantasy,human_perceived_race,Black,0.0,3569.0,0.0,race_assigned_human_seconds
+M051,Fantasy,human_perceived_race,Latino/Hispanic,0.0,3569.0,0.0,race_assigned_human_seconds
+M051,Fantasy,human_perceived_race,Middle Eastern/North African,56.0,3569.0,0.01569067,race_assigned_human_seconds
+M051,Fantasy,human_perceived_race,South Asian,0.0,3569.0,0.0,race_assigned_human_seconds
+M051,Fantasy,human_perceived_race,East Asian,0.0,3569.0,0.0,race_assigned_human_seconds
+M051,Fantasy,human_perceived_race,Other,0.0,3569.0,0.0,race_assigned_human_seconds
+M051,Fantasy,human_perceived_gender,Male,1943.0,3569.0,0.5444102,gender_assigned_human_seconds
+M051,Fantasy,human_perceived_gender,Female,1626.0,3569.0,0.4555898,gender_assigned_human_seconds
+M052,Pre-existing Stories,nonhuman_type_reality,real_world_existing,78.0,1937.0,0.04026846,all_manually_labeled_role_seconds
+M052,Pre-existing Stories,nonhuman_type_reality,fantastical,88.0,1937.0,0.04543108,all_manually_labeled_role_seconds
+M052,Pre-existing Stories,human_perceived_race,White,1718.0,2136.0,0.80430712,race_assigned_human_seconds
+M052,Pre-existing Stories,human_perceived_race,Black,0.0,2136.0,0.0,race_assigned_human_seconds
+M052,Pre-existing Stories,human_perceived_race,Latino/Hispanic,114.0,2136.0,0.05337079,race_assigned_human_seconds
+M052,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,304.0,2136.0,0.1423221,race_assigned_human_seconds
+M052,Pre-existing Stories,human_perceived_race,South Asian,0.0,2136.0,0.0,race_assigned_human_seconds
+M052,Pre-existing Stories,human_perceived_race,East Asian,0.0,2136.0,0.0,race_assigned_human_seconds
+M052,Pre-existing Stories,human_perceived_race,Other,0.0,2136.0,0.0,race_assigned_human_seconds
+M052,Pre-existing Stories,human_perceived_gender,Male,1910.0,2136.0,0.89419476,gender_assigned_human_seconds
+M052,Pre-existing Stories,human_perceived_gender,Female,226.0,2136.0,0.10580524,gender_assigned_human_seconds
+M053,Fantasy,nonhuman_type_reality,real_world_existing,238.0,1875.0,0.12693333,all_manually_labeled_role_seconds
+M053,Fantasy,nonhuman_type_reality,fantastical,0,1875.0,0.0,all_manually_labeled_role_seconds
+M053,Fantasy,human_perceived_race,White,2372.0,2372.0,1.0,race_assigned_human_seconds
+M053,Fantasy,human_perceived_race,Black,0.0,2372.0,0.0,race_assigned_human_seconds
+M053,Fantasy,human_perceived_race,Latino/Hispanic,0.0,2372.0,0.0,race_assigned_human_seconds
+M053,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,2372.0,0.0,race_assigned_human_seconds
+M053,Fantasy,human_perceived_race,South Asian,0.0,2372.0,0.0,race_assigned_human_seconds
+M053,Fantasy,human_perceived_race,East Asian,0.0,2372.0,0.0,race_assigned_human_seconds
+M053,Fantasy,human_perceived_race,Other,0.0,2372.0,0.0,race_assigned_human_seconds
+M053,Fantasy,human_perceived_gender,Male,889.0,2372.0,0.37478921,gender_assigned_human_seconds
+M053,Fantasy,human_perceived_gender,Female,1483.0,2372.0,0.62521079,gender_assigned_human_seconds
+M054,Drama/Romance,nonhuman_type_reality,real_world_existing,0,11535.0,0.0,all_manually_labeled_role_seconds
+M054,Drama/Romance,nonhuman_type_reality,fantastical,0,11535.0,0.0,all_manually_labeled_role_seconds
+M054,Drama/Romance,human_perceived_race,White,630.0,13327.0,0.04727245,race_assigned_human_seconds
+M054,Drama/Romance,human_perceived_race,Black,12275.0,13327.0,0.9210625,race_assigned_human_seconds
+M054,Drama/Romance,human_perceived_race,Latino/Hispanic,189.0,13327.0,0.01418174,race_assigned_human_seconds
+M054,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,13327.0,0.0,race_assigned_human_seconds
+M054,Drama/Romance,human_perceived_race,South Asian,0.0,13327.0,0.0,race_assigned_human_seconds
+M054,Drama/Romance,human_perceived_race,East Asian,233.0,13327.0,0.0174833,race_assigned_human_seconds
+M054,Drama/Romance,human_perceived_race,Other,0.0,13327.0,0.0,race_assigned_human_seconds
+M054,Drama/Romance,human_perceived_gender,Male,5854.0,13327.0,0.43925865,gender_assigned_human_seconds
+M054,Drama/Romance,human_perceived_gender,Female,7473.0,13327.0,0.56074135,gender_assigned_human_seconds
+M055,Pre-existing Stories,nonhuman_type_reality,real_world_existing,0,674.0,0.0,all_manually_labeled_role_seconds
+M055,Pre-existing Stories,nonhuman_type_reality,fantastical,187.0,674.0,0.27744807,all_manually_labeled_role_seconds
+M055,Pre-existing Stories,human_perceived_race,White,25.0,1049.0,0.02383222,race_assigned_human_seconds
+M055,Pre-existing Stories,human_perceived_race,Black,0.0,1049.0,0.0,race_assigned_human_seconds
+M055,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,1049.0,0.0,race_assigned_human_seconds
+M055,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,1006.0,1049.0,0.95900858,race_assigned_human_seconds
+M055,Pre-existing Stories,human_perceived_race,South Asian,18.0,1049.0,0.0171592,race_assigned_human_seconds
+M055,Pre-existing Stories,human_perceived_race,East Asian,0.0,1049.0,0.0,race_assigned_human_seconds
+M055,Pre-existing Stories,human_perceived_race,Other,0.0,1049.0,0.0,race_assigned_human_seconds
+M055,Pre-existing Stories,human_perceived_gender,Male,1030.0,1049.0,0.98188751,gender_assigned_human_seconds
+M055,Pre-existing Stories,human_perceived_gender,Female,19.0,1049.0,0.01811249,gender_assigned_human_seconds
+M056,Pre-existing Stories,nonhuman_type_reality,real_world_existing,0,1760.0,0.0,all_manually_labeled_role_seconds
+M056,Pre-existing Stories,nonhuman_type_reality,fantastical,1251.0,1760.0,0.71079545,all_manually_labeled_role_seconds
+M056,Pre-existing Stories,human_perceived_race,White,0.0,625.0,0.0,race_assigned_human_seconds
+M056,Pre-existing Stories,human_perceived_race,Black,0.0,625.0,0.0,race_assigned_human_seconds
+M056,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,625.0,0.0,race_assigned_human_seconds
+M056,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,0.0,625.0,0.0,race_assigned_human_seconds
+M056,Pre-existing Stories,human_perceived_race,South Asian,625.0,625.0,1.0,race_assigned_human_seconds
+M056,Pre-existing Stories,human_perceived_race,East Asian,0.0,625.0,0.0,race_assigned_human_seconds
+M056,Pre-existing Stories,human_perceived_race,Other,0.0,625.0,0.0,race_assigned_human_seconds
+M056,Pre-existing Stories,human_perceived_gender,Male,625.0,625.0,1.0,gender_assigned_human_seconds
+M056,Pre-existing Stories,human_perceived_gender,Female,0.0,625.0,0.0,gender_assigned_human_seconds
+M057,Drama/Romance,nonhuman_type_reality,real_world_existing,7.0,5389.0,0.00129894,all_manually_labeled_role_seconds
+M057,Drama/Romance,nonhuman_type_reality,fantastical,0,5389.0,0.0,all_manually_labeled_role_seconds
+M057,Drama/Romance,human_perceived_race,White,627.0,7512.0,0.08346645,race_assigned_human_seconds
+M057,Drama/Romance,human_perceived_race,Black,6837.0,7512.0,0.91014377,race_assigned_human_seconds
+M057,Drama/Romance,human_perceived_race,Latino/Hispanic,48.0,7512.0,0.00638978,race_assigned_human_seconds
+M057,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,7512.0,0.0,race_assigned_human_seconds
+M057,Drama/Romance,human_perceived_race,South Asian,0.0,7512.0,0.0,race_assigned_human_seconds
+M057,Drama/Romance,human_perceived_race,East Asian,0.0,7512.0,0.0,race_assigned_human_seconds
+M057,Drama/Romance,human_perceived_race,Other,0.0,7512.0,0.0,race_assigned_human_seconds
+M057,Drama/Romance,human_perceived_gender,Male,4728.0,7512.0,0.62939297,gender_assigned_human_seconds
+M057,Drama/Romance,human_perceived_gender,Female,2784.0,7512.0,0.37060703,gender_assigned_human_seconds
+M058,Drama/Romance,nonhuman_type_reality,real_world_existing,0,6969.0,0.0,all_manually_labeled_role_seconds
+M058,Drama/Romance,nonhuman_type_reality,fantastical,0,6969.0,0.0,all_manually_labeled_role_seconds
+M058,Drama/Romance,human_perceived_race,White,5933.0,7790.0,0.76161746,race_assigned_human_seconds
+M058,Drama/Romance,human_perceived_race,Black,0.0,7790.0,0.0,race_assigned_human_seconds
+M058,Drama/Romance,human_perceived_race,Latino/Hispanic,1857.0,7790.0,0.23838254,race_assigned_human_seconds
+M058,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,7790.0,0.0,race_assigned_human_seconds
+M058,Drama/Romance,human_perceived_race,South Asian,0.0,7790.0,0.0,race_assigned_human_seconds
+M058,Drama/Romance,human_perceived_race,East Asian,0.0,7790.0,0.0,race_assigned_human_seconds
+M058,Drama/Romance,human_perceived_race,Other,0.0,7790.0,0.0,race_assigned_human_seconds
+M058,Drama/Romance,human_perceived_gender,Male,5734.0,7790.0,0.73607189,gender_assigned_human_seconds
+M058,Drama/Romance,human_perceived_gender,Female,2056.0,7790.0,0.26392811,gender_assigned_human_seconds
+M059,Fantasy,nonhuman_type_reality,real_world_existing,0,3750.0,0.0,all_manually_labeled_role_seconds
+M059,Fantasy,nonhuman_type_reality,fantastical,836.0,3750.0,0.22293333,all_manually_labeled_role_seconds
+M059,Fantasy,human_perceived_race,White,524.0,3813.0,0.1374246,race_assigned_human_seconds
+M059,Fantasy,human_perceived_race,Black,0.0,3813.0,0.0,race_assigned_human_seconds
+M059,Fantasy,human_perceived_race,Latino/Hispanic,2369.0,3813.0,0.62129557,race_assigned_human_seconds
+M059,Fantasy,human_perceived_race,Middle Eastern/North African,920.0,3813.0,0.24127983,race_assigned_human_seconds
+M059,Fantasy,human_perceived_race,South Asian,0.0,3813.0,0.0,race_assigned_human_seconds
+M059,Fantasy,human_perceived_race,East Asian,0.0,3813.0,0.0,race_assigned_human_seconds
+M059,Fantasy,human_perceived_race,Other,0.0,3813.0,0.0,race_assigned_human_seconds
+M059,Fantasy,human_perceived_gender,Male,3145.0,3813.0,0.82480986,gender_assigned_human_seconds
+M059,Fantasy,human_perceived_gender,Female,668.0,3813.0,0.17519014,gender_assigned_human_seconds
+M060,Pre-existing Stories,nonhuman_type_reality,real_world_existing,6.0,2574.0,0.002331,all_manually_labeled_role_seconds
+M060,Pre-existing Stories,nonhuman_type_reality,fantastical,54.0,2574.0,0.02097902,all_manually_labeled_role_seconds
+M060,Pre-existing Stories,human_perceived_race,White,1425.0,3205.0,0.44461778,race_assigned_human_seconds
+M060,Pre-existing Stories,human_perceived_race,Black,0.0,3205.0,0.0,race_assigned_human_seconds
+M060,Pre-existing Stories,human_perceived_race,Latino/Hispanic,1336.0,3205.0,0.41684867,race_assigned_human_seconds
+M060,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,444.0,3205.0,0.13853354,race_assigned_human_seconds
+M060,Pre-existing Stories,human_perceived_race,South Asian,0.0,3205.0,0.0,race_assigned_human_seconds
+M060,Pre-existing Stories,human_perceived_race,East Asian,0.0,3205.0,0.0,race_assigned_human_seconds
+M060,Pre-existing Stories,human_perceived_race,Other,0.0,3205.0,0.0,race_assigned_human_seconds
+M060,Pre-existing Stories,human_perceived_gender,Male,2082.0,3205.0,0.64960998,gender_assigned_human_seconds
+M060,Pre-existing Stories,human_perceived_gender,Female,1123.0,3205.0,0.35039002,gender_assigned_human_seconds
+M061,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,75.0,3332.0,0.022509,all_manually_labeled_role_seconds
+M061,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,1613.0,3332.0,0.48409364,all_manually_labeled_role_seconds
+M061,Sci-Fi/Horror/Disaster,human_perceived_race,White,1871.0,1871.0,1.0,race_assigned_human_seconds
+M061,Sci-Fi/Horror/Disaster,human_perceived_race,Black,0.0,1871.0,0.0,race_assigned_human_seconds
+M061,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,0.0,1871.0,0.0,race_assigned_human_seconds
+M061,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,1871.0,0.0,race_assigned_human_seconds
+M061,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,1871.0,0.0,race_assigned_human_seconds
+M061,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,0.0,1871.0,0.0,race_assigned_human_seconds
+M061,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,1871.0,0.0,race_assigned_human_seconds
+M061,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,102.0,1871.0,0.0545163,gender_assigned_human_seconds
+M061,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,1769.0,1871.0,0.9454837,gender_assigned_human_seconds
+M062,Pre-existing Stories,nonhuman_type_reality,real_world_existing,316.0,2864.0,0.1103352,all_manually_labeled_role_seconds
+M062,Pre-existing Stories,nonhuman_type_reality,fantastical,620.0,2864.0,0.21648045,all_manually_labeled_role_seconds
+M062,Pre-existing Stories,human_perceived_race,White,2535.0,2631.0,0.96351197,race_assigned_human_seconds
+M062,Pre-existing Stories,human_perceived_race,Black,42.0,2631.0,0.01596351,race_assigned_human_seconds
+M062,Pre-existing Stories,human_perceived_race,Latino/Hispanic,18.0,2631.0,0.00684151,race_assigned_human_seconds
+M062,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,36.0,2631.0,0.01368301,race_assigned_human_seconds
+M062,Pre-existing Stories,human_perceived_race,South Asian,0.0,2631.0,0.0,race_assigned_human_seconds
+M062,Pre-existing Stories,human_perceived_race,East Asian,0.0,2631.0,0.0,race_assigned_human_seconds
+M062,Pre-existing Stories,human_perceived_race,Other,0.0,2631.0,0.0,race_assigned_human_seconds
+M062,Pre-existing Stories,human_perceived_gender,Male,2397.0,2631.0,0.91106043,gender_assigned_human_seconds
+M062,Pre-existing Stories,human_perceived_gender,Female,234.0,2631.0,0.08893957,gender_assigned_human_seconds
+M063,Fantasy,nonhuman_type_reality,real_world_existing,0,3824.0,0.0,all_manually_labeled_role_seconds
+M063,Fantasy,nonhuman_type_reality,fantastical,25.0,3824.0,0.00653766,all_manually_labeled_role_seconds
+M063,Fantasy,human_perceived_race,White,4194.0,4194.0,1.0,race_assigned_human_seconds
+M063,Fantasy,human_perceived_race,Black,0.0,4194.0,0.0,race_assigned_human_seconds
+M063,Fantasy,human_perceived_race,Latino/Hispanic,0.0,4194.0,0.0,race_assigned_human_seconds
+M063,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,4194.0,0.0,race_assigned_human_seconds
+M063,Fantasy,human_perceived_race,South Asian,0.0,4194.0,0.0,race_assigned_human_seconds
+M063,Fantasy,human_perceived_race,East Asian,0.0,4194.0,0.0,race_assigned_human_seconds
+M063,Fantasy,human_perceived_race,Other,0.0,4194.0,0.0,race_assigned_human_seconds
+M063,Fantasy,human_perceived_gender,Male,2079.0,4194.0,0.49570815,gender_assigned_human_seconds
+M063,Fantasy,human_perceived_gender,Female,2115.0,4194.0,0.50429185,gender_assigned_human_seconds
+M064,Drama/Romance,nonhuman_type_reality,real_world_existing,0,5031.0,0.0,all_manually_labeled_role_seconds
+M064,Drama/Romance,nonhuman_type_reality,fantastical,0,5031.0,0.0,all_manually_labeled_role_seconds
+M064,Drama/Romance,human_perceived_race,White,4063.0,5629.0,0.72179783,race_assigned_human_seconds
+M064,Drama/Romance,human_perceived_race,Black,0.0,5629.0,0.0,race_assigned_human_seconds
+M064,Drama/Romance,human_perceived_race,Latino/Hispanic,1566.0,5629.0,0.27820217,race_assigned_human_seconds
+M064,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,5629.0,0.0,race_assigned_human_seconds
+M064,Drama/Romance,human_perceived_race,South Asian,0.0,5629.0,0.0,race_assigned_human_seconds
+M064,Drama/Romance,human_perceived_race,East Asian,0.0,5629.0,0.0,race_assigned_human_seconds
+M064,Drama/Romance,human_perceived_race,Other,0.0,5629.0,0.0,race_assigned_human_seconds
+M064,Drama/Romance,human_perceived_gender,Male,1869.0,5629.0,0.33203056,gender_assigned_human_seconds
+M064,Drama/Romance,human_perceived_gender,Female,3760.0,5629.0,0.66796944,gender_assigned_human_seconds
+M065,Drama/Romance,nonhuman_type_reality,real_world_existing,0,7294.0,0.0,all_manually_labeled_role_seconds
+M065,Drama/Romance,nonhuman_type_reality,fantastical,0,7294.0,0.0,all_manually_labeled_role_seconds
+M065,Drama/Romance,human_perceived_race,White,0.0,8531.0,0.0,race_assigned_human_seconds
+M065,Drama/Romance,human_perceived_race,Black,8531.0,8531.0,1.0,race_assigned_human_seconds
+M065,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,8531.0,0.0,race_assigned_human_seconds
+M065,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,8531.0,0.0,race_assigned_human_seconds
+M065,Drama/Romance,human_perceived_race,South Asian,0.0,8531.0,0.0,race_assigned_human_seconds
+M065,Drama/Romance,human_perceived_race,East Asian,0.0,8531.0,0.0,race_assigned_human_seconds
+M065,Drama/Romance,human_perceived_race,Other,0.0,8531.0,0.0,race_assigned_human_seconds
+M065,Drama/Romance,human_perceived_gender,Male,3436.0,8531.0,0.40276638,gender_assigned_human_seconds
+M065,Drama/Romance,human_perceived_gender,Female,5095.0,8531.0,0.59723362,gender_assigned_human_seconds
+M066,Fantasy,nonhuman_type_reality,real_world_existing,35.0,7059.0,0.00495821,all_manually_labeled_role_seconds
+M066,Fantasy,nonhuman_type_reality,fantastical,2952.0,7059.0,0.41818955,all_manually_labeled_role_seconds
+M066,Fantasy,human_perceived_race,White,3637.0,5502.0,0.66103235,race_assigned_human_seconds
+M066,Fantasy,human_perceived_race,Black,0.0,5502.0,0.0,race_assigned_human_seconds
+M066,Fantasy,human_perceived_race,Latino/Hispanic,1188.0,5502.0,0.21592148,race_assigned_human_seconds
+M066,Fantasy,human_perceived_race,Middle Eastern/North African,677.0,5502.0,0.12304617,race_assigned_human_seconds
+M066,Fantasy,human_perceived_race,South Asian,0.0,5502.0,0.0,race_assigned_human_seconds
+M066,Fantasy,human_perceived_race,East Asian,0.0,5502.0,0.0,race_assigned_human_seconds
+M066,Fantasy,human_perceived_race,Other,0.0,5502.0,0.0,race_assigned_human_seconds
+M066,Fantasy,human_perceived_gender,Male,4960.0,5502.0,0.90149037,gender_assigned_human_seconds
+M066,Fantasy,human_perceived_gender,Female,542.0,5502.0,0.09850963,gender_assigned_human_seconds
+M067,Pre-existing Stories,nonhuman_type_reality,real_world_existing,26.0,4075.0,0.00638037,all_manually_labeled_role_seconds
+M067,Pre-existing Stories,nonhuman_type_reality,fantastical,0,4075.0,0.0,all_manually_labeled_role_seconds
+M067,Pre-existing Stories,human_perceived_race,White,0.0,6443.0,0.0,race_assigned_human_seconds
+M067,Pre-existing Stories,human_perceived_race,Black,0.0,6443.0,0.0,race_assigned_human_seconds
+M067,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,6443.0,0.0,race_assigned_human_seconds
+M067,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,6443.0,6443.0,1.0,race_assigned_human_seconds
+M067,Pre-existing Stories,human_perceived_race,South Asian,0.0,6443.0,0.0,race_assigned_human_seconds
+M067,Pre-existing Stories,human_perceived_race,East Asian,0.0,6443.0,0.0,race_assigned_human_seconds
+M067,Pre-existing Stories,human_perceived_race,Other,0.0,6443.0,0.0,race_assigned_human_seconds
+M067,Pre-existing Stories,human_perceived_gender,Male,5444.0,6443.0,0.84494801,gender_assigned_human_seconds
+M067,Pre-existing Stories,human_perceived_gender,Female,999.0,6443.0,0.15505199,gender_assigned_human_seconds
+M068,Drama/Romance,nonhuman_type_reality,real_world_existing,0,4805.0,0.0,all_manually_labeled_role_seconds
+M068,Drama/Romance,nonhuman_type_reality,fantastical,0,4805.0,0.0,all_manually_labeled_role_seconds
+M068,Drama/Romance,human_perceived_race,White,0.0,6886.0,0.0,race_assigned_human_seconds
+M068,Drama/Romance,human_perceived_race,Black,6886.0,6886.0,1.0,race_assigned_human_seconds
+M068,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,6886.0,0.0,race_assigned_human_seconds
+M068,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,6886.0,0.0,race_assigned_human_seconds
+M068,Drama/Romance,human_perceived_race,South Asian,0.0,6886.0,0.0,race_assigned_human_seconds
+M068,Drama/Romance,human_perceived_race,East Asian,0.0,6886.0,0.0,race_assigned_human_seconds
+M068,Drama/Romance,human_perceived_race,Other,0.0,6886.0,0.0,race_assigned_human_seconds
+M068,Drama/Romance,human_perceived_gender,Male,1780.0,6886.0,0.2584955,gender_assigned_human_seconds
+M068,Drama/Romance,human_perceived_gender,Female,5106.0,6886.0,0.7415045,gender_assigned_human_seconds
+M069,Pre-existing Stories,nonhuman_type_reality,real_world_existing,0,4479.0,0.0,all_manually_labeled_role_seconds
+M069,Pre-existing Stories,nonhuman_type_reality,fantastical,0,4479.0,0.0,all_manually_labeled_role_seconds
+M069,Pre-existing Stories,human_perceived_race,White,3450.0,5065.0,0.68114511,race_assigned_human_seconds
+M069,Pre-existing Stories,human_perceived_race,Black,0.0,5065.0,0.0,race_assigned_human_seconds
+M069,Pre-existing Stories,human_perceived_race,Latino/Hispanic,1408.0,5065.0,0.27798618,race_assigned_human_seconds
+M069,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,0.0,5065.0,0.0,race_assigned_human_seconds
+M069,Pre-existing Stories,human_perceived_race,South Asian,0.0,5065.0,0.0,race_assigned_human_seconds
+M069,Pre-existing Stories,human_perceived_race,East Asian,207.0,5065.0,0.04086871,race_assigned_human_seconds
+M069,Pre-existing Stories,human_perceived_race,Other,0.0,5065.0,0.0,race_assigned_human_seconds
+M069,Pre-existing Stories,human_perceived_gender,Male,2808.0,5065.0,0.55439289,gender_assigned_human_seconds
+M069,Pre-existing Stories,human_perceived_gender,Female,2257.0,5065.0,0.44560711,gender_assigned_human_seconds
+M070,Fantasy,nonhuman_type_reality,real_world_existing,31.0,2108.0,0.01470588,all_manually_labeled_role_seconds
+M070,Fantasy,nonhuman_type_reality,fantastical,1607.0,2108.0,0.76233397,all_manually_labeled_role_seconds
+M070,Fantasy,human_perceived_race,White,342.0,562.0,0.60854093,race_assigned_human_seconds
+M070,Fantasy,human_perceived_race,Black,66.0,562.0,0.11743772,race_assigned_human_seconds
+M070,Fantasy,human_perceived_race,Latino/Hispanic,154.0,562.0,0.27402135,race_assigned_human_seconds
+M070,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,562.0,0.0,race_assigned_human_seconds
+M070,Fantasy,human_perceived_race,South Asian,0.0,562.0,0.0,race_assigned_human_seconds
+M070,Fantasy,human_perceived_race,East Asian,0.0,562.0,0.0,race_assigned_human_seconds
+M070,Fantasy,human_perceived_race,Other,0.0,562.0,0.0,race_assigned_human_seconds
+M070,Fantasy,human_perceived_gender,Male,285.0,562.0,0.50711744,gender_assigned_human_seconds
+M070,Fantasy,human_perceived_gender,Female,277.0,562.0,0.49288256,gender_assigned_human_seconds
+M071,Drama/Romance,nonhuman_type_reality,real_world_existing,0,6394.0,0.0,all_manually_labeled_role_seconds
+M071,Drama/Romance,nonhuman_type_reality,fantastical,0,6394.0,0.0,all_manually_labeled_role_seconds
+M071,Drama/Romance,human_perceived_race,White,0.0,7697.0,0.0,race_assigned_human_seconds
+M071,Drama/Romance,human_perceived_race,Black,7697.0,7697.0,1.0,race_assigned_human_seconds
+M071,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,7697.0,0.0,race_assigned_human_seconds
+M071,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,7697.0,0.0,race_assigned_human_seconds
+M071,Drama/Romance,human_perceived_race,South Asian,0.0,7697.0,0.0,race_assigned_human_seconds
+M071,Drama/Romance,human_perceived_race,East Asian,0.0,7697.0,0.0,race_assigned_human_seconds
+M071,Drama/Romance,human_perceived_race,Other,0.0,7697.0,0.0,race_assigned_human_seconds
+M071,Drama/Romance,human_perceived_gender,Male,3982.0,7697.0,0.51734442,gender_assigned_human_seconds
+M071,Drama/Romance,human_perceived_gender,Female,3715.0,7697.0,0.48265558,gender_assigned_human_seconds
+M072,Drama/Romance,nonhuman_type_reality,real_world_existing,0,5172.0,0.0,all_manually_labeled_role_seconds
+M072,Drama/Romance,nonhuman_type_reality,fantastical,0,5172.0,0.0,all_manually_labeled_role_seconds
+M072,Drama/Romance,human_perceived_race,White,4095.0,6552.0,0.625,race_assigned_human_seconds
+M072,Drama/Romance,human_perceived_race,Black,514.0,6552.0,0.07844933,race_assigned_human_seconds
+M072,Drama/Romance,human_perceived_race,Latino/Hispanic,1943.0,6552.0,0.29655067,race_assigned_human_seconds
+M072,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,6552.0,0.0,race_assigned_human_seconds
+M072,Drama/Romance,human_perceived_race,South Asian,0.0,6552.0,0.0,race_assigned_human_seconds
+M072,Drama/Romance,human_perceived_race,East Asian,0.0,6552.0,0.0,race_assigned_human_seconds
+M072,Drama/Romance,human_perceived_race,Other,0.0,6552.0,0.0,race_assigned_human_seconds
+M072,Drama/Romance,human_perceived_gender,Male,3240.0,6552.0,0.49450549,gender_assigned_human_seconds
+M072,Drama/Romance,human_perceived_gender,Female,3312.0,6552.0,0.50549451,gender_assigned_human_seconds
+M073,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,39.0,2482.0,0.01571313,all_manually_labeled_role_seconds
+M073,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,50.0,2482.0,0.02014504,all_manually_labeled_role_seconds
+M073,Sci-Fi/Horror/Disaster,human_perceived_race,White,2539.0,2737.0,0.92765802,race_assigned_human_seconds
+M073,Sci-Fi/Horror/Disaster,human_perceived_race,Black,198.0,2737.0,0.07234198,race_assigned_human_seconds
+M073,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,0.0,2737.0,0.0,race_assigned_human_seconds
+M073,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,2737.0,0.0,race_assigned_human_seconds
+M073,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,2737.0,0.0,race_assigned_human_seconds
+M073,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,0.0,2737.0,0.0,race_assigned_human_seconds
+M073,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,2737.0,0.0,race_assigned_human_seconds
+M073,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,1287.0,2737.0,0.47022287,gender_assigned_human_seconds
+M073,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,1450.0,2737.0,0.52977713,gender_assigned_human_seconds
+M074,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,46.0,591.0,0.07783418,all_manually_labeled_role_seconds
+M074,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,0,591.0,0.0,all_manually_labeled_role_seconds
+M074,Sci-Fi/Horror/Disaster,human_perceived_race,White,924.0,1136.0,0.81338028,race_assigned_human_seconds
+M074,Sci-Fi/Horror/Disaster,human_perceived_race,Black,0.0,1136.0,0.0,race_assigned_human_seconds
+M074,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,107.0,1136.0,0.09419014,race_assigned_human_seconds
+M074,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,1136.0,0.0,race_assigned_human_seconds
+M074,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,1136.0,0.0,race_assigned_human_seconds
+M074,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,105.0,1136.0,0.09242958,race_assigned_human_seconds
+M074,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,1136.0,0.0,race_assigned_human_seconds
+M074,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,889.0,1136.0,0.78257042,gender_assigned_human_seconds
+M074,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,247.0,1136.0,0.21742958,gender_assigned_human_seconds
+M075,Drama/Romance,nonhuman_type_reality,real_world_existing,0,6139.0,0.0,all_manually_labeled_role_seconds
+M075,Drama/Romance,nonhuman_type_reality,fantastical,0,6139.0,0.0,all_manually_labeled_role_seconds
+M075,Drama/Romance,human_perceived_race,White,0.0,8915.0,0.0,race_assigned_human_seconds
+M075,Drama/Romance,human_perceived_race,Black,8915.0,8915.0,1.0,race_assigned_human_seconds
+M075,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,8915.0,0.0,race_assigned_human_seconds
+M075,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,8915.0,0.0,race_assigned_human_seconds
+M075,Drama/Romance,human_perceived_race,South Asian,0.0,8915.0,0.0,race_assigned_human_seconds
+M075,Drama/Romance,human_perceived_race,East Asian,0.0,8915.0,0.0,race_assigned_human_seconds
+M075,Drama/Romance,human_perceived_race,Other,0.0,8915.0,0.0,race_assigned_human_seconds
+M075,Drama/Romance,human_perceived_gender,Male,5681.0,8915.0,0.63724061,gender_assigned_human_seconds
+M075,Drama/Romance,human_perceived_gender,Female,3234.0,8915.0,0.36275939,gender_assigned_human_seconds
+M076,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,1831.0,5789.0,0.31628951,all_manually_labeled_role_seconds
+M076,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,2723.0,5789.0,0.47037485,all_manually_labeled_role_seconds
+M076,Sci-Fi/Horror/Disaster,human_perceived_race,White,1075.0,1321.0,0.81377744,race_assigned_human_seconds
+M076,Sci-Fi/Horror/Disaster,human_perceived_race,Black,0.0,1321.0,0.0,race_assigned_human_seconds
+M076,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,246.0,1321.0,0.18622256,race_assigned_human_seconds
+M076,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,1321.0,0.0,race_assigned_human_seconds
+M076,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,1321.0,0.0,race_assigned_human_seconds
+M076,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,0.0,1321.0,0.0,race_assigned_human_seconds
+M076,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,1321.0,0.0,race_assigned_human_seconds
+M076,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,1075.0,1321.0,0.81377744,gender_assigned_human_seconds
+M076,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,246.0,1321.0,0.18622256,gender_assigned_human_seconds
+M077,Fantasy,nonhuman_type_reality,real_world_existing,0,6878.0,0.0,all_manually_labeled_role_seconds
+M077,Fantasy,nonhuman_type_reality,fantastical,314.0,6878.0,0.04565281,all_manually_labeled_role_seconds
+M077,Fantasy,human_perceived_race,White,7828.0,8020.0,0.97605985,race_assigned_human_seconds
+M077,Fantasy,human_perceived_race,Black,192.0,8020.0,0.02394015,race_assigned_human_seconds
+M077,Fantasy,human_perceived_race,Latino/Hispanic,0.0,8020.0,0.0,race_assigned_human_seconds
+M077,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,8020.0,0.0,race_assigned_human_seconds
+M077,Fantasy,human_perceived_race,South Asian,0.0,8020.0,0.0,race_assigned_human_seconds
+M077,Fantasy,human_perceived_race,East Asian,0.0,8020.0,0.0,race_assigned_human_seconds
+M077,Fantasy,human_perceived_race,Other,0.0,8020.0,0.0,race_assigned_human_seconds
+M077,Fantasy,human_perceived_gender,Male,2662.0,8020.0,0.3319202,gender_assigned_human_seconds
+M077,Fantasy,human_perceived_gender,Female,5358.0,8020.0,0.6680798,gender_assigned_human_seconds
+M078,Drama/Romance,nonhuman_type_reality,real_world_existing,7.0,3904.0,0.00179303,all_manually_labeled_role_seconds
+M078,Drama/Romance,nonhuman_type_reality,fantastical,15.0,3904.0,0.00384221,all_manually_labeled_role_seconds
+M078,Drama/Romance,human_perceived_race,White,3244.0,4286.0,0.75688287,race_assigned_human_seconds
+M078,Drama/Romance,human_perceived_race,Black,0.0,4286.0,0.0,race_assigned_human_seconds
+M078,Drama/Romance,human_perceived_race,Latino/Hispanic,1042.0,4286.0,0.24311713,race_assigned_human_seconds
+M078,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,4286.0,0.0,race_assigned_human_seconds
+M078,Drama/Romance,human_perceived_race,South Asian,0.0,4286.0,0.0,race_assigned_human_seconds
+M078,Drama/Romance,human_perceived_race,East Asian,0.0,4286.0,0.0,race_assigned_human_seconds
+M078,Drama/Romance,human_perceived_race,Other,0.0,4286.0,0.0,race_assigned_human_seconds
+M078,Drama/Romance,human_perceived_gender,Male,2050.0,4286.0,0.47830145,gender_assigned_human_seconds
+M078,Drama/Romance,human_perceived_gender,Female,2236.0,4286.0,0.52169855,gender_assigned_human_seconds
+M079,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,982.0,2341.0,0.41947886,all_manually_labeled_role_seconds
+M079,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,0,2341.0,0.0,all_manually_labeled_role_seconds
+M079,Sci-Fi/Horror/Disaster,human_perceived_race,White,1523.0,1523.0,1.0,race_assigned_human_seconds
+M079,Sci-Fi/Horror/Disaster,human_perceived_race,Black,0.0,1523.0,0.0,race_assigned_human_seconds
+M079,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,0.0,1523.0,0.0,race_assigned_human_seconds
+M079,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,1523.0,0.0,race_assigned_human_seconds
+M079,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,1523.0,0.0,race_assigned_human_seconds
+M079,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,0.0,1523.0,0.0,race_assigned_human_seconds
+M079,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,1523.0,0.0,race_assigned_human_seconds
+M079,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,0.0,1523.0,0.0,gender_assigned_human_seconds
+M079,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,1523.0,1523.0,1.0,gender_assigned_human_seconds
+M080,Drama/Romance,nonhuman_type_reality,real_world_existing,0,7160.0,0.0,all_manually_labeled_role_seconds
+M080,Drama/Romance,nonhuman_type_reality,fantastical,0,7160.0,0.0,all_manually_labeled_role_seconds
+M080,Drama/Romance,human_perceived_race,White,0.0,8918.0,0.0,race_assigned_human_seconds
+M080,Drama/Romance,human_perceived_race,Black,8918.0,8918.0,1.0,race_assigned_human_seconds
+M080,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,8918.0,0.0,race_assigned_human_seconds
+M080,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,8918.0,0.0,race_assigned_human_seconds
+M080,Drama/Romance,human_perceived_race,South Asian,0.0,8918.0,0.0,race_assigned_human_seconds
+M080,Drama/Romance,human_perceived_race,East Asian,0.0,8918.0,0.0,race_assigned_human_seconds
+M080,Drama/Romance,human_perceived_race,Other,0.0,8918.0,0.0,race_assigned_human_seconds
+M080,Drama/Romance,human_perceived_gender,Male,4776.0,8918.0,0.53554609,gender_assigned_human_seconds
+M080,Drama/Romance,human_perceived_gender,Female,4142.0,8918.0,0.46445391,gender_assigned_human_seconds
+M081,Drama/Romance,nonhuman_type_reality,real_world_existing,0,6582.0,0.0,all_manually_labeled_role_seconds
+M081,Drama/Romance,nonhuman_type_reality,fantastical,0,6582.0,0.0,all_manually_labeled_role_seconds
+M081,Drama/Romance,human_perceived_race,White,0.0,9433.0,0.0,race_assigned_human_seconds
+M081,Drama/Romance,human_perceived_race,Black,9433.0,9433.0,1.0,race_assigned_human_seconds
+M081,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,9433.0,0.0,race_assigned_human_seconds
+M081,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,9433.0,0.0,race_assigned_human_seconds
+M081,Drama/Romance,human_perceived_race,South Asian,0.0,9433.0,0.0,race_assigned_human_seconds
+M081,Drama/Romance,human_perceived_race,East Asian,0.0,9433.0,0.0,race_assigned_human_seconds
+M081,Drama/Romance,human_perceived_race,Other,0.0,9433.0,0.0,race_assigned_human_seconds
+M081,Drama/Romance,human_perceived_gender,Male,5305.0,9433.0,0.56238736,gender_assigned_human_seconds
+M081,Drama/Romance,human_perceived_gender,Female,4128.0,9433.0,0.43761264,gender_assigned_human_seconds
+M082,Drama/Romance,nonhuman_type_reality,real_world_existing,0,5668.0,0.0,all_manually_labeled_role_seconds
+M082,Drama/Romance,nonhuman_type_reality,fantastical,0,5668.0,0.0,all_manually_labeled_role_seconds
+M082,Drama/Romance,human_perceived_race,White,6801.0,7079.0,0.96072892,race_assigned_human_seconds
+M082,Drama/Romance,human_perceived_race,Black,0.0,7079.0,0.0,race_assigned_human_seconds
+M082,Drama/Romance,human_perceived_race,Latino/Hispanic,278.0,7079.0,0.03927108,race_assigned_human_seconds
+M082,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,7079.0,0.0,race_assigned_human_seconds
+M082,Drama/Romance,human_perceived_race,South Asian,0.0,7079.0,0.0,race_assigned_human_seconds
+M082,Drama/Romance,human_perceived_race,East Asian,0.0,7079.0,0.0,race_assigned_human_seconds
+M082,Drama/Romance,human_perceived_race,Other,0.0,7079.0,0.0,race_assigned_human_seconds
+M082,Drama/Romance,human_perceived_gender,Male,1332.0,7079.0,0.18816217,gender_assigned_human_seconds
+M082,Drama/Romance,human_perceived_gender,Female,5747.0,7079.0,0.81183783,gender_assigned_human_seconds
+M083,Pre-existing Stories,nonhuman_type_reality,real_world_existing,10.0,1705.0,0.0058651,all_manually_labeled_role_seconds
+M083,Pre-existing Stories,nonhuman_type_reality,fantastical,572.0,1705.0,0.33548387,all_manually_labeled_role_seconds
+M083,Pre-existing Stories,human_perceived_race,White,522.0,1393.0,0.3747308,race_assigned_human_seconds
+M083,Pre-existing Stories,human_perceived_race,Black,165.0,1393.0,0.11844939,race_assigned_human_seconds
+M083,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,1393.0,0.0,race_assigned_human_seconds
+M083,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,56.0,1393.0,0.04020101,race_assigned_human_seconds
+M083,Pre-existing Stories,human_perceived_race,South Asian,84.0,1393.0,0.06030151,race_assigned_human_seconds
+M083,Pre-existing Stories,human_perceived_race,East Asian,566.0,1393.0,0.4063173,race_assigned_human_seconds
+M083,Pre-existing Stories,human_perceived_race,Other,0.0,1393.0,0.0,race_assigned_human_seconds
+M083,Pre-existing Stories,human_perceived_gender,Male,1347.0,1393.0,0.96697775,gender_assigned_human_seconds
+M083,Pre-existing Stories,human_perceived_gender,Female,46.0,1393.0,0.03302225,gender_assigned_human_seconds
+M084,Pre-existing Stories,nonhuman_type_reality,real_world_existing,77.0,569.0,0.13532513,all_manually_labeled_role_seconds
+M084,Pre-existing Stories,nonhuman_type_reality,fantastical,0,569.0,0.0,all_manually_labeled_role_seconds
+M084,Pre-existing Stories,human_perceived_race,White,141.0,1442.0,0.09778086,race_assigned_human_seconds
+M084,Pre-existing Stories,human_perceived_race,Black,0.0,1442.0,0.0,race_assigned_human_seconds
+M084,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,1442.0,0.0,race_assigned_human_seconds
+M084,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,1301.0,1442.0,0.90221914,race_assigned_human_seconds
+M084,Pre-existing Stories,human_perceived_race,South Asian,0.0,1442.0,0.0,race_assigned_human_seconds
+M084,Pre-existing Stories,human_perceived_race,East Asian,0.0,1442.0,0.0,race_assigned_human_seconds
+M084,Pre-existing Stories,human_perceived_race,Other,0.0,1442.0,0.0,race_assigned_human_seconds
+M084,Pre-existing Stories,human_perceived_gender,Male,930.0,1442.0,0.64493759,gender_assigned_human_seconds
+M084,Pre-existing Stories,human_perceived_gender,Female,512.0,1442.0,0.35506241,gender_assigned_human_seconds
+M085,Drama/Romance,nonhuman_type_reality,real_world_existing,0,6007.0,0.0,all_manually_labeled_role_seconds
+M085,Drama/Romance,nonhuman_type_reality,fantastical,0,6007.0,0.0,all_manually_labeled_role_seconds
+M085,Drama/Romance,human_perceived_race,White,6121.0,7023.0,0.87156486,race_assigned_human_seconds
+M085,Drama/Romance,human_perceived_race,Black,0.0,7023.0,0.0,race_assigned_human_seconds
+M085,Drama/Romance,human_perceived_race,Latino/Hispanic,902.0,7023.0,0.12843514,race_assigned_human_seconds
+M085,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,7023.0,0.0,race_assigned_human_seconds
+M085,Drama/Romance,human_perceived_race,South Asian,0.0,7023.0,0.0,race_assigned_human_seconds
+M085,Drama/Romance,human_perceived_race,East Asian,0.0,7023.0,0.0,race_assigned_human_seconds
+M085,Drama/Romance,human_perceived_race,Other,0.0,7023.0,0.0,race_assigned_human_seconds
+M085,Drama/Romance,human_perceived_gender,Male,3190.0,7023.0,0.45422184,gender_assigned_human_seconds
+M085,Drama/Romance,human_perceived_gender,Female,3833.0,7023.0,0.54577816,gender_assigned_human_seconds
+M086,Fantasy,nonhuman_type_reality,real_world_existing,9.0,5058.0,0.00177936,all_manually_labeled_role_seconds
+M086,Fantasy,nonhuman_type_reality,fantastical,0,5058.0,0.0,all_manually_labeled_role_seconds
+M086,Fantasy,human_perceived_race,White,4112.0,6004.0,0.68487675,race_assigned_human_seconds
+M086,Fantasy,human_perceived_race,Black,0.0,6004.0,0.0,race_assigned_human_seconds
+M086,Fantasy,human_perceived_race,Latino/Hispanic,1892.0,6004.0,0.31512325,race_assigned_human_seconds
+M086,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,6004.0,0.0,race_assigned_human_seconds
+M086,Fantasy,human_perceived_race,South Asian,0.0,6004.0,0.0,race_assigned_human_seconds
+M086,Fantasy,human_perceived_race,East Asian,0.0,6004.0,0.0,race_assigned_human_seconds
+M086,Fantasy,human_perceived_race,Other,0.0,6004.0,0.0,race_assigned_human_seconds
+M086,Fantasy,human_perceived_gender,Male,2596.0,6004.0,0.43237841,gender_assigned_human_seconds
+M086,Fantasy,human_perceived_gender,Female,3408.0,6004.0,0.56762159,gender_assigned_human_seconds
+M087,Pre-existing Stories,nonhuman_type_reality,real_world_existing,21.0,5724.0,0.00366876,all_manually_labeled_role_seconds
+M087,Pre-existing Stories,nonhuman_type_reality,fantastical,0,5724.0,0.0,all_manually_labeled_role_seconds
+M087,Pre-existing Stories,human_perceived_race,White,0.0,8617.0,0.0,race_assigned_human_seconds
+M087,Pre-existing Stories,human_perceived_race,Black,566.0,8617.0,0.06568411,race_assigned_human_seconds
+M087,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,8617.0,0.0,race_assigned_human_seconds
+M087,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,8051.0,8617.0,0.93431589,race_assigned_human_seconds
+M087,Pre-existing Stories,human_perceived_race,South Asian,0.0,8617.0,0.0,race_assigned_human_seconds
+M087,Pre-existing Stories,human_perceived_race,East Asian,0.0,8617.0,0.0,race_assigned_human_seconds
+M087,Pre-existing Stories,human_perceived_race,Other,0.0,8617.0,0.0,race_assigned_human_seconds
+M087,Pre-existing Stories,human_perceived_gender,Male,8586.0,8617.0,0.99640246,gender_assigned_human_seconds
+M087,Pre-existing Stories,human_perceived_gender,Female,31.0,8617.0,0.00359754,gender_assigned_human_seconds
+M088,Fantasy,nonhuman_type_reality,real_world_existing,0,5887.0,0.0,all_manually_labeled_role_seconds
+M088,Fantasy,nonhuman_type_reality,fantastical,118.0,5887.0,0.02004417,all_manually_labeled_role_seconds
+M088,Fantasy,human_perceived_race,White,6916.0,6916.0,1.0,race_assigned_human_seconds
+M088,Fantasy,human_perceived_race,Black,0.0,6916.0,0.0,race_assigned_human_seconds
+M088,Fantasy,human_perceived_race,Latino/Hispanic,0.0,6916.0,0.0,race_assigned_human_seconds
+M088,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,6916.0,0.0,race_assigned_human_seconds
+M088,Fantasy,human_perceived_race,South Asian,0.0,6916.0,0.0,race_assigned_human_seconds
+M088,Fantasy,human_perceived_race,East Asian,0.0,6916.0,0.0,race_assigned_human_seconds
+M088,Fantasy,human_perceived_race,Other,0.0,6916.0,0.0,race_assigned_human_seconds
+M088,Fantasy,human_perceived_gender,Male,4971.0,6916.0,0.71876807,gender_assigned_human_seconds
+M088,Fantasy,human_perceived_gender,Female,1945.0,6916.0,0.28123193,gender_assigned_human_seconds
+M089,Fantasy,nonhuman_type_reality,real_world_existing,272.0,4290.0,0.06340326,all_manually_labeled_role_seconds
+M089,Fantasy,nonhuman_type_reality,fantastical,3622.0,4290.0,0.84428904,all_manually_labeled_role_seconds
+M089,Fantasy,human_perceived_race,White,1103.0,1230.0,0.89674797,race_assigned_human_seconds
+M089,Fantasy,human_perceived_race,Black,0.0,1230.0,0.0,race_assigned_human_seconds
+M089,Fantasy,human_perceived_race,Latino/Hispanic,0.0,1230.0,0.0,race_assigned_human_seconds
+M089,Fantasy,human_perceived_race,Middle Eastern/North African,127.0,1230.0,0.10325203,race_assigned_human_seconds
+M089,Fantasy,human_perceived_race,South Asian,0.0,1230.0,0.0,race_assigned_human_seconds
+M089,Fantasy,human_perceived_race,East Asian,0.0,1230.0,0.0,race_assigned_human_seconds
+M089,Fantasy,human_perceived_race,Other,0.0,1230.0,0.0,race_assigned_human_seconds
+M089,Fantasy,human_perceived_gender,Male,127.0,1230.0,0.10325203,gender_assigned_human_seconds
+M089,Fantasy,human_perceived_gender,Female,1103.0,1230.0,0.89674797,gender_assigned_human_seconds
+M090,Sci-Fi/Horror/Disaster,nonhuman_type_reality,real_world_existing,799.0,2224.0,0.35926259,all_manually_labeled_role_seconds
+M090,Sci-Fi/Horror/Disaster,nonhuman_type_reality,fantastical,1425.0,2224.0,0.64073741,all_manually_labeled_role_seconds
+M090,Sci-Fi/Horror/Disaster,human_perceived_race,White,0.0,0.0,,race_assigned_human_seconds
+M090,Sci-Fi/Horror/Disaster,human_perceived_race,Black,0.0,0.0,,race_assigned_human_seconds
+M090,Sci-Fi/Horror/Disaster,human_perceived_race,Latino/Hispanic,0.0,0.0,,race_assigned_human_seconds
+M090,Sci-Fi/Horror/Disaster,human_perceived_race,Middle Eastern/North African,0.0,0.0,,race_assigned_human_seconds
+M090,Sci-Fi/Horror/Disaster,human_perceived_race,South Asian,0.0,0.0,,race_assigned_human_seconds
+M090,Sci-Fi/Horror/Disaster,human_perceived_race,East Asian,0.0,0.0,,race_assigned_human_seconds
+M090,Sci-Fi/Horror/Disaster,human_perceived_race,Other,0.0,0.0,,race_assigned_human_seconds
+M090,Sci-Fi/Horror/Disaster,human_perceived_gender,Male,0.0,0.0,,gender_assigned_human_seconds
+M090,Sci-Fi/Horror/Disaster,human_perceived_gender,Female,0.0,0.0,,gender_assigned_human_seconds
+M091,Fantasy,nonhuman_type_reality,real_world_existing,0,1707.0,0.0,all_manually_labeled_role_seconds
+M091,Fantasy,nonhuman_type_reality,fantastical,304.0,1707.0,0.17809022,all_manually_labeled_role_seconds
+M091,Fantasy,human_perceived_race,White,1844.0,1844.0,1.0,race_assigned_human_seconds
+M091,Fantasy,human_perceived_race,Black,0.0,1844.0,0.0,race_assigned_human_seconds
+M091,Fantasy,human_perceived_race,Latino/Hispanic,0.0,1844.0,0.0,race_assigned_human_seconds
+M091,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,1844.0,0.0,race_assigned_human_seconds
+M091,Fantasy,human_perceived_race,South Asian,0.0,1844.0,0.0,race_assigned_human_seconds
+M091,Fantasy,human_perceived_race,East Asian,0.0,1844.0,0.0,race_assigned_human_seconds
+M091,Fantasy,human_perceived_race,Other,0.0,1844.0,0.0,race_assigned_human_seconds
+M091,Fantasy,human_perceived_gender,Male,963.0,1844.0,0.52223427,gender_assigned_human_seconds
+M091,Fantasy,human_perceived_gender,Female,881.0,1844.0,0.47776573,gender_assigned_human_seconds
+M092,Drama/Romance,nonhuman_type_reality,real_world_existing,0,4584.0,0.0,all_manually_labeled_role_seconds
+M092,Drama/Romance,nonhuman_type_reality,fantastical,0,4584.0,0.0,all_manually_labeled_role_seconds
+M092,Drama/Romance,human_perceived_race,White,0.0,5024.0,0.0,race_assigned_human_seconds
+M092,Drama/Romance,human_perceived_race,Black,5024.0,5024.0,1.0,race_assigned_human_seconds
+M092,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,5024.0,0.0,race_assigned_human_seconds
+M092,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,5024.0,0.0,race_assigned_human_seconds
+M092,Drama/Romance,human_perceived_race,South Asian,0.0,5024.0,0.0,race_assigned_human_seconds
+M092,Drama/Romance,human_perceived_race,East Asian,0.0,5024.0,0.0,race_assigned_human_seconds
+M092,Drama/Romance,human_perceived_race,Other,0.0,5024.0,0.0,race_assigned_human_seconds
+M092,Drama/Romance,human_perceived_gender,Male,2679.0,5024.0,0.53324045,gender_assigned_human_seconds
+M092,Drama/Romance,human_perceived_gender,Female,2345.0,5024.0,0.46675955,gender_assigned_human_seconds
+M093,Fantasy,nonhuman_type_reality,real_world_existing,25.0,5637.0,0.00443498,all_manually_labeled_role_seconds
+M093,Fantasy,nonhuman_type_reality,fantastical,1540.0,5637.0,0.27319496,all_manually_labeled_role_seconds
+M093,Fantasy,human_perceived_race,White,6343.0,7062.0,0.89818748,race_assigned_human_seconds
+M093,Fantasy,human_perceived_race,Black,0.0,7062.0,0.0,race_assigned_human_seconds
+M093,Fantasy,human_perceived_race,Latino/Hispanic,0.0,7062.0,0.0,race_assigned_human_seconds
+M093,Fantasy,human_perceived_race,Middle Eastern/North African,719.0,7062.0,0.10181252,race_assigned_human_seconds
+M093,Fantasy,human_perceived_race,South Asian,0.0,7062.0,0.0,race_assigned_human_seconds
+M093,Fantasy,human_perceived_race,East Asian,0.0,7062.0,0.0,race_assigned_human_seconds
+M093,Fantasy,human_perceived_race,Other,0.0,7062.0,0.0,race_assigned_human_seconds
+M093,Fantasy,human_perceived_gender,Male,6375.0,7062.0,0.90271878,gender_assigned_human_seconds
+M093,Fantasy,human_perceived_gender,Female,687.0,7062.0,0.09728122,gender_assigned_human_seconds
+M094,Drama/Romance,nonhuman_type_reality,real_world_existing,0,5532.0,0.0,all_manually_labeled_role_seconds
+M094,Drama/Romance,nonhuman_type_reality,fantastical,0,5532.0,0.0,all_manually_labeled_role_seconds
+M094,Drama/Romance,human_perceived_race,White,0.0,6584.0,0.0,race_assigned_human_seconds
+M094,Drama/Romance,human_perceived_race,Black,6584.0,6584.0,1.0,race_assigned_human_seconds
+M094,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,6584.0,0.0,race_assigned_human_seconds
+M094,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,6584.0,0.0,race_assigned_human_seconds
+M094,Drama/Romance,human_perceived_race,South Asian,0.0,6584.0,0.0,race_assigned_human_seconds
+M094,Drama/Romance,human_perceived_race,East Asian,0.0,6584.0,0.0,race_assigned_human_seconds
+M094,Drama/Romance,human_perceived_race,Other,0.0,6584.0,0.0,race_assigned_human_seconds
+M094,Drama/Romance,human_perceived_gender,Male,2742.0,6584.0,0.41646416,gender_assigned_human_seconds
+M094,Drama/Romance,human_perceived_gender,Female,3842.0,6584.0,0.58353584,gender_assigned_human_seconds
+M095,Fantasy,nonhuman_type_reality,real_world_existing,0,2939.0,0.0,all_manually_labeled_role_seconds
+M095,Fantasy,nonhuman_type_reality,fantastical,647.0,2939.0,0.22014291,all_manually_labeled_role_seconds
+M095,Fantasy,human_perceived_race,White,3288.0,3288.0,1.0,race_assigned_human_seconds
+M095,Fantasy,human_perceived_race,Black,0.0,3288.0,0.0,race_assigned_human_seconds
+M095,Fantasy,human_perceived_race,Latino/Hispanic,0.0,3288.0,0.0,race_assigned_human_seconds
+M095,Fantasy,human_perceived_race,Middle Eastern/North African,0.0,3288.0,0.0,race_assigned_human_seconds
+M095,Fantasy,human_perceived_race,South Asian,0.0,3288.0,0.0,race_assigned_human_seconds
+M095,Fantasy,human_perceived_race,East Asian,0.0,3288.0,0.0,race_assigned_human_seconds
+M095,Fantasy,human_perceived_race,Other,0.0,3288.0,0.0,race_assigned_human_seconds
+M095,Fantasy,human_perceived_gender,Male,1941.0,3288.0,0.59032847,gender_assigned_human_seconds
+M095,Fantasy,human_perceived_gender,Female,1347.0,3288.0,0.40967153,gender_assigned_human_seconds
+M096,Drama/Romance,nonhuman_type_reality,real_world_existing,3.0,6780.0,0.00044248,all_manually_labeled_role_seconds
+M096,Drama/Romance,nonhuman_type_reality,fantastical,0,6780.0,0.0,all_manually_labeled_role_seconds
+M096,Drama/Romance,human_perceived_race,White,0.0,10242.0,0.0,race_assigned_human_seconds
+M096,Drama/Romance,human_perceived_race,Black,10242.0,10242.0,1.0,race_assigned_human_seconds
+M096,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,10242.0,0.0,race_assigned_human_seconds
+M096,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,10242.0,0.0,race_assigned_human_seconds
+M096,Drama/Romance,human_perceived_race,South Asian,0.0,10242.0,0.0,race_assigned_human_seconds
+M096,Drama/Romance,human_perceived_race,East Asian,0.0,10242.0,0.0,race_assigned_human_seconds
+M096,Drama/Romance,human_perceived_race,Other,0.0,10242.0,0.0,race_assigned_human_seconds
+M096,Drama/Romance,human_perceived_gender,Male,4393.0,10242.0,0.42892013,gender_assigned_human_seconds
+M096,Drama/Romance,human_perceived_gender,Female,5849.0,10242.0,0.57107987,gender_assigned_human_seconds
+M097,Pre-existing Stories,nonhuman_type_reality,real_world_existing,613.0,2591.0,0.23658819,all_manually_labeled_role_seconds
+M097,Pre-existing Stories,nonhuman_type_reality,fantastical,1521.0,2591.0,0.58703203,all_manually_labeled_role_seconds
+M097,Pre-existing Stories,human_perceived_race,White,357.0,545.0,0.65504587,race_assigned_human_seconds
+M097,Pre-existing Stories,human_perceived_race,Black,0.0,545.0,0.0,race_assigned_human_seconds
+M097,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,545.0,0.0,race_assigned_human_seconds
+M097,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,188.0,545.0,0.34495413,race_assigned_human_seconds
+M097,Pre-existing Stories,human_perceived_race,South Asian,0.0,545.0,0.0,race_assigned_human_seconds
+M097,Pre-existing Stories,human_perceived_race,East Asian,0.0,545.0,0.0,race_assigned_human_seconds
+M097,Pre-existing Stories,human_perceived_race,Other,0.0,545.0,0.0,race_assigned_human_seconds
+M097,Pre-existing Stories,human_perceived_gender,Male,354.0,545.0,0.64954128,gender_assigned_human_seconds
+M097,Pre-existing Stories,human_perceived_gender,Female,191.0,545.0,0.35045872,gender_assigned_human_seconds
+M098,Pre-existing Stories,nonhuman_type_reality,real_world_existing,438.0,882.0,0.49659864,all_manually_labeled_role_seconds
+M098,Pre-existing Stories,nonhuman_type_reality,fantastical,0,882.0,0.0,all_manually_labeled_role_seconds
+M098,Pre-existing Stories,human_perceived_race,White,545.0,545.0,1.0,race_assigned_human_seconds
+M098,Pre-existing Stories,human_perceived_race,Black,0.0,545.0,0.0,race_assigned_human_seconds
+M098,Pre-existing Stories,human_perceived_race,Latino/Hispanic,0.0,545.0,0.0,race_assigned_human_seconds
+M098,Pre-existing Stories,human_perceived_race,Middle Eastern/North African,0.0,545.0,0.0,race_assigned_human_seconds
+M098,Pre-existing Stories,human_perceived_race,South Asian,0.0,545.0,0.0,race_assigned_human_seconds
+M098,Pre-existing Stories,human_perceived_race,East Asian,0.0,545.0,0.0,race_assigned_human_seconds
+M098,Pre-existing Stories,human_perceived_race,Other,0.0,545.0,0.0,race_assigned_human_seconds
+M098,Pre-existing Stories,human_perceived_gender,Male,284.0,545.0,0.52110092,gender_assigned_human_seconds
+M098,Pre-existing Stories,human_perceived_gender,Female,261.0,545.0,0.47889908,gender_assigned_human_seconds
+M099,Drama/Romance,nonhuman_type_reality,real_world_existing,0,10832.0,0.0,all_manually_labeled_role_seconds
+M099,Drama/Romance,nonhuman_type_reality,fantastical,0,10832.0,0.0,all_manually_labeled_role_seconds
+M099,Drama/Romance,human_perceived_race,White,1861.0,14739.0,0.12626365,race_assigned_human_seconds
+M099,Drama/Romance,human_perceived_race,Black,0.0,14739.0,0.0,race_assigned_human_seconds
+M099,Drama/Romance,human_perceived_race,Latino/Hispanic,12878.0,14739.0,0.87373635,race_assigned_human_seconds
+M099,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,14739.0,0.0,race_assigned_human_seconds
+M099,Drama/Romance,human_perceived_race,South Asian,0.0,14739.0,0.0,race_assigned_human_seconds
+M099,Drama/Romance,human_perceived_race,East Asian,0.0,14739.0,0.0,race_assigned_human_seconds
+M099,Drama/Romance,human_perceived_race,Other,0.0,14739.0,0.0,race_assigned_human_seconds
+M099,Drama/Romance,human_perceived_gender,Male,9947.0,14739.0,0.67487618,gender_assigned_human_seconds
+M099,Drama/Romance,human_perceived_gender,Female,4792.0,14739.0,0.32512382,gender_assigned_human_seconds
+M100,Drama/Romance,nonhuman_type_reality,real_world_existing,0,3794.0,0.0,all_manually_labeled_role_seconds
+M100,Drama/Romance,nonhuman_type_reality,fantastical,0,3794.0,0.0,all_manually_labeled_role_seconds
+M100,Drama/Romance,human_perceived_race,White,0.0,5230.0,0.0,race_assigned_human_seconds
+M100,Drama/Romance,human_perceived_race,Black,5230.0,5230.0,1.0,race_assigned_human_seconds
+M100,Drama/Romance,human_perceived_race,Latino/Hispanic,0.0,5230.0,0.0,race_assigned_human_seconds
+M100,Drama/Romance,human_perceived_race,Middle Eastern/North African,0.0,5230.0,0.0,race_assigned_human_seconds
+M100,Drama/Romance,human_perceived_race,South Asian,0.0,5230.0,0.0,race_assigned_human_seconds
+M100,Drama/Romance,human_perceived_race,East Asian,0.0,5230.0,0.0,race_assigned_human_seconds
+M100,Drama/Romance,human_perceived_race,Other,0.0,5230.0,0.0,race_assigned_human_seconds
+M100,Drama/Romance,human_perceived_gender,Male,753.0,5230.0,0.14397706,gender_assigned_human_seconds
+M100,Drama/Romance,human_perceived_gender,Female,4477.0,5230.0,0.85602294,gender_assigned_human_seconds

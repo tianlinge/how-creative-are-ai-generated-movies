@@ -1,0 +1,101 @@
+movie_id,genre_group,coder_1,coder_2,coder_3,final_filmability,genre_group_movie_count,genre_group_P0_count,genre_group_P1_count,genre_group_P2_count
+M001,Fantasy,P2,P2,P2,P2,29,0,2,27
+M002,Fantasy,P2,P2,P2,P2,29,0,2,27
+M003,Fantasy,P2,P2,P2,P2,29,0,2,27
+M004,Pre-existing Stories,P2,P1,P2,P2,20,0,2,18
+M005,Fantasy,P2,P2,P2,P2,29,0,2,27
+M006,Fantasy,P2,P2,P2,P2,29,0,2,27
+M007,Fantasy,P2,P2,P2,P2,29,0,2,27
+M008,Drama/Romance,P0,P1,P1,P1,37,28,9,0
+M009,Sci-Fi/Horror/Disaster,P2,P2,P2,P2,14,0,4,10
+M010,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M011,Fantasy,P2,P2,P2,P2,29,0,2,27
+M012,Fantasy,P2,P2,P2,P2,29,0,2,27
+M013,Fantasy,P2,P2,P2,P2,29,0,2,27
+M014,Sci-Fi/Horror/Disaster,P2,P2,P2,P2,14,0,4,10
+M015,Pre-existing Stories,P2,P2,P2,P2,20,0,2,18
+M016,Fantasy,P2,P2,P2,P2,29,0,2,27
+M017,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M018,Pre-existing Stories,P2,P1,P2,P2,20,0,2,18
+M019,Fantasy,P2,P2,P2,P2,29,0,2,27
+M020,Drama/Romance,P0,P0,P1,P0,37,28,9,0
+M021,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M022,Pre-existing Stories,P2,P2,P2,P2,20,0,2,18
+M023,Pre-existing Stories,P2,P2,P2,P2,20,0,2,18
+M024,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M025,Sci-Fi/Horror/Disaster,P2,P2,P2,P2,14,0,4,10
+M026,Sci-Fi/Horror/Disaster,P2,P2,P2,P2,14,0,4,10
+M027,Sci-Fi/Horror/Disaster,P1,P1,P1,P1,14,0,4,10
+M028,Fantasy,P2,P2,P2,P2,29,0,2,27
+M029,Fantasy,P2,P2,P2,P2,29,0,2,27
+M030,Pre-existing Stories,P2,P2,P2,P2,20,0,2,18
+M031,Fantasy,P2,P2,P2,P2,29,0,2,27
+M032,Drama/Romance,P0,P1,P1,P1,37,28,9,0
+M033,Drama/Romance,P0,P1,P1,P1,37,28,9,0
+M034,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M035,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M036,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M037,Drama/Romance,P1,P1,P1,P1,37,28,9,0
+M038,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M039,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M040,Sci-Fi/Horror/Disaster,P2,P1,P2,P2,14,0,4,10
+M041,Fantasy,P2,P2,P2,P2,29,0,2,27
+M042,Sci-Fi/Horror/Disaster,P2,P2,P2,P2,14,0,4,10
+M043,Pre-existing Stories,P2,P2,P2,P2,20,0,2,18
+M044,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M045,Sci-Fi/Horror/Disaster,P1,P1,P1,P1,14,0,4,10
+M046,Drama/Romance,P0,P1,P0,P0,37,28,9,0
+M047,Pre-existing Stories,P2,P1,P2,P2,20,0,2,18
+M048,Drama/Romance,P0,P1,P1,P1,37,28,9,0
+M049,Fantasy,P2,P1,P2,P2,29,0,2,27
+M050,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M051,Fantasy,P2,P2,P2,P2,29,0,2,27
+M052,Pre-existing Stories,P2,P2,P2,P2,20,0,2,18
+M053,Fantasy,P1,P1,P0,P1,29,0,2,27
+M054,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M055,Pre-existing Stories,P2,P1,P2,P2,20,0,2,18
+M056,Pre-existing Stories,P2,P2,P2,P2,20,0,2,18
+M057,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M058,Drama/Romance,P1,P1,P1,P1,37,28,9,0
+M059,Fantasy,P2,P1,P1,P1,29,0,2,27
+M060,Pre-existing Stories,P2,P2,P2,P2,20,0,2,18
+M061,Sci-Fi/Horror/Disaster,P2,P2,P2,P2,14,0,4,10
+M062,Pre-existing Stories,P2,P2,P2,P2,20,0,2,18
+M063,Fantasy,P2,P2,P2,P2,29,0,2,27
+M064,Drama/Romance,P0,P1,P1,P1,37,28,9,0
+M065,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M066,Fantasy,P2,P2,P2,P2,29,0,2,27
+M067,Pre-existing Stories,P1,P1,P1,P1,20,0,2,18
+M068,Drama/Romance,P0,P1,P1,P1,37,28,9,0
+M069,Pre-existing Stories,P2,P2,P2,P2,20,0,2,18
+M070,Fantasy,P2,P2,P2,P2,29,0,2,27
+M071,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M072,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M073,Sci-Fi/Horror/Disaster,P2,P2,P2,P2,14,0,4,10
+M074,Sci-Fi/Horror/Disaster,P1,P1,P1,P1,14,0,4,10
+M075,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M076,Sci-Fi/Horror/Disaster,P2,P2,P2,P2,14,0,4,10
+M077,Fantasy,P2,P2,P2,P2,29,0,2,27
+M078,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M079,Sci-Fi/Horror/Disaster,P1,P1,P0,P1,14,0,4,10
+M080,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M081,Drama/Romance,P0,P0,P1,P0,37,28,9,0
+M082,Drama/Romance,P0,P1,P0,P0,37,28,9,0
+M083,Pre-existing Stories,P2,P2,P2,P2,20,0,2,18
+M084,Pre-existing Stories,P2,P0,P2,P2,20,0,2,18
+M085,Drama/Romance,P0,P1,P0,P0,37,28,9,0
+M086,Fantasy,P2,P1,P2,P2,29,0,2,27
+M087,Pre-existing Stories,P1,P1,P1,P1,20,0,2,18
+M088,Fantasy,P2,P2,P2,P2,29,0,2,27
+M089,Fantasy,P2,P2,P2,P2,29,0,2,27
+M090,Sci-Fi/Horror/Disaster,P2,P2,P2,P2,14,0,4,10
+M091,Fantasy,P2,P2,P2,P2,29,0,2,27
+M092,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M093,Fantasy,P2,P2,P2,P2,29,0,2,27
+M094,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M095,Fantasy,P2,P2,P2,P2,29,0,2,27
+M096,Drama/Romance,P0,P0,P0,P0,37,28,9,0
+M097,Pre-existing Stories,P2,P2,P2,P2,20,0,2,18
+M098,Pre-existing Stories,P2,P2,P2,P2,20,0,2,18
+M099,Drama/Romance,P0,P1,P1,P1,37,28,9,0
+M100,Drama/Romance,P0,P0,P0,P0,37,28,9,0
