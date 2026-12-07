@@ -13,6 +13,7 @@ import csv
 import json
 import random
 import re
+import statistics
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -23,6 +24,7 @@ HERE = Path(__file__).resolve().parent
 GROUPS = ("Drama/Romance", "Fantasy", "Sci-Fi/Horror/Disaster", "Pre-existing Stories")
 RACES = ("White", "Black", "Latino/Hispanic", "Middle Eastern/North African",
          "South Asian", "East Asian")
+SIMPSON_RACES = (*RACES, "Other")
 FIGURE_COLUMNS = ("figure", "panel", "genre_group", "category", "movie_id",
                   "value", "unit", "count", "denominator", "screen_time_seconds",
                   "ci_low", "ci_high")
@@ -70,6 +72,16 @@ def historical_rng():
 
 
 def lexical_concentration(title_rows):
+    if ([r["movie_id"] for r in title_rows if r["sample"] == "AI_movies"] !=
+            [f"M{i:03d}" for i in range(1, 101)] or
+            [r["movie_id"] for r in title_rows if r["sample"] == "theatrical_reference"] !=
+            [f"R{i:03d}" for i in range(1, 101)]):
+        raise ValueError("Expected M001–M100 followed by R001–R100 in the title ID column")
+    if any(not r["youtube_video_title"].strip() or r["theatrical_film_title"].strip()
+           for r in title_rows if r["sample"] == "AI_movies") or any(
+               r["youtube_video_title"].strip() or not r["theatrical_film_title"].strip()
+               for r in title_rows if r["sample"] == "theatrical_reference"):
+        raise ValueError("YouTube and theatrical source titles must occupy separate columns")
     ai = [r["extracted_movie_name"].split(":", 1)[0].strip()
           for r in title_rows if r["sample"] == "AI_movies" and
           r["extracted_movie_name"].strip()]
@@ -197,11 +209,16 @@ def build_figure_rows(metadata, titles, thumbs, films, published):
             pct(cumulative, fantastic_total), movie_id=mid, count=i, seconds=seconds)
 
     # Race CI: original RNG consumes draws for each race within each genre in
-    # D/F/S/P/All order. Movies were ordered by YouTube ID in the source JSON.
+    # D/F/S/P/All order. Movies were ordered by the analyzed upload's YouTube ID.
     def analysis_video_id(mid):
-        # M013's analysis copy was an earlier upload of the sampled movie.
-        # The private race/gender source JSON ordered this row as 8dLi5jO92wI.
-        return "8dLi5jO92wI" if mid == "M013" else films[mid]["metadata"]["youtube_video_id"]
+        metadata = films[mid]["metadata"]
+        note = metadata.get("video_source_note", "")
+        if not note:
+            return metadata["youtube_video_id"]
+        match = re.search(r"alternate upload \(ID: ([A-Za-z0-9_-]{11})\)", note)
+        if not match:
+            raise ValueError(f"Invalid video_source_note for {mid}: {note}")
+        return match.group(1)
 
     race_order = sorted((mid for mid, f in films.items() if
                          f["denominators"]["human_perceived_race"] > 0),
@@ -226,6 +243,20 @@ def build_figure_rows(metadata, titles, thumbs, films, published):
                 denominator = sum(films[mid]["denominators"]["human_perceived_race"] for mid in ids)
                 add("Figure 8", "pooled_seconds", genre, category,
                     pct(numerator, denominator), count=len(ids))
+
+    # Figure 9(b): one plotted point per eligible movie, ranked by its
+    # largest share of race-assigned human seconds. Ties use movie_id order.
+    dominant = []
+    for mid in race_order:
+        f = films[mid]
+        den = f["denominators"]["human_perceived_race"]
+        seconds = max(sec(f, "human_perceived_race", c) for c in SIMPSON_RACES)
+        dominant.append((mid, seconds, den, pct(seconds, den)))
+    dominant.sort(key=lambda row: (-row[3], row[0]))
+    for rank, (mid, seconds, den, share) in enumerate(dominant, 1):
+        add("Figure 9", "within_movie_concentration", "All movies",
+            "dominant_race_share", share, movie_id=mid, count=rank,
+            denominator=den, seconds=seconds)
 
     gender_order = sorted((mid for mid, f in films.items() if
                            f["denominators"]["human_perceived_gender"] > 0),
@@ -345,12 +376,12 @@ def prose_statistics(metadata, titles, thumbs, films):
                              if f["metadata"]["genre_group"] == g)
                       for g in GROUPS}
     race_ids = [mid for mid, f in films.items() if f["denominators"]["human_perceived_race"]]
-    race_categories = sum(sum(sec(films[mid], "human_perceived_race", c) > 0 for c in RACES)
+    race_categories = sum(sum(sec(films[mid], "human_perceived_race", c) > 0 for c in SIMPSON_RACES)
                           for mid in race_ids) / len(race_ids)
     race_simpson = np.array([
         1 - sum((sec(films[mid], "human_perceived_race", c) /
                  films[mid]["denominators"]["human_perceived_race"]) ** 2
-                for c in RACES)
+                for c in SIMPSON_RACES)
         for mid in race_ids
     ])
     simpson_rng = np.random.default_rng(SEED)
@@ -367,9 +398,18 @@ def prose_statistics(metadata, titles, thumbs, films):
             films[mid]["denominators"]["human_perceived_gender"])
         for mid in other_gender_ids])
     views = [int(m["view_count_as_of_2026-10-26"]) for m in metadata]
+    durations = [int(m["duration_seconds"]) for m in metadata]
+    if len(durations) != 100 or any(value < 20 * 60 for value in durations):
+        raise ValueError("Expected 100 movie durations of at least 20 minutes")
+    dominant_shares = [max(sec(films[mid], "human_perceived_race", c)
+                           for c in SIMPSON_RACES) /
+                       films[mid]["denominators"]["human_perceived_race"]
+                       for mid in race_ids]
     return {
         "data": {"movies": len(metadata), "views_as_of": "2026-10-26",
                  "views_min": min(views), "views_max": max(views),
+                 "mean_duration_minutes": statistics.mean(durations) / 60,
+                 "median_duration_minutes": statistics.median(durations) / 60,
                  "genre_counts": dict(Counter(m["genre_group"] for m in metadata))},
         "titles": {"hooks": len(hooks), "movie_names": sum(r["movie_name_presence"] == "Yes" for r in ai_titles),
                    "hooks_begin_she_or_her": sum(bool(re.match(r"(?i)^(she|her)\b", r["extracted_hook"].strip())) for r in hooks),
@@ -400,6 +440,8 @@ def prose_statistics(metadata, titles, thumbs, films):
                                                     "all_role_seconds": dragon_role,
                                                     "fantastical_share_percent": pct(dragon_fantastic, dragon_role)}},
         "humans": {"movies_with_race_assigned_seconds": len(race_ids),
+                   "movies_with_one_race_category": sum(share == 1 for share in dominant_shares),
+                   "movies_with_dominant_race_at_least_80_percent": sum(share >= 0.8 for share in dominant_shares),
                    "mean_number_of_race_categories": race_categories,
                    "mean_within_movie_simpson_index": float(race_simpson.mean()),
                    "simpson_95_percent_ci": [float(simpson_ci[0]), float(simpson_ci[1])],
@@ -433,7 +475,6 @@ def main():
                   "Figure 4–6 pipeline/interface/annotation illustrations: not numerical plots",
                   "Hollywood comparison bars: literature values, preserved from figure_data.csv",
                   "81.5% manual-review coverage and pilot conflict rates: cluster records not released",
-                  "Subtitle overlap 32.6% and 180 words: subtitle texts not released",
               ]}
     if args.output_dir:
         (args.output_dir / "prose_statistics.json").write_text(

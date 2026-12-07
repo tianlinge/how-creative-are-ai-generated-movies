@@ -1,201 +1,201 @@
-sample,movie_id,youtube_video_title,movie_name_presence,hook_presence,extracted_movie_name,extracted_hook,concealment_or_unknown,power_and_vulnerability,reversal_or_comeback,coexistence_with_nonhuman_beings,genre_group,reference_id
-AI_movies,M001,She Gave Birth to a Dragon | The Mothers Monster | Full Fantasy Movie 4K,Yes,Yes,The Mothers Monster,She Gave Birth to a Dragon,0,0,0,1,Fantasy,
-AI_movies,M002,Beautiful Diver Tries to Climb Out of a Hidden Cenote… Then Something Rises in Front of Her,No,Yes,,Beautiful Diver Tries to Climb Out of a Hidden Cenote || Then Something Rises in Front of Her,1,0,0,1,Fantasy,
-AI_movies,M003,Mermaid Turns a Lost Man Into a Triton to Help Save Her Captured Sisters,No,Yes,,Mermaid Turns a Lost Man Into a Triton to Help Save Her Captured Sisters,0,0,0,1,Fantasy,
-AI_movies,M004,ALADDIN: THE CAVE OF WISHES | Season 1 (Full Fantasy Film),Yes,No,ALADDIN: THE CAVE OF WISHES,,,,,,Pre-existing Stories,
-AI_movies,M005,The Return Of The Last King — His Brother Stole The Crown | AGE OF KINGDOMS,Yes,Yes,The Return Of The Last King,His Brother Stole The Crown,0,0,0,0,Fantasy,
-AI_movies,M006,She Woke Up Face-to-Face with a Crocodile Man… Unaware He Didn't Want to Devour Her,No,Yes,,She Woke Up Face-to-Face with a Crocodile Man || Unaware He Didn't Want to Devour Her,1,0,0,1,Fantasy,
-AI_movies,M007,The Last King Of Men Went Into The Forest Alone | AGE OF KINGDOMS,Yes,Yes,AGE OF KINGDOMS,The Last King Of Men Went Into The Forest Alone,0,0,0,0,Fantasy,
-AI_movies,M008,"Aurora, a plus-size bride abandoned by a Mafia don, transforms and conquers his ruthless family",No,Yes,,"Aurora, a plus-size bride abandoned by a Mafia don, transforms and conquers his ruthless family",0,1,1,0,Drama/Romance,
-AI_movies,M009,A Soldier Became Father to an Alien Child — Now They Must Survive Something Worse (His Alien Son),No,Yes,,A Soldier Became Father to an Alien Child || Now They Must Survive Something Worse || His Alien Son,1,0,0,1,Sci-Fi/Horror/Disaster,
-AI_movies,M010,【FULL】He Hated All Women… Until He Met The Mother Of His Secret Child! #drama,No,Yes,,He Hated All Women || Until He Met The Mother Of His Secret Child,0,0,1,0,Drama/Romance,
-AI_movies,M011,The Secret Buried in the Dragon's Bones Could Destroy the Realm (Dragon's Blood 2),Yes,Yes,Dragon's Blood,The Secret Buried in the Dragon's Bones Could Destroy the Realm,1,0,0,1,Fantasy,
-AI_movies,M012,She Raised a Monster They Tried to Kill | The Monster They Exiled | Full Fantasy Movie 4K,Yes,Yes,The Monster They Exiled,She Raised a Monster They Tried to Kill,0,0,0,1,Fantasy,
-AI_movies,M013,She Is Alone With Five Baby Dragons And The Dark Army Is Close | AGE OF DRAGONS 2,Yes,Yes,AGE OF DRAGONS,She Is Alone With Five Baby Dragons And The Dark Army Is Close,0,1,0,1,Fantasy,
-AI_movies,M014,The Alien Invasion Was a Trap to Steal Earth's Mech-Beasts (Reborn Mech-Beasts: The Oddguard),Yes,Yes,Reborn Mech-Beasts: The Oddguard,The Alien Invasion Was a Trap to Steal Earth's Mech-Beasts,0,0,1,1,Sci-Fi/Horror/Disaster,
-AI_movies,M015,Goten's Great Adventure - Full Movie,Yes,No,Goten's Great Adventure,,,,,,Pre-existing Stories,
-AI_movies,M016,Invasion of the Mermaid: The Awakening | 2025 Full Movie,Yes,No,Invasion of the Mermaid: The Awakening,,,,,,Fantasy,
-AI_movies,M017,"She Gave A Hungry Old Woman Her Last Meal, The Reward Changed Her Life Forever",No,Yes,,"She Gave A Hungry Old Woman Her Last Meal, The Reward Changed Her Life Forever",0,0,1,0,Drama/Romance,
-AI_movies,M018,Enoch – The Movie (2026) | 10 Heavens and the Origin of the Nephilim | Full Biblical Movie in 4K,Yes,Yes,Enoch,10 Heavens and the Origin of the Nephilim,0,0,0,0,Pre-existing Stories,
-AI_movies,M019,She Gave Birth to Three Dragons… | The Dragon Mother: The Beginning - Epic Fantasy Film 4K,Yes,Yes,The Dragon Mother: The Beginning,She Gave Birth to Three Dragons,0,0,0,1,Fantasy,
-AI_movies,M020,"Her Boss Fired Her, Not Knowing a Secret Billionaire Was in Love with Her!",No,Yes,,"Her Boss Fired Her, Not Knowing a Secret Billionaire Was in Love with Her",1,1,1,0,Drama/Romance,
-AI_movies,M021,"In a coastal town, little Annie joins the Turners. Love and kindness reshape their fate. (The Lucky Star of Mercy Cove)",Yes,Yes,The Lucky Star of Mercy Cove,"In a coastal town, little Annie joins the Turners. Love and kindness reshape their fate",0,0,0,0,Drama/Romance,
-AI_movies,M022,Sinbad and the Seven Voyages — The Sea Beast and the Valley of Diamonds,Yes,Yes,Sinbad and the Seven Voyages,The Sea Beast and the Valley of Diamonds,0,0,0,1,Pre-existing Stories,
-AI_movies,M023,The Chronicles of Noah (2026 Film) | Full Biblical Movie 4K,Yes,No,The Chronicles of Noah,,,,,,Pre-existing Stories,
-AI_movies,M024,"Plus-size catfishes a Mafia don, then discovers her online lover is her best friend's brother (I Catfished a Mafia Don)",No,Yes,,"Plus-size catfishes a Mafia don, then discovers her online lover is her best friend's brother || I Catfished a Mafia Don",0,1,1,0,Drama/Romance,
-AI_movies,M025,Earth's Last Defense Is an Army of Cybernetic Animals | Sci-Fi Action Movie (Reborn Mech-Beasts),Yes,Yes,Reborn Mech-Beasts,Earth's Last Defense Is an Army of Cybernetic Animals,0,0,0,1,Sci-Fi/Horror/Disaster,
-AI_movies,M026,THE EXILED | A Soldier Declared Dead Finds New Life on an Alien World | Sci-Fi Full Movie 2026 | 4K,Yes,Yes,THE EXILED,A Soldier Declared Dead Finds New Life on an Alien World,0,0,1,1,Sci-Fi/Horror/Disaster,
-AI_movies,M027,END OF THE WORLD: 2026 | Full Movie | English | Disaster | Thriller | 4K,Yes,No,END OF THE WORLD,,,,,,Sci-Fi/Horror/Disaster,
-AI_movies,M028,His Brother Murdered The King And Stole The Crown | AGE OF KINGDOMS: Blood of Kings,Yes,Yes,AGE OF KINGDOMS: Blood of Kings,His Brother Murdered The King And Stole The Crown,0,0,0,0,Fantasy,
-AI_movies,M029,She Became The Mother Of Dragons | AGE OF DRAGONS | Full Fantasy Movie 4K 2026,Yes,Yes,AGE OF DRAGONS,She Became The Mother Of Dragons,0,0,0,1,Fantasy,
-AI_movies,M030,Qayamat: The Last Hour - Movie | Isa vs dajjal | Imam mahdi | Yajooj majooj,Yes,No,Qayamat: The Last Hour,,,,,,Pre-existing Stories,
-AI_movies,M031,A MOTHER: She Raised a Dragon in Secret… The Village Cast Her Out | ASHBORN | Full Fantasy Movie 4K,Yes,Yes,ASHBORN,She Raised a Dragon in Secret || The Village Cast Her Out,0,1,0,1,Fantasy,
-AI_movies,M032,Billionaire Grandma Pretended to Be Homeless to Find Her Grandson a Wife | Full Movie,No,Yes,,Billionaire Grandma Pretended to Be Homeless to Find Her Grandson a Wife,1,1,0,0,Drama/Romance,
-AI_movies,M033,She Marries a Ruthless Mafia Don After Betrayal—Unaware He's Always Loved Her. (I Married the Mafia Don),No,Yes,,She Marries a Ruthless Mafia Don After Betrayal || Unaware He's Always Loved Her || I Married the Mafia Don,1,1,1,0,Drama/Romance,
-AI_movies,M034,HE CHOSE THE VILLAGE GIRL OVER THE RICH LADY | New Nigerian Nollywood Romantic Movie 2026,No,Yes,,HE CHOSE THE VILLAGE GIRL OVER THE RICH LADY,0,1,1,0,Drama/Romance,
-AI_movies,M035,Elara and Zane: Trust Behind the Hidden Fortune | Complete Film,Yes,No,Elara and Zane: Trust Behind the Hidden Fortune,,,,,,Drama/Romance,
-AI_movies,M036,My New Family Completely Changed Me… But They Hid a Huge Secret | Full Movie,No,Yes,,My New Family Completely Changed Me || But They Hid a Huge Secret,1,0,1,0,Drama/Romance,
-AI_movies,M037,They Bullied the “Poor Girl”—Then a Billionaire's Helicopter Landed at School | Full Movie,No,Yes,,"They Bullied the ""Poor Girl"" || Then a Billionaire's Helicopter Landed at School",0,1,1,0,Drama/Romance,
-AI_movies,M038,The Mafia Boss Fell for the Doctor “At First Sight”—Turns Out He'd Been Waiting 10 Years for Her! (My Name Still on His Skin),No,Yes,,"The Mafia Boss Fell for the Doctor ""At First Sight"" || Turns Out He'd Been Waiting 10 Years for Her || My Name Still on His Skin",0,1,0,0,Drama/Romance,
-AI_movies,M039,He Fell in Love with a Single Mom… But Could His Family Accept Her?,No,Yes,,He Fell in Love with a Single Mom || But Could His Family Accept Her,0,1,0,0,Drama/Romance,
-AI_movies,M040,A Loser Rescues a Beautiful Android From the Scrapheap… Not Knowing She Was Built to Exterminate,No,Yes,,A Loser Rescues a Beautiful Android From the Scrapheap || Not Knowing She Was Built to Exterminate,1,0,0,1,Sci-Fi/Horror/Disaster,
-AI_movies,M041,Dragonbone Continent (2026) Full 4K Fantasy Action Movie | Epic Fantasy War Kingdom Intrigue Film,Yes,No,Dragonbone Continent,,,,,,Fantasy,
-AI_movies,M042,"A Soldier Gave Birth to an Alien — 48 Hours Later, Her Baby Was 8 Years Old | Survival Movie 4K (Mother of the Unknown)",Yes,Yes,Mother of the Unknown,"A Soldier Gave Birth to an Alien || Later, Her Baby Was 8 Years Old",0,0,0,1,Sci-Fi/Horror/Disaster,
-AI_movies,M043,Jason and the Argonauts — They Woke Something in the Sea,Yes,Yes,Jason and the Argonauts,They Woke Something in the Sea,1,0,0,1,Pre-existing Stories,
-AI_movies,M044,BILLIONAIRE President's Son Pretends to be a Beggar to find his Wife (FULL MOVIE),No,Yes,,BILLIONAIRE President's Son Pretends to be a Beggar to find his Wife,1,1,0,0,Drama/Romance,
-AI_movies,M045,MEGA TSUNAMI: A Woman's Fight to Survive | 2026 Full Movie | Survival Disaster Thriller,Yes,No,MEGA TSUNAMI: A Woman's Fight to Survive,,,,,,Sci-Fi/Horror/Disaster,
-AI_movies,M046,"""I Won't Wait for You Anymore!"" Humiliated Bride Dumped Her Groom at the Altar",No,Yes,,"I Won't Wait for You Anymore!"" Humiliated Bride Dumped Her Groom at the Altar",0,0,1,0,Drama/Romance,
-AI_movies,M047,NAGIN - SEASON 1 | Full Fantasy Film | aethshiv,Yes,No,NAGIN,,,,,,Pre-existing Stories,
-AI_movies,M048,The Billionaire Prince Pretended to Be Crippled to Find True Love—What Happened Changed Everything,No,Yes,,The Billionaire Prince Pretended to Be Crippled to Find True Love || What Happened Changed Everything,1,1,1,0,Drama/Romance,
-AI_movies,M049,My Twins Found Their Dragon King Dad | Full Fantasy Romance Movie,No,Yes,,My Twins Found Their Dragon King Dad,0,0,0,1,Fantasy,
-AI_movies,M050,THE JOURNEY HOME | She Left Home With A Dream… And Found Love Along The Way | FULL MOVIE,Yes,Yes,THE JOURNEY HOME,She Left Home With A Dream || And Found Love Along The Way,0,0,0,0,Drama/Romance,
-AI_movies,M051,She Gave Birth to Three Dragons in a Frozen Cave | Mother of Three Dragons – Full Movie,Yes,Yes,Mother of Three Dragons,She Gave Birth to Three Dragons in a Frozen Cave,0,0,0,1,Fantasy,
-AI_movies,M052,THE ODYSSEY | Surviving Ancient Monsters (Fantasy Movie),Yes,No,THE ODYSSEY,,,,,,Pre-existing Stories,
-AI_movies,M053,A She-Wolf Adopted Her Baby | Mother of Wolves | Full Fantasy Movie HD,Yes,Yes,Mother of Wolves,A She-Wolf Adopted Her Baby,0,0,0,1,Fantasy,
-AI_movies,M054,BEFORE I LET YOU GO | THE COMPLETE MOVIE | A Grace Studios Original,Yes,No,BEFORE I LET YOU GO,,,,,,Drama/Romance,
-AI_movies,M055,AI MOVIE OF ISLAMIC HELL: Jahannam in the Quran,Yes,No,AI MOVIE OF ISLAMIC HELL: Jahannam in the Quran,,,,,,Pre-existing Stories,
-AI_movies,M056,VAALI — Why Even Ravana Feared Him || The Untold Story Of Kishkindha || 100% AI Generated,Yes,Yes,VAALI,Why Even Ravana Feared Him,0,0,0,1,Pre-existing Stories,
-AI_movies,M057,THE BILLIONAIRE AND THE POOR BRIDE (FULL MOVIE) | A Powerful Love Story,Yes,No,THE BILLIONAIRE AND THE POOR BRIDE,,,,,,Drama/Romance,
-AI_movies,M058,【Ai Drama】Nobody Knew Her Bodyguard Was the Deadliest Man Alive.,No,Yes,,Nobody Knew Her Bodyguard Was the Deadliest Man Alive,1,1,0,0,Drama/Romance,
-AI_movies,M059,Epoch of Voyages Full 4K Fantasy Action Movie | Episode 1 Epic Fantasy War Naval Battle Adventure,Yes,No,Epoch of Voyages,,,,,,Fantasy,
-AI_movies,M060,MEDUSA | Full Movie (AI Feature Film) 4K | Greek Mythology,Yes,No,MEDUSA,,,,,,Pre-existing Stories,
-AI_movies,M061,"In Year 2234, Mission Sent To Another Planet But Everything There Wants To Devour You | Full Sci-Fi",No,Yes,,"In Year 2234, Mission Sent To Another Planet But Everything There Wants To Devour You",0,0,0,1,Sci-Fi/Horror/Disaster,
-AI_movies,M062,Skyrim Full Cinematic Movie: Season 1,Yes,No,Skyrim,,,,,,Pre-existing Stories,
-AI_movies,M063,"[ENG SUB] She Was Meant to Be a Toy—Instead, She Became the Black Dragon King's Greatest Weakness! (The Dragon King's Queen)",Yes,Yes,The Dragon King's Queen,"She Was Meant to Be a Toy || Instead, She Became the Black Dragon King's Greatest Weakness",0,1,1,1,Fantasy,
-AI_movies,M064,"She Framed the Poor Nanny, Unaware She's the Lost Heiress! [FULL MOVIE] | Complete Drama (The Nanny in the Mansion)",Yes,Yes,The Nanny in the Mansion,"She Framed the Poor Nanny, Unaware She's the Lost Heiress",1,0,1,0,Drama/Romance,
-AI_movies,M065,He Returned From Abroad and Found His Mother Living Like A Slave In His Own House,No,Yes,,He Returned From Abroad and Found His Mother Living Like A Slave In His Own House,0,0,1,0,Drama/Romance,
-AI_movies,M066,Nobody Was Coming To Save The Last King | AGE OF KINGDOMS | Full Movie 4K 2026 (Season One Finale),Yes,Yes,AGE OF KINGDOMS,Nobody Was Coming To Save The Last King,1,0,0,0,Fantasy,
-AI_movies,M067,SODOM AND GOMORRAH – The Movie (2026) | Abraham & Lot: Don't Look Back | Full Biblical Movie in 4K,Yes,No,SODOM AND GOMORRAH,,,,,,Pre-existing Stories,
-AI_movies,M068,Billionaire's Mother PRETEND To Be A Maid In Her Son's Mansion To Test His Fiancée (Full Movie),No,Yes,,Billionaire's Mother PRETEND To Be A Maid In Her Son's Mansion To Test His Fiancée,1,1,0,0,Drama/Romance,
-AI_movies,M069,THE GREAT AND POWERFUL GENIE [UNCUT FULL AI MOVIE],Yes,No,THE GREAT AND POWERFUL GENIE,,,,,,Pre-existing Stories,
-AI_movies,M070,Everything It Touched Turned Grey | Full Fantasy Adventure Movie 4K,No,Yes,,Everything It Touched Turned Grey,0,0,0,0,Fantasy,
-AI_movies,M071,She Fell for the Man Behind the Wheel… She Had No Idea He Was the Billionaire Heir | Nigerian Movie,No,Yes,,She Fell for the Man Behind the Wheel || She Had No Idea He Was the Billionaire Heir,1,1,1,0,Drama/Romance,
-AI_movies,M072,PRIDE TO LOVE: The Maid's Secret | A Billionaire Romance Drama | Full Film,Yes,No,PRIDE TO LOVE: The Maid's Secret,,,,,,Drama/Romance,
-AI_movies,M073,A harrowing flight until the break of dawn. | Zombie Horror | Full Movie | Zombie Night,Yes,Yes,Zombie Night,A harrowing flight until the break of dawn,0,0,0,0,Sci-Fi/Horror/Disaster,
-AI_movies,M074,Tsunami hits The Lucky Cruise Ship but failed to sink | Short Film (Ai Cinematic),No,Yes,,Tsunami hits The Lucky Cruise Ship but failed to sink,0,0,1,0,Sci-Fi/Horror/Disaster,
-AI_movies,M075,The Village Girl Saved a Rich Stranger… Unaware Who He Really Was | Full Movie,No,Yes,,The Village Girl Saved a Rich Stranger || Unaware Who He Really Was,1,1,0,0,Drama/Romance,
-AI_movies,M076,A Broke Human Captain Helped an Alien Defeat an Empire—Then She Chose Him | Sci-Fi Full Movie | 4K (New Carthage),Yes,Yes,New Carthage,A Broke Human Captain Helped an Alien Defeat an Empire || Then She Chose Him,0,1,1,1,Sci-Fi/Horror/Disaster,
-AI_movies,M077,Her Fiancé Left Her to Die… Now She's Back With Dragon Babies and the DRAGON KING! (Three Dragonlings and the Dawnfire Heir),Yes,Yes,Three Dragonlings and the Dawnfire Heir,Her Fiancé Left Her to Die || Now She's Back With Dragon Babies and the DRAGON KING,0,0,1,1,Fantasy,
-AI_movies,M078,【FULL】She Thought It Was a Fake Marriage — Until the Mafia Boss Fell Hard,No,Yes,,She Thought It Was a Fake Marriage || Until the Mafia Boss Fell Hard,1,1,1,0,Drama/Romance,
-AI_movies,M079,THE CROSSING: A Woman & the Wild Mustang | Survival Movie | 2026 Full Movie | English | 4K,Yes,No,THE CROSSING: A Woman & the Wild Mustang,,,,,,Sci-Fi/Horror/Disaster,
-AI_movies,M080,A Night With My Boss | FULL MOVIE | Emotional Love Story,Yes,No,A Night With My Boss,,,,,,Drama/Romance,
-AI_movies,M081,She Chose a Favourite Between Her Two Daughters — Will Her Mother’s Choice Make or Break Her?,No,Yes,,She Chose a Favourite Between Her Two Daughters || Will Her Mother's Choice Make or Break Her,0,1,0,0,Drama/Romance,
-AI_movies,M082,"The school bully thinks she's an easy target, unaware she's a wealthy heiress. (The Poor Transfer Student Is the Heiress)",No,Yes,,"The school bully thinks she's an easy target, unaware she's a wealthy heiress || The Poor Transfer Student Is the Heiress",1,1,1,0,Drama/Romance,
-AI_movies,M083,Dragon Ball Z: The Movie (2026) | Live Action Concept,Yes,No,Dragon Ball Z,,,,,,Pre-existing Stories,
-AI_movies,M084,Aik Din Jannat Main | AI Movie Of Heaven | The First Day In Jannah | Islamic Stories | Urdu/hindi,Yes,No,Aik Din Jannat Main,,,,,,Pre-existing Stories,
-AI_movies,M085,"She Married a Stranger, Then Became His Maid—Unaware He Was Her Mafia Husband.",No,Yes,,"She Married a Stranger, Then Became His Maid || Unaware He Was Her Mafia Husband",1,1,0,0,Drama/Romance,
-AI_movies,M086,He Was A Trapped Prince Until She…CINDERELLA (Full Dark Fantasy Film),Yes,Yes,CINDERELLA,He Was A Trapped Prince Until She,0,0,1,0,Fantasy,
-AI_movies,M087,ALI – The Movie (2026) | The Man Who Answered the Challenge | Hazrat Ali (RA) Full Islamic Movie 4K,Yes,No,ALI,,,,,,Pre-existing Stories,
-AI_movies,M088,【Full】They Destroyed His Power Core and Called Him a Loser… Until His Hidden Power Awakened (Rise of Kael Calen),Yes,Yes,Rise of Kael Calen,They Destroyed His Power Core and Called Him a Loser || Until His Hidden Power Awakened,0,0,1,0,Fantasy,
-AI_movies,M089,DAUGHTER OF SKY AND SEA | Dragon Blood Awakens | Fantasy Adventure Full Movie | ENGLISH | 4K,Yes,No,DAUGHTER OF SKY AND SEA,,,,,,Fantasy,
-AI_movies,M090,VOID CORE | FULL MOVIE 2026 (Sci-Fi Action Film),Yes,No,VOID CORE,,,,,,Sci-Fi/Horror/Disaster,
-AI_movies,M091,The Last Dragon Queen | Part I - AI Short Film by ReelixBox,Yes,No,The Last Dragon Queen,,,,,,Fantasy,
-AI_movies,M092,"""LOVE HAS NO AGE"" | Full Movie | he Was 28. she was 40. his family said no",No,Yes,,"LOVE HAS NO AGE"" || he Was 28. she was 40. his family said no",0,0,0,0,Drama/Romance,
-AI_movies,M093,THE IRON SIEGE — Dark Fantasy Action Movie | AGE OF KINGDOMS | Full Movie 4K 2026,Yes,No,THE IRON SIEGE,,,,,,Fantasy,
-AI_movies,M094,THE TENANT NEXT DOOR | FULL MOVIE,Yes,No,THE TENANT NEXT DOOR,,,,,,Drama/Romance,
-AI_movies,M095,She Raised a Sea Monster in Secret… It Became the Last Mermaid | MERROW | Full Fantasy Movie 4K,Yes,Yes,MERROW,She Raised a Sea Monster in Secret || It Became the Last Mermaid,0,0,0,1,Fantasy,
-AI_movies,M096,HE CHOSE THE VILLAGE GIRL OVER THE RICH LADY PART 3 (FINAL) | Nigerian Movie 2026,Yes,Yes,FINAL,HE CHOSE THE VILLAGE GIRL OVER THE RICH LADY,0,1,1,0,Drama/Romance,
-AI_movies,M097,Star Wars: THE REDEMPTION OF DARTH VADER – Full 1 Hour Film,Yes,No,Star Wars: THE REDEMPTION OF DARTH VADER,,,,,,Pre-existing Stories,
-AI_movies,M098,WOLVERINE vs JASON VOORHEES – Horror Cinematic Short Film (4K AI),Yes,No,WOLVERINE vs JASON VOORHEES,,,,,,Pre-existing Stories,
-AI_movies,M099,DUTY & CROWN | Full Movie | 4K (AI Film),Yes,No,DUTY & CROWN,,,,,,Drama/Romance,
-AI_movies,M100,My Aunty Snatched My Suitor For Her Daughter Not Knowing Who He Was../ A Fictional Drama,No,Yes,,My Aunty Snatched My Suitor For Her Daughter Not Knowing Who He Was../ A Fictional Drama,1,0,0,0,Drama/Romance,
-theatrical_reference,,Spider-Man: Brand New Day,Yes,Not applicable,Spider-Man,,,,,,,R001
-theatrical_reference,,Zootopia 2,Yes,Not applicable,Zootopia,,,,,,,R002
-theatrical_reference,,The Odyssey,Yes,Not applicable,The Odyssey,,,,,,,R003
-theatrical_reference,,Avatar: Fire and Ash,Yes,Not applicable,Avatar,,,,,,,R004
-theatrical_reference,,Toy Story 5,Yes,Not applicable,Toy Story,,,,,,,R005
-theatrical_reference,,Michael,Yes,Not applicable,Michael,,,,,,,R006
-theatrical_reference,,The Super Mario Galaxy Movie,Yes,Not applicable,The Super Mario Galaxy Movie,,,,,,,R007
-theatrical_reference,,The Devil Wears Prada 2,Yes,Not applicable,The Devil Wears Prada,,,,,,,R008
-theatrical_reference,,Project Hail Mary,Yes,Not applicable,Project Hail Mary,,,,,,,R009
-theatrical_reference,,Pegasus 3,Yes,Not applicable,Pegasus,,,,,,,R010
-theatrical_reference,,Wicked: For Good,Yes,Not applicable,Wicked,,,,,,,R011
-theatrical_reference,,Minions & Monsters,Yes,Not applicable,Minions & Monsters,,,,,,,R012
-theatrical_reference,,Obsession,Yes,Not applicable,Obsession,,,,,,,R013
-theatrical_reference,,The Conjuring: Last Rites,Yes,Not applicable,The Conjuring,,,,,,,R014
-theatrical_reference,,Backrooms,Yes,Not applicable,Backrooms,,,,,,,R015
-theatrical_reference,,The Housemaid,Yes,Not applicable,The Housemaid,,,,,,,R016
-theatrical_reference,,Hoppers,Yes,Not applicable,Hoppers,,,,,,,R017
-theatrical_reference,,Resident Evil,Yes,Not applicable,Resident Evil,,,,,,,R018
-theatrical_reference,,Star Wars: The Mandalorian and Grogu,Yes,Not applicable,Star Wars,,,,,,,R019
-theatrical_reference,,Moana,Yes,Not applicable,Moana,,,,,,,R020
-theatrical_reference,,Once Upon A Time In The Middl…,Yes,Not applicable,Once Upon A Time In The Middle East,,,,,,,R021
-theatrical_reference,,Kung Fu Soccer,Yes,Not applicable,Kung Fu Soccer,,,,,,,R022
-theatrical_reference,,Dear You,Yes,Not applicable,Dear You,,,,,,,R023
-theatrical_reference,,All Wishes Come True!,Yes,Not applicable,All Wishes Come True!,,,,,,,R024
-theatrical_reference,,Weapons,Yes,Not applicable,Weapons,,,,,,,R025
-theatrical_reference,,Evil Unbound,Yes,Not applicable,Evil Unbound,,,,,,,R026
-theatrical_reference,,Disclosure Day,Yes,Not applicable,Disclosure Day,,,,,,,R027
-theatrical_reference,,Now You See Me: Now You Don't,Yes,Not applicable,Now You See Me,,,,,,,R028
-theatrical_reference,,Wuthering Heights,Yes,Not applicable,Wuthering Heights,,,,,,,R029
-theatrical_reference,,Five Nights at Freddy's 2,Yes,Not applicable,Five Nights at Freddy's,,,,,,,R030
-theatrical_reference,,Scary Movie,Yes,Not applicable,Scary Movie,,,,,,,R031
-theatrical_reference,,Scream 7,Yes,Not applicable,Scream,,,,,,,R032
-theatrical_reference,,One Battle After Another,Yes,Not applicable,One Battle After Another,,,,,,,R033
-theatrical_reference,,Blades of the Guardians,Yes,Not applicable,Blades of the Guardians,,,,,,,R034
-theatrical_reference,,GOAT,Yes,Not applicable,GOAT,,,,,,,R035
-theatrical_reference,,Chainsaw Man — The Movie: Reze Arc,Yes,Not applicable,Chainsaw Man — The Movie,,,,,,,R036
-theatrical_reference,,Scare Out,Yes,Not applicable,Scare Out,,,,,,,R037
-theatrical_reference,,Predator: Badlands,Yes,Not applicable,Predator,,,,,,,R038
-theatrical_reference,,Insidious: Out of the Further,Yes,Not applicable,Insidious,,,,,,,R039
-theatrical_reference,,The SpongeBob Movie: Search for SquarePants,Yes,Not applicable,The SpongeBob Movie,,,,,,,R040
-theatrical_reference,,The Shadow's Edge,Yes,Not applicable,The Shadow's Edge,,,,,,,R041
-theatrical_reference,,PAW Patrol: The Dino Movie,Yes,Not applicable,PAW Patrol,,,,,,,R042
-theatrical_reference,,Heart of the Beast,Yes,Not applicable,Heart of the Beast,,,,,,,R043
-theatrical_reference,,Freakier Friday,Yes,Not applicable,Freakier Friday,,,,,,,R044
-theatrical_reference,,Dhurandhar: The Revenge,Yes,Not applicable,Dhurandhar,,,,,,,R045
-theatrical_reference,,Marty Supreme,Yes,Not applicable,Marty Supreme,,,,,,,R046
-theatrical_reference,,Verity,Yes,Not applicable,Verity,,,,,,,R047
-theatrical_reference,,Boonie Bears: The Hidden Prot…,Yes,Not applicable,Boonie Bears,,,,,,,R048
-theatrical_reference,,Tron: Ares,Yes,Not applicable,Tron,,,,,,,R049
-theatrical_reference,,Dhurandhar,Yes,Not applicable,Dhurandhar,,,,,,,R050
-theatrical_reference,,Anaconda,Yes,Not applicable,Anaconda,,,,,,,R051
-theatrical_reference,,The Sheep Detectives,Yes,Not applicable,The Sheep Detectives,,,,,,,R052
-theatrical_reference,,Black Phone 2,Yes,Not applicable,Black Phone,,,,,,,R053
-theatrical_reference,,Mortal Kombat II,Yes,Not applicable,Mortal Kombat,,,,,,,R054
-theatrical_reference,,Supergirl,Yes,Not applicable,Supergirl,,,,,,,R055
-theatrical_reference,,The King's Warden,Yes,Not applicable,The King's Warden,,,,,,,R056
-theatrical_reference,,The End of Oak Street,Yes,Not applicable,The End of Oak Street,,,,,,,R057
-theatrical_reference,,Masters of the Universe,Yes,Not applicable,Masters of the Universe,,,,,,,R058
-theatrical_reference,,Hamnet,Yes,Not applicable,Hamnet,,,,,,,R059
-theatrical_reference,,Practical Magic 2,Yes,Not applicable,Practical Magic,,,,,,,R060
-theatrical_reference,,The Drama,Yes,Not applicable,The Drama,,,,,,,R061
-theatrical_reference,,Downton Abbey: The Grand Finale,Yes,Not applicable,Downton Abbey,,,,,,,R062
-theatrical_reference,,The Naked Gun,Yes,Not applicable,The Naked Gun,,,,,,,R063
-theatrical_reference,,Coyote vs. Acme,Yes,Not applicable,Coyote vs. Acme,,,,,,,R064
-theatrical_reference,,Detective Conan: Fallen Angel…,Yes,Not applicable,Detective Conan,,,,,,,R065
-theatrical_reference,,Send Help,Yes,Not applicable,Send Help,,,,,,,R066
-theatrical_reference,,V,Yes,Not applicable,V,,,,,,,R067
-theatrical_reference,,Lee Cronin's The Mummy,Yes,Not applicable,Lee Cronin's The Mummy,,,,,,,R068
-theatrical_reference,,Buen Camino,Yes,Not applicable,Buen Camino,,,,,,,R069
-theatrical_reference,,Regretting You,Yes,Not applicable,Regretting You,,,,,,,R070
-theatrical_reference,,David,Yes,Not applicable,David,,,,,,,R071
-theatrical_reference,,Reminders of Him,Yes,Not applicable,Reminders of Him,,,,,,,R072
-theatrical_reference,,Other Mommy,Yes,Not applicable,Other Mommy,,,,,,,R073
-theatrical_reference,,The Volunteers: Peace at Last,Yes,Not applicable,The Volunteers,,,,,,,R074
-theatrical_reference,,Gabby's Dollhouse: The Movie,Yes,Not applicable,Gabby's Dollhouse,,,,,,,R075
-theatrical_reference,,Cheburashka 2,Yes,Not applicable,Cheburashka,,,,,,,R076
-theatrical_reference,,Traces of Justice,Yes,Not applicable,Traces of Justice,,,,,,,R077
-theatrical_reference,,Vanishing Point,Yes,Not applicable,Vanishing Point,,,,,,,R078
-theatrical_reference,,Crime 101,Yes,Not applicable,Crime 101,,,,,,,R079
-theatrical_reference,,Evil Dead Burn,Yes,Not applicable,Evil Dead Burn,,,,,,,R080
-theatrical_reference,,Nuremberg,Yes,Not applicable,Nuremberg,,,,,,,R081
-theatrical_reference,,The Running Man,Yes,Not applicable,The Running Man,,,,,,,R082
-theatrical_reference,,The Fire Raven,Yes,Not applicable,The Fire Raven,,,,,,,R083
-theatrical_reference,,Forgotten Island,Yes,Not applicable,Forgotten Island,,,,,,,R084
-theatrical_reference,,The Long Walk,Yes,Not applicable,The Long Walk,,,,,,,R085
-theatrical_reference,,Street Fighter,Yes,Not applicable,Street Fighter,,,,,,,R086
-theatrical_reference,,The Invite,Yes,Not applicable,The Invite,,,,,,,R087
-theatrical_reference,,Row to Win,Yes,Not applicable,Row to Win,,,,,,,R088
-theatrical_reference,,28 Years Later: The Bone Temp…,Yes,Not applicable,28 Years Later,,,,,,,R089
-theatrical_reference,,Song Sung Blue,Yes,Not applicable,Song Sung Blue,,,,,,,R090
-theatrical_reference,,Gezhi Town,Yes,Not applicable,Gezhi Town,,,,,,,R091
-theatrical_reference,,Colony,Yes,Not applicable,Colony,,,,,,,R092
-theatrical_reference,,Mercy,Yes,Not applicable,Mercy,,,,,,,R093
-theatrical_reference,,The Roses,Yes,Not applicable,The Roses,,,,,,,R094
-theatrical_reference,,Drishyam: The Conclusion,Yes,Not applicable,Drishyam,,,,,,,R095
-theatrical_reference,,Iron Lung,Yes,Not applicable,Iron Lung,,,,,,,R096
-theatrical_reference,,A Writer's Odyssey 2,Yes,Not applicable,A Writer's Odyssey,,,,,,,R097
-theatrical_reference,,Dongji Island,Yes,Not applicable,Dongji Island,,,,,,,R098
-theatrical_reference,,Jailer 2,Yes,Not applicable,Jailer,,,,,,,R099
-theatrical_reference,,Shelter,Yes,Not applicable,Shelter,,,,,,,R100
+sample,movie_id,youtube_video_title,theatrical_film_title,movie_name_presence,hook_presence,extracted_movie_name,extracted_hook,concealment_or_unknown,power_and_vulnerability,reversal_or_comeback,coexistence_with_nonhuman_beings,genre_group
+AI_movies,M001,She Gave Birth to a Dragon | The Mothers Monster | Full Fantasy Movie 4K,,Yes,Yes,The Mothers Monster,She Gave Birth to a Dragon,0,0,0,1,Fantasy
+AI_movies,M002,Beautiful Diver Tries to Climb Out of a Hidden Cenote… Then Something Rises in Front of Her,,No,Yes,,Beautiful Diver Tries to Climb Out of a Hidden Cenote || Then Something Rises in Front of Her,1,0,0,1,Fantasy
+AI_movies,M003,Mermaid Turns a Lost Man Into a Triton to Help Save Her Captured Sisters,,No,Yes,,Mermaid Turns a Lost Man Into a Triton to Help Save Her Captured Sisters,0,0,0,1,Fantasy
+AI_movies,M004,ALADDIN: THE CAVE OF WISHES | Season 1 (Full Fantasy Film),,Yes,No,ALADDIN: THE CAVE OF WISHES,,,,,,Pre-existing Stories
+AI_movies,M005,The Return Of The Last King — His Brother Stole The Crown | AGE OF KINGDOMS,,Yes,Yes,The Return Of The Last King,His Brother Stole The Crown,0,0,0,0,Fantasy
+AI_movies,M006,She Woke Up Face-to-Face with a Crocodile Man… Unaware He Didn't Want to Devour Her,,No,Yes,,She Woke Up Face-to-Face with a Crocodile Man || Unaware He Didn't Want to Devour Her,1,0,0,1,Fantasy
+AI_movies,M007,The Last King Of Men Went Into The Forest Alone | AGE OF KINGDOMS,,Yes,Yes,AGE OF KINGDOMS,The Last King Of Men Went Into The Forest Alone,0,0,0,0,Fantasy
+AI_movies,M008,"Aurora, a plus-size bride abandoned by a Mafia don, transforms and conquers his ruthless family",,No,Yes,,"Aurora, a plus-size bride abandoned by a Mafia don, transforms and conquers his ruthless family",0,1,1,0,Drama/Romance
+AI_movies,M009,A Soldier Became Father to an Alien Child — Now They Must Survive Something Worse (His Alien Son),,No,Yes,,A Soldier Became Father to an Alien Child || Now They Must Survive Something Worse || His Alien Son,1,0,0,1,Sci-Fi/Horror/Disaster
+AI_movies,M010,【FULL】He Hated All Women… Until He Met The Mother Of His Secret Child! #drama,,No,Yes,,He Hated All Women || Until He Met The Mother Of His Secret Child,0,0,1,0,Drama/Romance
+AI_movies,M011,The Secret Buried in the Dragon's Bones Could Destroy the Realm (Dragon's Blood 2),,Yes,Yes,Dragon's Blood,The Secret Buried in the Dragon's Bones Could Destroy the Realm,1,0,0,1,Fantasy
+AI_movies,M012,She Raised a Monster They Tried to Kill | The Monster They Exiled | Full Fantasy Movie 4K,,Yes,Yes,The Monster They Exiled,She Raised a Monster They Tried to Kill,0,0,0,1,Fantasy
+AI_movies,M013,She Is Alone With Five Baby Dragons And The Dark Army Is Close | AGE OF DRAGONS 2,,Yes,Yes,AGE OF DRAGONS,She Is Alone With Five Baby Dragons And The Dark Army Is Close,0,1,0,1,Fantasy
+AI_movies,M014,The Alien Invasion Was a Trap to Steal Earth's Mech-Beasts (Reborn Mech-Beasts: The Oddguard),,Yes,Yes,Reborn Mech-Beasts: The Oddguard,The Alien Invasion Was a Trap to Steal Earth's Mech-Beasts,0,0,1,1,Sci-Fi/Horror/Disaster
+AI_movies,M015,Goten's Great Adventure - Full Movie,,Yes,No,Goten's Great Adventure,,,,,,Pre-existing Stories
+AI_movies,M016,Invasion of the Mermaid: The Awakening | 2025 Full Movie,,Yes,No,Invasion of the Mermaid: The Awakening,,,,,,Fantasy
+AI_movies,M017,"She Gave A Hungry Old Woman Her Last Meal, The Reward Changed Her Life Forever",,No,Yes,,"She Gave A Hungry Old Woman Her Last Meal, The Reward Changed Her Life Forever",0,0,1,0,Drama/Romance
+AI_movies,M018,Enoch – The Movie (2026) | 10 Heavens and the Origin of the Nephilim | Full Biblical Movie in 4K,,Yes,Yes,Enoch,10 Heavens and the Origin of the Nephilim,0,0,0,0,Pre-existing Stories
+AI_movies,M019,She Gave Birth to Three Dragons… | The Dragon Mother: The Beginning - Epic Fantasy Film 4K,,Yes,Yes,The Dragon Mother: The Beginning,She Gave Birth to Three Dragons,0,0,0,1,Fantasy
+AI_movies,M020,"Her Boss Fired Her, Not Knowing a Secret Billionaire Was in Love with Her!",,No,Yes,,"Her Boss Fired Her, Not Knowing a Secret Billionaire Was in Love with Her",1,1,1,0,Drama/Romance
+AI_movies,M021,"In a coastal town, little Annie joins the Turners. Love and kindness reshape their fate. (The Lucky Star of Mercy Cove)",,Yes,Yes,The Lucky Star of Mercy Cove,"In a coastal town, little Annie joins the Turners. Love and kindness reshape their fate",0,0,0,0,Drama/Romance
+AI_movies,M022,Sinbad and the Seven Voyages — The Sea Beast and the Valley of Diamonds,,Yes,Yes,Sinbad and the Seven Voyages,The Sea Beast and the Valley of Diamonds,0,0,0,1,Pre-existing Stories
+AI_movies,M023,The Chronicles of Noah (2026 Film) | Full Biblical Movie 4K,,Yes,No,The Chronicles of Noah,,,,,,Pre-existing Stories
+AI_movies,M024,"Plus-size catfishes a Mafia don, then discovers her online lover is her best friend's brother (I Catfished a Mafia Don)",,No,Yes,,"Plus-size catfishes a Mafia don, then discovers her online lover is her best friend's brother || I Catfished a Mafia Don",0,1,1,0,Drama/Romance
+AI_movies,M025,Earth's Last Defense Is an Army of Cybernetic Animals | Sci-Fi Action Movie (Reborn Mech-Beasts),,Yes,Yes,Reborn Mech-Beasts,Earth's Last Defense Is an Army of Cybernetic Animals,0,0,0,1,Sci-Fi/Horror/Disaster
+AI_movies,M026,THE EXILED | A Soldier Declared Dead Finds New Life on an Alien World | Sci-Fi Full Movie 2026 | 4K,,Yes,Yes,THE EXILED,A Soldier Declared Dead Finds New Life on an Alien World,0,0,1,1,Sci-Fi/Horror/Disaster
+AI_movies,M027,END OF THE WORLD: 2026 | Full Movie | English | Disaster | Thriller | 4K,,Yes,No,END OF THE WORLD,,,,,,Sci-Fi/Horror/Disaster
+AI_movies,M028,His Brother Murdered The King And Stole The Crown | AGE OF KINGDOMS: Blood of Kings,,Yes,Yes,AGE OF KINGDOMS: Blood of Kings,His Brother Murdered The King And Stole The Crown,0,0,0,0,Fantasy
+AI_movies,M029,She Became The Mother Of Dragons | AGE OF DRAGONS | Full Fantasy Movie 4K 2026,,Yes,Yes,AGE OF DRAGONS,She Became The Mother Of Dragons,0,0,0,1,Fantasy
+AI_movies,M030,Qayamat: The Last Hour - Movie | Isa vs dajjal | Imam mahdi | Yajooj majooj,,Yes,No,Qayamat: The Last Hour,,,,,,Pre-existing Stories
+AI_movies,M031,A MOTHER: She Raised a Dragon in Secret… The Village Cast Her Out | ASHBORN | Full Fantasy Movie 4K,,Yes,Yes,ASHBORN,She Raised a Dragon in Secret || The Village Cast Her Out,0,1,0,1,Fantasy
+AI_movies,M032,Billionaire Grandma Pretended to Be Homeless to Find Her Grandson a Wife | Full Movie,,No,Yes,,Billionaire Grandma Pretended to Be Homeless to Find Her Grandson a Wife,1,1,0,0,Drama/Romance
+AI_movies,M033,She Marries a Ruthless Mafia Don After Betrayal—Unaware He's Always Loved Her. (I Married the Mafia Don),,No,Yes,,She Marries a Ruthless Mafia Don After Betrayal || Unaware He's Always Loved Her || I Married the Mafia Don,1,1,1,0,Drama/Romance
+AI_movies,M034,HE CHOSE THE VILLAGE GIRL OVER THE RICH LADY | New Nigerian Nollywood Romantic Movie 2026,,No,Yes,,HE CHOSE THE VILLAGE GIRL OVER THE RICH LADY,0,1,1,0,Drama/Romance
+AI_movies,M035,Elara and Zane: Trust Behind the Hidden Fortune | Complete Film,,Yes,No,Elara and Zane: Trust Behind the Hidden Fortune,,,,,,Drama/Romance
+AI_movies,M036,My New Family Completely Changed Me… But They Hid a Huge Secret | Full Movie,,No,Yes,,My New Family Completely Changed Me || But They Hid a Huge Secret,1,0,1,0,Drama/Romance
+AI_movies,M037,They Bullied the “Poor Girl”—Then a Billionaire's Helicopter Landed at School | Full Movie,,No,Yes,,"They Bullied the ""Poor Girl"" || Then a Billionaire's Helicopter Landed at School",0,1,1,0,Drama/Romance
+AI_movies,M038,The Mafia Boss Fell for the Doctor “At First Sight”—Turns Out He'd Been Waiting 10 Years for Her! (My Name Still on His Skin),,No,Yes,,"The Mafia Boss Fell for the Doctor ""At First Sight"" || Turns Out He'd Been Waiting 10 Years for Her || My Name Still on His Skin",0,1,0,0,Drama/Romance
+AI_movies,M039,He Fell in Love with a Single Mom… But Could His Family Accept Her?,,No,Yes,,He Fell in Love with a Single Mom || But Could His Family Accept Her,0,1,0,0,Drama/Romance
+AI_movies,M040,A Loser Rescues a Beautiful Android From the Scrapheap… Not Knowing She Was Built to Exterminate,,No,Yes,,A Loser Rescues a Beautiful Android From the Scrapheap || Not Knowing She Was Built to Exterminate,1,0,0,1,Sci-Fi/Horror/Disaster
+AI_movies,M041,Dragonbone Continent (2026) Full 4K Fantasy Action Movie | Epic Fantasy War Kingdom Intrigue Film,,Yes,No,Dragonbone Continent,,,,,,Fantasy
+AI_movies,M042,"A Soldier Gave Birth to an Alien — 48 Hours Later, Her Baby Was 8 Years Old | Survival Movie 4K (Mother of the Unknown)",,Yes,Yes,Mother of the Unknown,"A Soldier Gave Birth to an Alien || Later, Her Baby Was 8 Years Old",0,0,0,1,Sci-Fi/Horror/Disaster
+AI_movies,M043,Jason and the Argonauts — They Woke Something in the Sea,,Yes,Yes,Jason and the Argonauts,They Woke Something in the Sea,1,0,0,1,Pre-existing Stories
+AI_movies,M044,BILLIONAIRE President's Son Pretends to be a Beggar to find his Wife (FULL MOVIE),,No,Yes,,BILLIONAIRE President's Son Pretends to be a Beggar to find his Wife,1,1,0,0,Drama/Romance
+AI_movies,M045,MEGA TSUNAMI: A Woman's Fight to Survive | 2026 Full Movie | Survival Disaster Thriller,,Yes,No,MEGA TSUNAMI: A Woman's Fight to Survive,,,,,,Sci-Fi/Horror/Disaster
+AI_movies,M046,"""I Won't Wait for You Anymore!"" Humiliated Bride Dumped Her Groom at the Altar",,No,Yes,,"I Won't Wait for You Anymore!"" Humiliated Bride Dumped Her Groom at the Altar",0,0,1,0,Drama/Romance
+AI_movies,M047,NAGIN - SEASON 1 | Full Fantasy Film | aethshiv,,Yes,No,NAGIN,,,,,,Pre-existing Stories
+AI_movies,M048,The Billionaire Prince Pretended to Be Crippled to Find True Love—What Happened Changed Everything,,No,Yes,,The Billionaire Prince Pretended to Be Crippled to Find True Love || What Happened Changed Everything,1,1,1,0,Drama/Romance
+AI_movies,M049,My Twins Found Their Dragon King Dad | Full Fantasy Romance Movie,,No,Yes,,My Twins Found Their Dragon King Dad,0,0,0,1,Fantasy
+AI_movies,M050,THE JOURNEY HOME | She Left Home With A Dream… And Found Love Along The Way | FULL MOVIE,,Yes,Yes,THE JOURNEY HOME,She Left Home With A Dream || And Found Love Along The Way,0,0,0,0,Drama/Romance
+AI_movies,M051,She Gave Birth to Three Dragons in a Frozen Cave | Mother of Three Dragons – Full Movie,,Yes,Yes,Mother of Three Dragons,She Gave Birth to Three Dragons in a Frozen Cave,0,0,0,1,Fantasy
+AI_movies,M052,THE ODYSSEY | Surviving Ancient Monsters (Fantasy Movie),,Yes,No,THE ODYSSEY,,,,,,Pre-existing Stories
+AI_movies,M053,A She-Wolf Adopted Her Baby | Mother of Wolves | Full Fantasy Movie HD,,Yes,Yes,Mother of Wolves,A She-Wolf Adopted Her Baby,0,0,0,1,Fantasy
+AI_movies,M054,BEFORE I LET YOU GO | THE COMPLETE MOVIE | A Grace Studios Original,,Yes,No,BEFORE I LET YOU GO,,,,,,Drama/Romance
+AI_movies,M055,AI MOVIE OF ISLAMIC HELL: Jahannam in the Quran,,Yes,No,AI MOVIE OF ISLAMIC HELL: Jahannam in the Quran,,,,,,Pre-existing Stories
+AI_movies,M056,VAALI — Why Even Ravana Feared Him || The Untold Story Of Kishkindha || 100% AI Generated,,Yes,Yes,VAALI,Why Even Ravana Feared Him,0,0,0,1,Pre-existing Stories
+AI_movies,M057,THE BILLIONAIRE AND THE POOR BRIDE (FULL MOVIE) | A Powerful Love Story,,Yes,No,THE BILLIONAIRE AND THE POOR BRIDE,,,,,,Drama/Romance
+AI_movies,M058,【Ai Drama】Nobody Knew Her Bodyguard Was the Deadliest Man Alive.,,No,Yes,,Nobody Knew Her Bodyguard Was the Deadliest Man Alive,1,1,0,0,Drama/Romance
+AI_movies,M059,Epoch of Voyages Full 4K Fantasy Action Movie | Episode 1 Epic Fantasy War Naval Battle Adventure,,Yes,No,Epoch of Voyages,,,,,,Fantasy
+AI_movies,M060,MEDUSA | Full Movie (AI Feature Film) 4K | Greek Mythology,,Yes,No,MEDUSA,,,,,,Pre-existing Stories
+AI_movies,M061,"In Year 2234, Mission Sent To Another Planet But Everything There Wants To Devour You | Full Sci-Fi",,No,Yes,,"In Year 2234, Mission Sent To Another Planet But Everything There Wants To Devour You",0,0,0,1,Sci-Fi/Horror/Disaster
+AI_movies,M062,Skyrim Full Cinematic Movie: Season 1,,Yes,No,Skyrim,,,,,,Pre-existing Stories
+AI_movies,M063,"[ENG SUB] She Was Meant to Be a Toy—Instead, She Became the Black Dragon King's Greatest Weakness! (The Dragon King's Queen)",,Yes,Yes,The Dragon King's Queen,"She Was Meant to Be a Toy || Instead, She Became the Black Dragon King's Greatest Weakness",0,1,1,1,Fantasy
+AI_movies,M064,"She Framed the Poor Nanny, Unaware She's the Lost Heiress! [FULL MOVIE] | Complete Drama (The Nanny in the Mansion)",,Yes,Yes,The Nanny in the Mansion,"She Framed the Poor Nanny, Unaware She's the Lost Heiress",1,0,1,0,Drama/Romance
+AI_movies,M065,He Returned From Abroad and Found His Mother Living Like A Slave In His Own House,,No,Yes,,He Returned From Abroad and Found His Mother Living Like A Slave In His Own House,0,0,1,0,Drama/Romance
+AI_movies,M066,Nobody Was Coming To Save The Last King | AGE OF KINGDOMS | Full Movie 4K 2026 (Season One Finale),,Yes,Yes,AGE OF KINGDOMS,Nobody Was Coming To Save The Last King,1,0,0,0,Fantasy
+AI_movies,M067,SODOM AND GOMORRAH – The Movie (2026) | Abraham & Lot: Don't Look Back | Full Biblical Movie in 4K,,Yes,No,SODOM AND GOMORRAH,,,,,,Pre-existing Stories
+AI_movies,M068,Billionaire's Mother PRETEND To Be A Maid In Her Son's Mansion To Test His Fiancée (Full Movie),,No,Yes,,Billionaire's Mother PRETEND To Be A Maid In Her Son's Mansion To Test His Fiancée,1,1,0,0,Drama/Romance
+AI_movies,M069,THE GREAT AND POWERFUL GENIE [UNCUT FULL AI MOVIE],,Yes,No,THE GREAT AND POWERFUL GENIE,,,,,,Pre-existing Stories
+AI_movies,M070,Everything It Touched Turned Grey | Full Fantasy Adventure Movie 4K,,No,Yes,,Everything It Touched Turned Grey,0,0,0,0,Fantasy
+AI_movies,M071,She Fell for the Man Behind the Wheel… She Had No Idea He Was the Billionaire Heir | Nigerian Movie,,No,Yes,,She Fell for the Man Behind the Wheel || She Had No Idea He Was the Billionaire Heir,1,1,1,0,Drama/Romance
+AI_movies,M072,PRIDE TO LOVE: The Maid's Secret | A Billionaire Romance Drama | Full Film,,Yes,No,PRIDE TO LOVE: The Maid's Secret,,,,,,Drama/Romance
+AI_movies,M073,A harrowing flight until the break of dawn. | Zombie Horror | Full Movie | Zombie Night,,Yes,Yes,Zombie Night,A harrowing flight until the break of dawn,0,0,0,0,Sci-Fi/Horror/Disaster
+AI_movies,M074,Tsunami hits The Lucky Cruise Ship but failed to sink | Short Film (Ai Cinematic),,No,Yes,,Tsunami hits The Lucky Cruise Ship but failed to sink,0,0,1,0,Sci-Fi/Horror/Disaster
+AI_movies,M075,The Village Girl Saved a Rich Stranger… Unaware Who He Really Was | Full Movie,,No,Yes,,The Village Girl Saved a Rich Stranger || Unaware Who He Really Was,1,1,0,0,Drama/Romance
+AI_movies,M076,A Broke Human Captain Helped an Alien Defeat an Empire—Then She Chose Him | Sci-Fi Full Movie | 4K (New Carthage),,Yes,Yes,New Carthage,A Broke Human Captain Helped an Alien Defeat an Empire || Then She Chose Him,0,1,1,1,Sci-Fi/Horror/Disaster
+AI_movies,M077,Her Fiancé Left Her to Die… Now She's Back With Dragon Babies and the DRAGON KING! (Three Dragonlings and the Dawnfire Heir),,Yes,Yes,Three Dragonlings and the Dawnfire Heir,Her Fiancé Left Her to Die || Now She's Back With Dragon Babies and the DRAGON KING,0,0,1,1,Fantasy
+AI_movies,M078,【FULL】She Thought It Was a Fake Marriage — Until the Mafia Boss Fell Hard,,No,Yes,,She Thought It Was a Fake Marriage || Until the Mafia Boss Fell Hard,1,1,1,0,Drama/Romance
+AI_movies,M079,THE CROSSING: A Woman & the Wild Mustang | Survival Movie | 2026 Full Movie | English | 4K,,Yes,No,THE CROSSING: A Woman & the Wild Mustang,,,,,,Sci-Fi/Horror/Disaster
+AI_movies,M080,A Night With My Boss | FULL MOVIE | Emotional Love Story,,Yes,No,A Night With My Boss,,,,,,Drama/Romance
+AI_movies,M081,She Chose a Favourite Between Her Two Daughters — Will Her Mother’s Choice Make or Break Her?,,No,Yes,,She Chose a Favourite Between Her Two Daughters || Will Her Mother's Choice Make or Break Her,0,1,0,0,Drama/Romance
+AI_movies,M082,"The school bully thinks she's an easy target, unaware she's a wealthy heiress. (The Poor Transfer Student Is the Heiress)",,No,Yes,,"The school bully thinks she's an easy target, unaware she's a wealthy heiress || The Poor Transfer Student Is the Heiress",1,1,1,0,Drama/Romance
+AI_movies,M083,Dragon Ball Z: The Movie (2026) | Live Action Concept,,Yes,No,Dragon Ball Z,,,,,,Pre-existing Stories
+AI_movies,M084,Aik Din Jannat Main | AI Movie Of Heaven | The First Day In Jannah | Islamic Stories | Urdu/hindi,,Yes,No,Aik Din Jannat Main,,,,,,Pre-existing Stories
+AI_movies,M085,"She Married a Stranger, Then Became His Maid—Unaware He Was Her Mafia Husband.",,No,Yes,,"She Married a Stranger, Then Became His Maid || Unaware He Was Her Mafia Husband",1,1,0,0,Drama/Romance
+AI_movies,M086,He Was A Trapped Prince Until She…CINDERELLA (Full Dark Fantasy Film),,Yes,Yes,CINDERELLA,He Was A Trapped Prince Until She,0,0,1,0,Fantasy
+AI_movies,M087,ALI – The Movie (2026) | The Man Who Answered the Challenge | Hazrat Ali (RA) Full Islamic Movie 4K,,Yes,No,ALI,,,,,,Pre-existing Stories
+AI_movies,M088,【Full】They Destroyed His Power Core and Called Him a Loser… Until His Hidden Power Awakened (Rise of Kael Calen),,Yes,Yes,Rise of Kael Calen,They Destroyed His Power Core and Called Him a Loser || Until His Hidden Power Awakened,0,0,1,0,Fantasy
+AI_movies,M089,DAUGHTER OF SKY AND SEA | Dragon Blood Awakens | Fantasy Adventure Full Movie | ENGLISH | 4K,,Yes,No,DAUGHTER OF SKY AND SEA,,,,,,Fantasy
+AI_movies,M090,VOID CORE | FULL MOVIE 2026 (Sci-Fi Action Film),,Yes,No,VOID CORE,,,,,,Sci-Fi/Horror/Disaster
+AI_movies,M091,The Last Dragon Queen | Part I - AI Short Film by ReelixBox,,Yes,No,The Last Dragon Queen,,,,,,Fantasy
+AI_movies,M092,"""LOVE HAS NO AGE"" | Full Movie | he Was 28. she was 40. his family said no",,No,Yes,,"LOVE HAS NO AGE"" || he Was 28. she was 40. his family said no",0,0,0,0,Drama/Romance
+AI_movies,M093,THE IRON SIEGE — Dark Fantasy Action Movie | AGE OF KINGDOMS | Full Movie 4K 2026,,Yes,No,THE IRON SIEGE,,,,,,Fantasy
+AI_movies,M094,THE TENANT NEXT DOOR | FULL MOVIE,,Yes,No,THE TENANT NEXT DOOR,,,,,,Drama/Romance
+AI_movies,M095,She Raised a Sea Monster in Secret… It Became the Last Mermaid | MERROW | Full Fantasy Movie 4K,,Yes,Yes,MERROW,She Raised a Sea Monster in Secret || It Became the Last Mermaid,0,0,0,1,Fantasy
+AI_movies,M096,HE CHOSE THE VILLAGE GIRL OVER THE RICH LADY PART 3 (FINAL) | Nigerian Movie 2026,,Yes,Yes,FINAL,HE CHOSE THE VILLAGE GIRL OVER THE RICH LADY,0,1,1,0,Drama/Romance
+AI_movies,M097,Star Wars: THE REDEMPTION OF DARTH VADER – Full 1 Hour Film,,Yes,No,Star Wars: THE REDEMPTION OF DARTH VADER,,,,,,Pre-existing Stories
+AI_movies,M098,WOLVERINE vs JASON VOORHEES – Horror Cinematic Short Film (4K AI),,Yes,No,WOLVERINE vs JASON VOORHEES,,,,,,Pre-existing Stories
+AI_movies,M099,DUTY & CROWN | Full Movie | 4K (AI Film),,Yes,No,DUTY & CROWN,,,,,,Drama/Romance
+AI_movies,M100,My Aunty Snatched My Suitor For Her Daughter Not Knowing Who He Was../ A Fictional Drama,,No,Yes,,My Aunty Snatched My Suitor For Her Daughter Not Knowing Who He Was../ A Fictional Drama,1,0,0,0,Drama/Romance
+theatrical_reference,R001,,Spider-Man: Brand New Day,Yes,Not applicable,Spider-Man,,,,,,
+theatrical_reference,R002,,Zootopia 2,Yes,Not applicable,Zootopia,,,,,,
+theatrical_reference,R003,,The Odyssey,Yes,Not applicable,The Odyssey,,,,,,
+theatrical_reference,R004,,Avatar: Fire and Ash,Yes,Not applicable,Avatar,,,,,,
+theatrical_reference,R005,,Toy Story 5,Yes,Not applicable,Toy Story,,,,,,
+theatrical_reference,R006,,Michael,Yes,Not applicable,Michael,,,,,,
+theatrical_reference,R007,,The Super Mario Galaxy Movie,Yes,Not applicable,The Super Mario Galaxy Movie,,,,,,
+theatrical_reference,R008,,The Devil Wears Prada 2,Yes,Not applicable,The Devil Wears Prada,,,,,,
+theatrical_reference,R009,,Project Hail Mary,Yes,Not applicable,Project Hail Mary,,,,,,
+theatrical_reference,R010,,Pegasus 3,Yes,Not applicable,Pegasus,,,,,,
+theatrical_reference,R011,,Wicked: For Good,Yes,Not applicable,Wicked,,,,,,
+theatrical_reference,R012,,Minions & Monsters,Yes,Not applicable,Minions & Monsters,,,,,,
+theatrical_reference,R013,,Obsession,Yes,Not applicable,Obsession,,,,,,
+theatrical_reference,R014,,The Conjuring: Last Rites,Yes,Not applicable,The Conjuring,,,,,,
+theatrical_reference,R015,,Backrooms,Yes,Not applicable,Backrooms,,,,,,
+theatrical_reference,R016,,The Housemaid,Yes,Not applicable,The Housemaid,,,,,,
+theatrical_reference,R017,,Hoppers,Yes,Not applicable,Hoppers,,,,,,
+theatrical_reference,R018,,Resident Evil,Yes,Not applicable,Resident Evil,,,,,,
+theatrical_reference,R019,,Star Wars: The Mandalorian and Grogu,Yes,Not applicable,Star Wars,,,,,,
+theatrical_reference,R020,,Moana,Yes,Not applicable,Moana,,,,,,
+theatrical_reference,R021,,Once Upon A Time In The Middl…,Yes,Not applicable,Once Upon A Time In The Middle East,,,,,,
+theatrical_reference,R022,,Kung Fu Soccer,Yes,Not applicable,Kung Fu Soccer,,,,,,
+theatrical_reference,R023,,Dear You,Yes,Not applicable,Dear You,,,,,,
+theatrical_reference,R024,,All Wishes Come True!,Yes,Not applicable,All Wishes Come True!,,,,,,
+theatrical_reference,R025,,Weapons,Yes,Not applicable,Weapons,,,,,,
+theatrical_reference,R026,,Evil Unbound,Yes,Not applicable,Evil Unbound,,,,,,
+theatrical_reference,R027,,Disclosure Day,Yes,Not applicable,Disclosure Day,,,,,,
+theatrical_reference,R028,,Now You See Me: Now You Don't,Yes,Not applicable,Now You See Me,,,,,,
+theatrical_reference,R029,,Wuthering Heights,Yes,Not applicable,Wuthering Heights,,,,,,
+theatrical_reference,R030,,Five Nights at Freddy's 2,Yes,Not applicable,Five Nights at Freddy's,,,,,,
+theatrical_reference,R031,,Scary Movie,Yes,Not applicable,Scary Movie,,,,,,
+theatrical_reference,R032,,Scream 7,Yes,Not applicable,Scream,,,,,,
+theatrical_reference,R033,,One Battle After Another,Yes,Not applicable,One Battle After Another,,,,,,
+theatrical_reference,R034,,Blades of the Guardians,Yes,Not applicable,Blades of the Guardians,,,,,,
+theatrical_reference,R035,,GOAT,Yes,Not applicable,GOAT,,,,,,
+theatrical_reference,R036,,Chainsaw Man — The Movie: Reze Arc,Yes,Not applicable,Chainsaw Man — The Movie,,,,,,
+theatrical_reference,R037,,Scare Out,Yes,Not applicable,Scare Out,,,,,,
+theatrical_reference,R038,,Predator: Badlands,Yes,Not applicable,Predator,,,,,,
+theatrical_reference,R039,,Insidious: Out of the Further,Yes,Not applicable,Insidious,,,,,,
+theatrical_reference,R040,,The SpongeBob Movie: Search for SquarePants,Yes,Not applicable,The SpongeBob Movie,,,,,,
+theatrical_reference,R041,,The Shadow's Edge,Yes,Not applicable,The Shadow's Edge,,,,,,
+theatrical_reference,R042,,PAW Patrol: The Dino Movie,Yes,Not applicable,PAW Patrol,,,,,,
+theatrical_reference,R043,,Heart of the Beast,Yes,Not applicable,Heart of the Beast,,,,,,
+theatrical_reference,R044,,Freakier Friday,Yes,Not applicable,Freakier Friday,,,,,,
+theatrical_reference,R045,,Dhurandhar: The Revenge,Yes,Not applicable,Dhurandhar,,,,,,
+theatrical_reference,R046,,Marty Supreme,Yes,Not applicable,Marty Supreme,,,,,,
+theatrical_reference,R047,,Verity,Yes,Not applicable,Verity,,,,,,
+theatrical_reference,R048,,Boonie Bears: The Hidden Prot…,Yes,Not applicable,Boonie Bears,,,,,,
+theatrical_reference,R049,,Tron: Ares,Yes,Not applicable,Tron,,,,,,
+theatrical_reference,R050,,Dhurandhar,Yes,Not applicable,Dhurandhar,,,,,,
+theatrical_reference,R051,,Anaconda,Yes,Not applicable,Anaconda,,,,,,
+theatrical_reference,R052,,The Sheep Detectives,Yes,Not applicable,The Sheep Detectives,,,,,,
+theatrical_reference,R053,,Black Phone 2,Yes,Not applicable,Black Phone,,,,,,
+theatrical_reference,R054,,Mortal Kombat II,Yes,Not applicable,Mortal Kombat,,,,,,
+theatrical_reference,R055,,Supergirl,Yes,Not applicable,Supergirl,,,,,,
+theatrical_reference,R056,,The King's Warden,Yes,Not applicable,The King's Warden,,,,,,
+theatrical_reference,R057,,The End of Oak Street,Yes,Not applicable,The End of Oak Street,,,,,,
+theatrical_reference,R058,,Masters of the Universe,Yes,Not applicable,Masters of the Universe,,,,,,
+theatrical_reference,R059,,Hamnet,Yes,Not applicable,Hamnet,,,,,,
+theatrical_reference,R060,,Practical Magic 2,Yes,Not applicable,Practical Magic,,,,,,
+theatrical_reference,R061,,The Drama,Yes,Not applicable,The Drama,,,,,,
+theatrical_reference,R062,,Downton Abbey: The Grand Finale,Yes,Not applicable,Downton Abbey,,,,,,
+theatrical_reference,R063,,The Naked Gun,Yes,Not applicable,The Naked Gun,,,,,,
+theatrical_reference,R064,,Coyote vs. Acme,Yes,Not applicable,Coyote vs. Acme,,,,,,
+theatrical_reference,R065,,Detective Conan: Fallen Angel…,Yes,Not applicable,Detective Conan,,,,,,
+theatrical_reference,R066,,Send Help,Yes,Not applicable,Send Help,,,,,,
+theatrical_reference,R067,,V,Yes,Not applicable,V,,,,,,
+theatrical_reference,R068,,Lee Cronin's The Mummy,Yes,Not applicable,Lee Cronin's The Mummy,,,,,,
+theatrical_reference,R069,,Buen Camino,Yes,Not applicable,Buen Camino,,,,,,
+theatrical_reference,R070,,Regretting You,Yes,Not applicable,Regretting You,,,,,,
+theatrical_reference,R071,,David,Yes,Not applicable,David,,,,,,
+theatrical_reference,R072,,Reminders of Him,Yes,Not applicable,Reminders of Him,,,,,,
+theatrical_reference,R073,,Other Mommy,Yes,Not applicable,Other Mommy,,,,,,
+theatrical_reference,R074,,The Volunteers: Peace at Last,Yes,Not applicable,The Volunteers,,,,,,
+theatrical_reference,R075,,Gabby's Dollhouse: The Movie,Yes,Not applicable,Gabby's Dollhouse,,,,,,
+theatrical_reference,R076,,Cheburashka 2,Yes,Not applicable,Cheburashka,,,,,,
+theatrical_reference,R077,,Traces of Justice,Yes,Not applicable,Traces of Justice,,,,,,
+theatrical_reference,R078,,Vanishing Point,Yes,Not applicable,Vanishing Point,,,,,,
+theatrical_reference,R079,,Crime 101,Yes,Not applicable,Crime 101,,,,,,
+theatrical_reference,R080,,Evil Dead Burn,Yes,Not applicable,Evil Dead Burn,,,,,,
+theatrical_reference,R081,,Nuremberg,Yes,Not applicable,Nuremberg,,,,,,
+theatrical_reference,R082,,The Running Man,Yes,Not applicable,The Running Man,,,,,,
+theatrical_reference,R083,,The Fire Raven,Yes,Not applicable,The Fire Raven,,,,,,
+theatrical_reference,R084,,Forgotten Island,Yes,Not applicable,Forgotten Island,,,,,,
+theatrical_reference,R085,,The Long Walk,Yes,Not applicable,The Long Walk,,,,,,
+theatrical_reference,R086,,Street Fighter,Yes,Not applicable,Street Fighter,,,,,,
+theatrical_reference,R087,,The Invite,Yes,Not applicable,The Invite,,,,,,
+theatrical_reference,R088,,Row to Win,Yes,Not applicable,Row to Win,,,,,,
+theatrical_reference,R089,,28 Years Later: The Bone Temp…,Yes,Not applicable,28 Years Later,,,,,,
+theatrical_reference,R090,,Song Sung Blue,Yes,Not applicable,Song Sung Blue,,,,,,
+theatrical_reference,R091,,Gezhi Town,Yes,Not applicable,Gezhi Town,,,,,,
+theatrical_reference,R092,,Colony,Yes,Not applicable,Colony,,,,,,
+theatrical_reference,R093,,Mercy,Yes,Not applicable,Mercy,,,,,,
+theatrical_reference,R094,,The Roses,Yes,Not applicable,The Roses,,,,,,
+theatrical_reference,R095,,Drishyam: The Conclusion,Yes,Not applicable,Drishyam,,,,,,
+theatrical_reference,R096,,Iron Lung,Yes,Not applicable,Iron Lung,,,,,,
+theatrical_reference,R097,,A Writer's Odyssey 2,Yes,Not applicable,A Writer's Odyssey,,,,,,
+theatrical_reference,R098,,Dongji Island,Yes,Not applicable,Dongji Island,,,,,,
+theatrical_reference,R099,,Jailer 2,Yes,Not applicable,Jailer,,,,,,
+theatrical_reference,R100,,Shelter,Yes,Not applicable,Shelter,,,,,,
